@@ -44,3 +44,14 @@ python -m pytest --basetemp=.cache/pytest
 `configs/data.yaml` selects sequences, target offsets, request timing, and storage limits. This sample command caps acquisition at 500 MB and 200 JPEGs, uses serial requests at least one second apart, and checks existing image hashes and decoding before reuse. Cached HTML is pinned unless `--refresh` is supplied; `--offline` reproduces metadata without HTTP.
 
 Images are in `data/raw/figlib/`; index snapshots, inventory, manifest, sequence inspections, and run summary are in `data/interim/figlib/`. Both are ignored by Git. Read `reports/data_audit/figlib_initial.md` for findings and usage terms. Offsets are not verified smoke labels. No weather/alignment processing, modeling frameworks, cluster connections, or Slurm scripts are included.
+
+
+## Acquisition feasibility inventory
+
+```sh
+python scripts/figlib_inventory.py
+python scripts/figlib_inventory.py --offline
+python scripts/figlib_group_events.py
+```
+
+The inventory command collects serial, cached HTML listings and archive HEAD metadata; it does not download archive bodies. Metadata is stored in `data/interim/figlib/feasibility/` (ignored). Group IDs are provisional, preserve each camera's reference times, and keep ambiguous relationships explicit. Guard components identify possible leakage risks for future review; no dataset splits are assigned. See `reports/data_audit/acquisition_feasibility.md` for source availability, storage estimates, negative-footage probes, Synoptic limitations, and the proposed Delta strategy. No full acquisition or cluster connection is started by these commands.

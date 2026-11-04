@@ -10,6 +10,7 @@ from email.utils import parsedate_to_datetime
 from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
+import json
 import re
 import statistics
 import time
@@ -44,14 +45,14 @@ class _Links(HTMLParser):
 
 
 def official_url(url):
-    """Reject off-site URLs, encoded traversal, credentials, and query strings."""
+    """Validate archive URLs and escape literal plus signs in S3 object paths."""
     parsed = urlsplit(url)
     path = unquote(parsed.path)
     if (parsed.scheme != "https" or parsed.netloc != "cdn.hpwren.ucsd.edu"
             or not path.startswith(ARCHIVE_PREFIX) or ".." in path.split("/")
             or parsed.query or parsed.fragment):
         raise ValueError(f"Not an official archive URL: {url}")
-    return url
+    return parsed._replace(path=parsed.path.replace("+", "%2B")).geturl()
 
 
 def links(html, base_url):
@@ -61,7 +62,7 @@ def links(html, base_url):
     for href in parser.hrefs:
         url = urljoin(base_url, href)
         try:
-            official_url(url)
+            url = official_url(url)
         except ValueError:
             continue
         if url not in result:
@@ -245,14 +246,18 @@ class ArchiveClient:
         self.session.close()
 
     def _get(self, url):
-        official_url(url)
+        return self._request(url, "GET")
+
+    def _request(self, url, method):
+        url = official_url(url)
         if self.offline:
             raise FileNotFoundError(f"Offline cache miss: {url}")
         if self.last_request is not None:
             time.sleep(max(0, self.interval_s - (time.monotonic() - self.last_request)))
         self.last_request = time.monotonic()
         self.request_count += 1
-        response = self.session.get(url, stream=True, timeout=(10, 60), allow_redirects=False)
+        request = self.session.head if method == "HEAD" else self.session.get
+        response = request(url, stream=True, timeout=(10, 60), allow_redirects=False)
         try:
             response.raise_for_status()
             if response.status_code != 200:
@@ -313,8 +318,43 @@ class ArchiveClient:
             except (requests.RequestException, OSError) as error:
                 self._retry(error, attempt)
 
+    def fetch_headers(self, url, cache_path, refresh=False):
+        """Cache a HEAD result, including unavailable resources; never GET an archive.
+
+        Content-Length is compressed-object size. Multipart S3 ETags are not MD5
+        checksums. Cached failures are retained as evidence until explicit refresh.
+        """
+        path = Path(cache_path)
+        if path.exists() and not refresh:
+            return json.loads(path.read_text())
+        if self.offline:
+            raise FileNotFoundError(f"Offline header cache miss: {url}")
+        record = None
+        for attempt in range(self.attempts):
+            try:
+                with self._request(url, "HEAD") as response:
+                    record = {"url": url, "method": "HEAD", "status_code": response.status_code,
+                              "checked_at_utc": utc_iso(time.time()),
+                              "headers": {key.lower(): value for key, value in response.headers.items()}}
+                break
+            except (requests.RequestException, OSError, ValueError) as error:
+                try:
+                    self._retry(error, attempt)
+                except (requests.RequestException, OSError, ValueError):
+                    response = getattr(error, "response", None)
+                    record = {"url": url, "method": "HEAD", "checked_at_utc": utc_iso(time.time()),
+                              "status_code": response.status_code if response is not None else None,
+                              "headers": {key.lower(): value for key, value in response.headers.items()} if response is not None else {},
+                              "error": f"{type(error).__name__}: {error}"}
+                    break
+        path.parent.mkdir(parents=True, exist_ok=True)
+        partial = path.with_name(path.name + ".part")
+        partial.write_text(json.dumps(record, indent=2, sort_keys=True) + "\n")
+        partial.replace(path)
+        return record
+
     def download_jpeg(self, url, path, max_bytes, expected_sha256=None):
-        official_url(url)
+        url = official_url(url)
         frame = parse_image(url)
         if frame["capture_epoch_s"] > time.time() - 86400:
             raise ValueError("Refusing imagery newer than 24 hours")
