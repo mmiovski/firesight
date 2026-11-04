@@ -1,0 +1,55 @@
+# Local Python runtimes and environments
+.venv/
+venv/
+env/
+.python/
+.bootstrap/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+credentials/
+credentials.*
+secrets/
+secrets.*
+*.pem
+*.key
+*.p12
+
+# Python caches and build products
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Datasets: preserve directory placeholders only
+/data/raw/*
+!/data/raw/.gitkeep
+/data/interim/*
+!/data/interim/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Generated reports and other outputs
+/reports/*
+!/reports/data_audit/
+/reports/data_audit/*
+!/reports/data_audit/.gitkeep
+/outputs/
+/artifacts/
+/checkpoints/
+/runs/
+/logs/
+*.log
+.DS_Store

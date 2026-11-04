@@ -1,0 +1,7 @@
+# Root is relative to the repository, or may be an absolute path.
+# Stage paths are relative to root. Edit root for local or Delta storage.
+data:
+  root: data
+  raw: raw
+  interim: interim
+  processed: processed
