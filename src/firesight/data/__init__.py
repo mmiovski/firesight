@@ -1,1 +1,1 @@
-"""Future data gathering and validation utilities."""
+"""Data acquisition and validation utilities."""

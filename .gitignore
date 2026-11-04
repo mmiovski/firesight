@@ -46,6 +46,7 @@ coverage.xml
 !/reports/data_audit/
 /reports/data_audit/*
 !/reports/data_audit/.gitkeep
+!/reports/data_audit/figlib_initial.md
 /outputs/
 /artifacts/
 /checkpoints/

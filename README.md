@@ -27,7 +27,20 @@ Edit `configs/data.yaml` for each environment. Its root is relative to the repos
 ## Milestones
 
 1. **Repository setup:** package, environment, configuration, and smoke test (complete).
-2. **Data gathering and validation:** acquire datasets and audit quality and coverage.
+2. **Data gathering and validation:** initial FIgLib sample audit; full acquisition remains pending.
 3. **Multimodal data alignment:** align sources across space and time.
 
-Milestone 1 includes no datasets, acquisition/alignment pipelines, modeling frameworks, cluster connections, or Slurm scripts.
+## FIgLib initial sample
+
+With the environment active, run:
+
+```sh
+python scripts/figlib_sample.py
+python scripts/figlib_sample.py --offline
+mkdir -p .cache
+python -m pytest --basetemp=.cache/pytest
+```
+
+`configs/data.yaml` selects sequences, target offsets, request timing, and storage limits. This sample command caps acquisition at 500 MB and 200 JPEGs, uses serial requests at least one second apart, and checks existing image hashes and decoding before reuse. Cached HTML is pinned unless `--refresh` is supplied; `--offline` reproduces metadata without HTTP.
+
+Images are in `data/raw/figlib/`; index snapshots, inventory, manifest, sequence inspections, and run summary are in `data/interim/figlib/`. Both are ignored by Git. Read `reports/data_audit/figlib_initial.md` for findings and usage terms. Offsets are not verified smoke labels. No weather/alignment processing, modeling frameworks, cluster connections, or Slurm scripts are included.
