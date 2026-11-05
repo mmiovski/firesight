@@ -48,6 +48,8 @@ coverage.xml
 !/reports/data_audit/.gitkeep
 !/reports/data_audit/figlib_initial.md
 !/reports/data_audit/acquisition_feasibility.md
+!/reports/data_audit/data_feasibility_resolution.md
+!/reports/data_audit/incident_resolution.md
 /outputs/
 /artifacts/
 /checkpoints/

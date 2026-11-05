@@ -1,0 +1,217 @@
+# Task 2.5 pinned research decisions, not verified frame labels or dataset splits.
+policy:
+  version: eligibility-review-1
+  inclusion: Uncontrolled vegetation wildfire, including verified escaped burns; retain human/natural causes.
+  exclusion: Controlled burns, vegetation management, drills, suppression ignitions, structures/vehicles/industrial smoke without documented wildland spread; empty sequences.
+  uncertainty: Generic FIRE, contradictory dates/times, and duplicate-name imagery require review. Named events remain provisional until camera correspondence is verified.
+  smoke_labels: No automatic positive or negative labels; camera-specific filename onset arrays remain unchanged.
+  grouping: Keep prior groups; Jim clock-qualified aliases share a provisional incident ID only. Keep Garden and Resort distinct; quarantine copied Resort/RM sequence.
+  actual_splits_created: false
+incident_records:
+  garden_20241108:
+    source_url: https://www.fire.ca.gov/incidents/2024/11/8/garden-fire
+    agency: CAL FIRE
+    incident_existence_verified: true
+    incident_type: wildfire
+    date_started_display: 11/08/2024 12:48 PM
+    location_display: East of Gird Road & Pala Mesa Drive, Fallbrook
+    record_timezone: not_explicit_on_page
+  resort2_20241108:
+    source_url: https://www.fire.ca.gov/incidents/2024/11/8/resort-2-fire
+    agency: CAL FIRE
+    incident_existence_verified: true
+    incident_type: wildfire
+    date_started_display: 11/08/2024 3:40 PM
+    location_display: Highway 79, northwest of Warner Springs Resort
+    record_timezone: not_explicit_on_page
+  jim_202203:
+    source_url: https://inci-web-media-bucket.s3.us-gov-west-1.amazonaws.com/s3fs-public/2022-10/pict20220215-192751-0.pdf
+    agency: Cleveland National Forest BAER
+    incident_existence_verified: true
+    incident_type: wildfire
+    evidence_access: Official March 15 2022 BAER release text available in search index; direct PDF retrieval failed. Establishes Jim wildfire existence, not exact ignition time or either camera clip assignment.
+  club_20250823:
+    source_url: https://www.mwdoc.com/wp-content/uploads/2025/05/090225-PO-Final.pdf
+    agency: Municipal Water District of Orange County / WEROC
+    incident_existence_verified: true
+    incident_type: wildfire
+    evidence_access: Public agency September 2 board packet, page 35; August 23 Club Fire in Trabuco Canyon/Rancho Santa Margarita. Acreage is approximate and not used for identity.
+  border11_20200728:
+    source_url: https://www.fire.ca.gov/incidents/2020/7/28/border-11-fire
+    agency: CAL FIRE
+    incident_existence_verified: true
+    incident_type: wildfire
+    date_started_display: 07/28/2020 7:49 AM
+    record_timezone: not_explicit_on_page
+    conflict: FIgLib reference UTC July 28 03:25 equals July 27 20:25 PDT, preceding the official displayed start even under a UTC interpretation. Do not repair or confirm identity.
+  bonhomme_20200712:
+    source_url: https://www.navy.mil/Press-Office/News-Stories/display-news/Article/2816283/navy-releases-extensive-bonhomme-richard-fire-report-major-fires-review/
+    agency: United States Navy
+    incident_existence_verified: true
+    incident_type: shipboard_fire
+  palisades_20250107:
+    source_url: https://www.fire.ca.gov/incidents/2025/1/7/palisades-fire
+    agency: CAL FIRE / LAFD
+    incident_existence_verified: true
+    incident_type: wildfire
+  emerald_20220210:
+    source_url: https://www.fire.ca.gov/incidents/2022/2/10/emerald-fire
+    agency: CAL FIRE / OCFA
+    incident_existence_verified: true
+    incident_type: wildfire
+  bunnie_20230809:
+    source_url: https://www.fire.ca.gov/incidents/2023/8/9/bunnie-fire
+    agency: CAL FIRE
+    incident_existence_verified: true
+    incident_type: wildfire
+known_distinct_groups: [fg1-3065d3710bec9702, fg1-f63c77bb15672df8]
+group_reviews:
+  fg1-3065d3710bec9702:
+    incident_record_ids: [garden_20241108]
+    eligibility_confidence: record_supported_sequence_link_inferred
+    resolution_notes: [Separate documented incident from Resort 2; do not merge from copied RM imagery.]
+  fg1-f63c77bb15672df8:
+    incident_record_ids: [resort2_20241108]
+    eligibility_confidence: record_name_alias_sequence_link_inferred
+    excluded_sequence_ids: [20241108_ResortFire_rm-s-mobo-c]
+    resolution_notes: [ResortFire to Resort 2 remains inferred. RM sequence shares Garden filenames and one byte-identical frame; quarantine RM copy without rewriting source. Other cameras onset around 15:40 Pacific supports this candidate.]
+  fg1-10a00c86c0d16e36:
+    independent_incident_id_provisional: candidate-20220302-jim
+    incident_record_ids: [jim_202203]
+    eligibility_confidence: record_supported_sequence_link_inferred
+    resolution_notes: [Clock-qualified clips tentatively one Jim incident; different reference times are not replaced by a common ignition time. Clip timestamps require review.]
+  fg1-f75fae196a35557b:
+    independent_incident_id_provisional: candidate-20220302-jim
+    incident_record_ids: [jim_202203]
+    eligibility_confidence: record_supported_sequence_link_inferred
+    resolution_notes: [0921 versus 1101 names and roughly 100-minute reference separation require timestamp review; same tentative incident as later clips, not two verified ignitions.]
+  fg1-cb084f255ff88d3b:
+    incident_record_ids: [club_20250823]
+    eligibility_confidence: record_supported_sequence_link_inferred
+    resolution_notes: [One candidate event across cameras and imagers; two STARR sequences each contain conflicting reference epochs six minutes apart. Preserve all references and hold those frame labels.]
+  fg1-565300884d4080e9:
+    eligibility: hold_record_conflict
+    incident_record_ids: [border11_20200728]
+    eligibility_confidence: conflicting_source_times
+    resolution_notes: [Official start does not agree with the FIgLib reference or directory date; retain camera-pair relationship but exclude from named eligible estimate pending clarification.]
+  fg1-ebe9c93bd4eac6bf:
+    incident_record_ids: [bonhomme_20200712]
+    eligibility_confidence: record_supported_non_target
+    resolution_notes: [Navy confirms shipboard fire; exclude from wildfire positives and fire-free negatives.]
+  fg1-70db2e9d2f5ffd52:
+    incident_record_ids: [palisades_20250107]
+    eligibility_confidence: record_supported_sequence_link_inferred
+  fg1-931a2a50888e0a3c:
+    incident_record_ids: [emerald_20220210]
+    eligibility_confidence: record_supported_sequence_link_inferred
+  fg1-1b50577a61f09904:
+    incident_record_ids: [bunnie_20230809]
+    eligibility_confidence: record_supported_sequence_link_inferred
+pilot:
+  date: '20261015'
+  cameras: [lp-s-mobo-c, hp-n-mobo-c, om-e-mobo-c]
+  intervals:
+    - {quaver: 4, start_minute: 625, duration_minutes: 12} # 10:25 to 10:37 Pacific
+    - {quaver: 7, start_minute: 1085, duration_minutes: 12} # 18:05 to 18:17 Pacific
+  max_additional_bytes: 100000000
+  budget_already_used_by_task_probes_bytes: 5400 # two public Otay listings fetched before the pilot
+  max_object_bytes: 2000000
+  request_interval_s: 1.0
+  attempts: 3
+camera_site_history:
+  lp:
+    - source_url: https://www.hpwren.ucsd.edu/news/20231231/
+      observation: Lyons Peak appears under 2004 and 2017 archive additions. These are oldest archived-camera records, not exact deployment dates or uninterrupted coverage for this imager.
+  hp:
+    - source_url: https://www.hpwren.ucsd.edu/news/20231231/
+      observation: High Point appears in 2012 and 2017 archive additions; the article also describes a 2023 rebuild. Do not assume unchanged camera hardware or calibration.
+  om:
+    - source_url: https://www.hpwren.ucsd.edu/news/20231231/
+      observation: Otay Mountain appears in 2015 and 2017 archive additions, not proof of continuous individual-camera availability.
+    - source_url: https://www.hpwren.ucsd.edu/news/20260101/
+      observation: Otay Mountain included in 2025 upgrades described as mostly PTZ; effect on this fixed camera is unverified.
+  stgo:
+    - source_url: https://www.hpwren.ucsd.edu/news/20260101/
+      observation: Santiago Peak cameras/infrastructure destroyed during the 2024 Airport Fire; rebuild completed near fall 2025. Treat as a potential hardware/viewpoint discontinuity. Legacy sp IDs remain unmapped.
+weather_requirements:
+  application_status: Academic Open Access and extended-history request already submitted; approval and credentials pending, per user.
+  authenticated_requests_performed_in_task_2_5: false
+  requested_capture_years: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+  earliest_figlib_year: 2016
+  standard_history_lookback_years: 1
+  extended_history_status: Pending approval; entitlement, cost and token/account provisioning unverified. Do not reapply.
+  public_network_candidates:
+    - {network_id: 2, name: RAWS, aggregate_record_start: '1997-01-01'}
+    - {network_id: 1, name: ASOS/AWOS, aggregate_record_start: '1996-12-31'}
+    - {network_id: 81, name: HPWREN, aggregate_record_start: '2004-10-02'}
+    - {network_id: 139, name: SDGE, aggregate_record_start: '2010-01-01'}
+  network_source_url: https://synopticdata.com/demo-page
+  aggregate_record_is_not_station_coverage_or_entitlement: true
+  public_station_candidates:
+    - station_ids: [OTYC1, HP025, OTMSD]
+      region: Otay Mountain
+      camera_site_candidate: om
+      source_url: https://mesowest.utah.edu/cgi-bin/droman/nearby_stns.cgi?lat=32.57611&lon=-116.78667&stn=MAVC1
+      basis: Public Synoptic-aggregated MesoWest list identifies RAWS, HPWREN and SDGE stations with these names; no camera distance calculation or historical pairing performed.
+    - station_ids: [HP002, SDLPK]
+      region: Lyons Peak
+      camera_site_candidate: lp
+      source_url: https://mesowest.utah.edu/cgi-bin/droman/nearby_stns.cgi?lat=32.57611&lon=-116.78667&stn=MAVC1
+      basis: Public names match the site; colocation, sensor history, continuous data and entitlement are not verified.
+    - station_ids: [PAMC1, PAMSD]
+      region: Palomar Mountain
+      camera_site_candidate: hp
+      source_url: https://mesowest.utah.edu/cgi-bin/droman/nearby_stns.cgi?lat=33.06917&lon=-116.74111&stn=WCHC1
+      basis: Public regional candidate names only; not identified as the nearest stations to High Point.
+  station_history_and_variable_coverage_verified: false
+  core_variable_candidates: [air_temp, relative_humidity, wind_speed, wind_direction, wind_gust]
+  optional_variables: [precipitation, pressure, solar_radiation, fuel_temperature, fuel_moisture]
+  variable_note: Candidate concepts, not an assumed universal API schema; check official variables endpoint and per-sensor names/units after approval.
+  expected_cadence: Often hourly RAWS/ASOS, potentially finer SDGE/mesonet; actual station/sensor sampling, averaging windows, QC and gaps require verification. No claim of minute-level historical coverage.
+  metadata_checks_after_approval:
+    - Confirm approved geography includes all retained camera regions, not just the three San Diego pilot sites, and dates back through the earliest retained 2016 events.
+    - Confirm network/sensor entitlement, lookback, expiry, concurrency, station-hours and any cost with Synoptic on the existing request; ask whether existing credentials are provisioned or replacement token needed, never assume token rotation grants history.
+    - Later authorized metadata-only queries should include complete=1, sensorvars=1, stationhistory=1, sitinghistory=1 and historical obrange; include inactive stations and distinguish any-versus-all variable filtering.
+    - Inspect station and per-sensor periods of record, historical coordinates/elevation, relocations, units and QC; period endpoints alone do not establish usable observations.
+    - In a subsequent authorized task, tiny 2016/mid-period/2026 observation checks must inspect returned timestamps and SUMMARY; successful HTTP can still mean entitlement-clipped history.
+  metadata_source_url: https://docs.synopticdata.com/services/metadata
+  limits_source_url: https://docs.synopticdata.com/services/api-performance-and-limits
+  fallback:
+    name: ERA5-Land
+    source_url: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=overview
+    description: Hourly global reanalysis from 1950, 0.1-degree grid (native 9 km); historical fallback, not a substitute for verified local station observations.
+    access_tested: false
+pilot_review:
+  method: Assistant visual inspection of all 72 frames in three contact sheets, plus six native-resolution timestamp headers and two preserved 2020/recent comparison pairs; not expert smoke adjudication or exhaustive full-resolution plume inspection.
+  review_date_local: '2026-11-04'
+  overall_visual_assessment: No obvious localized smoke plume or flame identified at contact-sheet scale; distant diffuse haze remains ambiguous. These are visually plausible negative candidates, not certified smoke-free footage.
+  independent_fire_free_verified: false
+  regional_incident_evidence:
+    source_url: https://www.fire.ca.gov/incidents/2026/10/15/henderson-fire
+    observation: Henderson wildfire in Camp Pendleton, San Diego County, starts at displayed 14:35 on the pilot date and remains active during dusk. Camera-FOV relevance and transported smoke were not established. No county-wide fire-free assertion is justified.
+    absence_of_other_fires_established: false
+  interval_conditions:
+    '20261015_lp-s-mobo-c_Q4_625': [clear_sky, distant_diffuse_haze, sun_glare, lens_vignetting]
+    '20261015_lp-s-mobo-c_Q7_1085': [dusk, dark_foreground, horizon_haze, lens_vignetting]
+    '20261015_hp-n-mobo-c_Q4_625': [clear_sky, distant_haze, lens_vignetting]
+    '20261015_hp-n-mobo-c_Q7_1085': [dusk, small_cloud_patch, dark_foreground, horizon_haze, lens_vignetting]
+    '20261015_om-e-mobo-c_Q4_625': [clear_sky, distant_haze, lens_vignetting]
+    '20261015_om-e-mobo-c_Q7_1085': [dusk, deep_terrain_shadow, horizon_haze, lens_vignetting]
+  conditions_not_demonstrated: [dense_fog, overcast_cloud_motion, rain, full_night, seasonal_diversity]
+  representative_overlay_checks:
+    - {interval_id: 20261015_lp-s-mobo-c_Q4_625, filename_epoch_s: 1792085137, overlay_epoch_s: 1792085137.873, overlay_timezone: PDT}
+    - {interval_id: 20261015_lp-s-mobo-c_Q7_1085, filename_epoch_s: 1792112737, overlay_epoch_s: 1792112742.361, overlay_timezone: PDT}
+    - {interval_id: 20261015_hp-n-mobo-c_Q4_625, filename_epoch_s: 1792085131, overlay_epoch_s: 1792085135.909, overlay_local_display: '2026-10-15 10:25:35.909', overlay_timezone: not_explicit_on_header}
+    - {interval_id: 20261015_hp-n-mobo-c_Q7_1085, filename_epoch_s: 1792112731, overlay_epoch_s: 1792112733.402, overlay_local_display: '2026-10-15 18:05:33.402', overlay_timezone: not_explicit_on_header}
+    - {interval_id: 20261015_om-e-mobo-c_Q4_625, filename_epoch_s: 1792085154, overlay_local_display: '20261015.102554 PDT', overlay_timezone: PDT}
+    - {interval_id: 20261015_om-e-mobo-c_Q7_1085, filename_epoch_s: 1792112754, overlay_local_display: '20261015.180554 PDT', overlay_timezone: PDT}
+  historical_pair_checks:
+    - camera_id: lp-s-mobo-c
+      preserved_sequence_id: 20200727_Border11Fire_lp-s-mobo-c
+      preserved_filename: 1595906705_+00000.jpg
+      observation: Recognizable terrain and tower; framing and overlays differ across 2020/2026. Same ID and visual resemblance do not establish unchanged viewpoint, calibration or location history.
+    - camera_id: om-e-mobo-c
+      preserved_sequence_id: 20200727_Border11Fire_om-e-mobo-c
+      preserved_filename: 1595906737_+00000.jpg
+      observation: Recognizable foreground ridge and distant terrain, with framing/light/overlay differences. Geometric equivalence unverified; no image registration performed.
+  hp_historical_matching: Exact ID occurs in FIgLib in 2017–2026 and in current catalog; no older HP-N image downloaded or visually compared in Task 2.5.

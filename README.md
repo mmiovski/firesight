@@ -55,3 +55,24 @@ python scripts/figlib_group_events.py
 ```
 
 The inventory command collects serial, cached HTML listings and archive HEAD metadata; it does not download archive bodies. Metadata is stored in `data/interim/figlib/feasibility/` (ignored). Group IDs are provisional, preserve each camera's reference times, and keep ambiguous relationships explicit. Guard components identify possible leakage risks for future review; no dataset splits are assigned. See `reports/data_audit/acquisition_feasibility.md` for source availability, storage estimates, negative-footage probes, Synoptic limitations, and the proposed Delta strategy. No full acquisition or cluster connection is started by these commands.
+
+
+## Feasibility resolution (Task 2.5)
+
+```sh
+python scripts/figlib_feasibility.py
+python scripts/hpwren_negative_pilot.py --offline
+```
+
+`configs/feasibility.yaml` records reviewed eligibility decisions, public sources, camera-history caveats, and the pinned pilot selection. The first command reuses the existing frozen inventories without HTTP. The second verifies the cached pilot and reproduces metadata; omit `--offline` only to acquire missing pilot files within a persistent 100 MB transfer budget. Generated manifests and review images are under ignored `data/interim/figlib/resolution/`; JPEGs are under ignored `data/raw/hpwren_pilot/`. No fire or fire-free labels are certified. See `reports/data_audit/data_feasibility_resolution.md` for the assessment and remaining prerequisites. Synoptic approval and credentials remain pending; these utilities never call weather APIs.
+
+## Incident resolution (Task 2.6)
+
+```sh
+python scripts/collect_incident_records.py --offline
+python scripts/incident_review_images.py --offline
+python scripts/resolve_incidents.py
+python scripts/finalize_incident_resolution.py
+```
+
+These commands reproduce the audit from cached sources. `configs/incident_resolution.yaml` records provisional decisions separately from Task 2.5. Outputs are under ignored `data/interim/figlib/incident_resolution_v1/`; new JPEGs are under ignored `data/raw/incident_resolution_v1/`. Without `--offline`, acquisition shares a persistent 100 MB task budget. Never reset its ledger to resume acquisition. Statewide temporal matches and publisher offsets do not supply verified incident identities or smoke labels. See `reports/data_audit/incident_resolution.md` for results, anomaly holds and the manual review queue.
