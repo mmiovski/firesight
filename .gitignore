@@ -1,5 +1,5 @@
 # Local Python runtimes and environments
-.venv/
+.venv
 venv/
 env/
 .python/
@@ -50,6 +50,7 @@ coverage.xml
 !/reports/data_audit/acquisition_feasibility.md
 !/reports/data_audit/data_feasibility_resolution.md
 !/reports/data_audit/incident_resolution.md
+!/reports/data_audit/delta_preparation.md
 /outputs/
 /artifacts/
 /checkpoints/

@@ -76,3 +76,14 @@ python scripts/finalize_incident_resolution.py
 ```
 
 These commands reproduce the audit from cached sources. `configs/incident_resolution.yaml` records provisional decisions separately from Task 2.5. Outputs are under ignored `data/interim/figlib/incident_resolution_v1/`; new JPEGs are under ignored `data/raw/incident_resolution_v1/`. Without `--offline`, acquisition shares a persistent 100 MB task budget. Never reset its ledger to resume acquisition. Statewide temporal matches and publisher offsets do not supply verified incident identities or smoke labels. See `reports/data_audit/incident_resolution.md` for results, anomaly holds and the manual review queue.
+
+## Delta preparation (Task 3)
+
+`configs/delta.yaml` keeps raw/processed data on HDD and canonical intermediate manifests under the project results directory; local defaults remain in `configs/data.yaml`. The Delta `.venv` entry point links to an HDD environment to avoid heavy home-filesystem package I/O; use `.venv/bin/python` directly after setup succeeds.
+
+```sh
+.venv/bin/python scripts/figlib_archive_probe.py --config configs/delta.yaml --seed-only
+.venv/bin/python scripts/figlib_archive_probe.py --config configs/delta.yaml
+```
+
+The first command checkpoints one MiB; the second resumes the single configured archive, verifies gzip/tar and three JPEGs, and creates a verified receipt. The persistent transfer cap is 200 MB. Existing verified archives are hashed and reused; conflicting or uncheckpointed files require inspection. This probe does not acquire the collection. See `reports/data_audit/delta_preparation.md` for measured results and remaining prerequisites.
