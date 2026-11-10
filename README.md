@@ -87,3 +87,18 @@ These commands reproduce the audit from cached sources. `configs/incident_resolu
 ```
 
 The first command checkpoints one MiB; the second resumes the single configured archive, verifies gzip/tar and three JPEGs, and creates a verified receipt. The persistent transfer cap is 200 MB. Existing verified archives are hashed and reused; conflicting or uncheckpointed files require inspection. This probe does not acquire the collection. See `reports/data_audit/delta_preparation.md` for measured results and remaining prerequisites.
+
+## Batched FIgLib acquisition (Task 4)
+
+```sh
+.venv/bin/python scripts/figlib_acquire.py plan
+.venv/bin/python scripts/figlib_acquire.py status
+```
+
+`configs/acquisition.yaml` separates the ignored ledger, Mac staging and Delta data/receipt paths. The official Globus CLI is isolated in `.cache/globus-cli/` and uses the `firesight` login profile. The first manual batch and one automated two-archive validation batch are verified; full acquisition awaits review.
+
+`automate` requires a persistent run ID and explicit batch limit. It checks disk/shared quotas, stages bounded batches, validates the exact CLI request, persists submission/task IDs, monitors Globus, independently verifies Delta and removes only freshly verified staging files and their hard links. Receipt imports alone never authorize cleanup. Restart with identical arguments; completed runs do no further work. Runs stop at verified inventory exhaustion or their batch limit and report any remaining unverified scope. Production checks retain SHA-256/gzip/tar safeguards while deferring JPEG decoding to later processing; verification has bounded remote/client deadlines. Defaults are 1.5 GB batches and a 2 GB transfer budget. Unresolved Resort imagery remains in raw scope with its scientific quarantine and eligibility holds preserved; the empty placeholder remains excluded.
+
+See `reports/data_audit/figlib_full_acquisition.md` for measured results, safe replay commands, authentication and recovery requirements. Delta is temporary: export and verify required artifacts elsewhere before separately authorized final cleanup.
+
+`python scripts/figlib_acquire_run.py` is the authorized full-run entry point. It uses the same restartable batch engine, records progress in `.cache/task4_full_launch/`, stops safely on blockers and updates the audit after complete-scope reconciliation. Keep the Mac available and Globus Connect Personal running.

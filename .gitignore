@@ -51,6 +51,7 @@ coverage.xml
 !/reports/data_audit/data_feasibility_resolution.md
 !/reports/data_audit/incident_resolution.md
 !/reports/data_audit/delta_preparation.md
+!/reports/data_audit/figlib_full_acquisition.md
 /outputs/
 /artifacts/
 /checkpoints/
