@@ -18,6 +18,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+auxiliary = ["cdsapi>=0.7.7", "pyproj>=3.6"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

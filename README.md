@@ -102,3 +102,6 @@ The first command checkpoints one MiB; the second resumes the single configured 
 See `reports/data_audit/figlib_full_acquisition.md` for measured results, safe replay commands, authentication and recovery requirements. Delta is temporary: export and verify required artifacts elsewhere before separately authorized final cleanup.
 
 `python scripts/figlib_acquire_run.py` is the authorized full-run entry point. It uses the same restartable batch engine, records progress in `.cache/task4_full_launch/`, stops safely on blockers and updates the audit after complete-scope reconciliation. Keep the Mac available and Globus Connect Personal running.
+
+
+Task 5 source-access pilots are configured in `configs/auxiliary.yaml`; install optional support with `pip install -e '.[dev,auxiliary]'`. See [remaining data sources](reports/data_audit/remaining_data_sources.md) for bounded commands, observed coverage and limitations. CDS credentials belong only in the private user configuration, never in this repository. Candidate negatives, weather, camera history and terrain/land cover remain separate; no final training alignment is created.

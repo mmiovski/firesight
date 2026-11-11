@@ -52,6 +52,7 @@ coverage.xml
 !/reports/data_audit/incident_resolution.md
 !/reports/data_audit/delta_preparation.md
 !/reports/data_audit/figlib_full_acquisition.md
+!/reports/data_audit/remaining_data_sources.md
 /outputs/
 /artifacts/
 /checkpoints/
@@ -59,3 +60,6 @@ coverage.xml
 /logs/
 *.log
 .DS_Store
+
+# Copernicus account configuration must remain private
+.cdsapirc
