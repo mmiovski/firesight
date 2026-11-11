@@ -425,7 +425,8 @@ def test_inventory_exhausted_before_batch_limit_completes_without_another_task(t
     result=step()
     assert result['complete'] and result['status']=='COMPLETE'
     assert result['completion_reason']=='inventory_verified'
-    assert result['scope_progress']=={'scope_archives':3,'verified_archives':3,
+    assert result['scope_progress']=={'original_scope_archives':3,'excluded_archives':0,
+                                      'scope_archives':3,'verified_archives':3,
                                       'remaining_archives':0,'inventory_complete':True}
     assert len(result['batches'])==1 and len(cli.submissions)==1
     counts=(len(session.gets),len(delta.requests));before=file_hash(path)

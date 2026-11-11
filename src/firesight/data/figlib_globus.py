@@ -355,14 +355,21 @@ def cleanup_verified(catalog_path, staging, identifier, verifier, payload, recei
 
 
 def acquisition_progress(catalog):
-    """Count verified raw objects, including scientific holds; exclude only empty placeholders."""
-    scope = [r for r in catalog['objects'].values()
-             if not (r['phase'] == 'empty_placeholder' and r.get('expected_jpegs') == 0)]
+    """Separate active verification from explicit, evidence-bound source exclusions."""
+    from .figlib_source_exclusion import is_excluded
+    original = [r for r in catalog['objects'].values()
+                if not (r['phase'] == 'empty_placeholder' and r.get('expected_jpegs') == 0)]
+    excluded = [r for r in original if is_excluded(r, catalog)]
+    scope = [r for r in original if not is_excluded(r, catalog)]
     verified = 0
     for row in scope:
         proof = row.get('verification', {})
         integrity = proof.get('integrity', {})
         digest = row.get('sha256', '')
+        if 'raw_member_preservation' in row:
+            from .figlib_bernardo_preservation import receipt_matches_policy
+            if not receipt_matches_policy(row, integrity):
+                continue
         if (row['status'] == 'completed'
                 and row['phase'] in ('destination_verified', 'existing_delta_verified')
                 and proof.get('status') == 'completed'
@@ -374,7 +381,8 @@ def acquisition_progress(catalog):
                 and integrity.get('gzip_crc_eof') is True
                 and integrity.get('safe_tar_members') is True):
             verified += 1
-    return {'scope_archives': len(scope), 'verified_archives': verified,
+    return {'original_scope_archives': len(original), 'excluded_archives': len(excluded),
+            'scope_archives': len(scope), 'verified_archives': verified,
             'remaining_archives': len(scope) - verified, 'inventory_complete': verified == len(scope)}
 
 
@@ -419,7 +427,7 @@ def automate(config, catalog_path, staging, run_path, *, max_batches=1, sequence
                 and acquisition_progress({'objects': {k: catalog['objects'][k]
                     for k in catalog['batches'][key]['object_ids']}})['inventory_complete']
                 for key in run['batches'])
-            if done and config.get('delta_catalog'):
+            if (done or progress['excluded_archives']) and config.get('delta_catalog'):
                 with catalog_lock(catalog_path):
                     publication = delta.call('ledger', {'path': config['delta_catalog'],
                         'catalog': read_json(catalog_path), 'new_sha256': file_hash(catalog_path),
@@ -435,9 +443,20 @@ def automate(config, catalog_path, staging, run_path, *, max_batches=1, sequence
             return run
 
         catalog = read_json(catalog_path)
+        # Recover an interruption after local exclusion commit / durable publication,
+        # before touching staging. CAS accepts only the prior ledger or this exact state.
+        if len(catalog.get('scope_revisions', [])) > run.get('published_scope_revision_count', 0):
+            with catalog_lock(catalog_path):
+                publication = delta.call('ledger', {'path':config['delta_catalog'], 'catalog':catalog,
+                    'new_sha256':file_hash(catalog_path), 'expected_sha256':run.get('delta_catalog_sha256')})
+            run.update(delta_catalog_sha256=publication['sha256'], publication=publication,
+                       published_scope_revision_count=len(catalog['scope_revisions']))
+            save_json(run_path, run)
         active = next((catalog['batches'][key] for key in run['batches']
-                       if not catalog['batches'][key].get('cleanup', {}).get('complete')), None)
-        if (active is None and not run.get('staging_started')
+                       if not catalog['batches'][key].get('cleanup', {}).get('complete')
+                       and catalog['batches'][key]['phase'] != 'excluded_only'), None)
+        if (active is None and not any(b['phase'] not in ('destination_verified', 'excluded_only')
+                                      for b in catalog['batches'].values())
                 and acquisition_progress(catalog)['inventory_complete']):
             # Exhaustion is a success only with current verification evidence for EVERY
             # in-scope object. Never infer it from an empty pending-candidate list.
@@ -465,7 +484,7 @@ def automate(config, catalog_path, staging, run_path, *, max_batches=1, sequence
                 run['delta_catalog_sha256'] = capacity.get('catalog_sha256')
                 run['initial_capacity'] = capacity
                 save_json(run_path, run)
-            open_ids = [key for key in catalog['batches'] if catalog['batches'][key]['phase'] != 'destination_verified']
+            open_ids = [key for key in catalog['batches'] if catalog['batches'][key]['phase'] not in ('destination_verified', 'excluded_only')]
             if any(key in run['existing_batches'] for key in open_ids):
                 raise ValueError('Finish existing batch separately; this run cannot adopt it')
             active = stage_batch(catalog_path, staging, config['acquisition'], bulk=True,

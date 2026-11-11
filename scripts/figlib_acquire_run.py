@@ -13,7 +13,7 @@ from uuid import uuid4
 
 import yaml
 
-from firesight.data.figlib_acquisition import catalog_lock, file_hash, now, read_json, save_json
+from firesight.data.figlib_acquisition import catalog_lock, file_hash, now, read_json, save_json, IntegrityFailure
 from firesight.data.figlib_globus import acquisition_progress, automate, DeltaSSH, command
 
 REPO = Path(__file__).resolve().parents[1]
@@ -22,6 +22,7 @@ END = '<!-- FIRESIGHT_FULL_EXECUTION_END -->'
 
 
 def snapshot(catalog, run_id, status, error=None):
+    from firesight.data.figlib_source_exclusion import is_excluded
     progress = acquisition_progress(catalog)
     verified = [r for r in catalog['objects'].values() if r['status'] == 'completed'
                 and acquisition_progress({'objects': {r['object_id']: r}})['verified_archives'] == 1]
@@ -36,6 +37,14 @@ def snapshot(catalog, run_id, status, error=None):
                 'phase': r['phase'], 'last_errors': r.get('errors', [])[-2:]}
                 for r in catalog['objects'].values() if r['status'] in ('failed', 'quarantined')
                 and r['phase'] != 'empty_placeholder'],
+            'source_metadata_revisions': [{'sequence_ids': r['sequence_ids'],
+                'revision_id': revision['revision_id'],
+                'original_expected_jpegs': revision['original_expectations']['expected_jpegs'],
+                'corrected_expected_jpegs': revision['revalidation']['jpeg_count'],
+                'evidence_delta': revision['evidence_delta']}
+                for r in catalog['objects'].values() for revision in r.get('source_metadata_revisions', [])],
+            'source_exclusions': [{'sequence_ids':r['sequence_ids'], **r['source_exclusion']}
+                for r in catalog['objects'].values() if is_excluded(r,catalog)],
             'empty_placeholders': sum(r['phase'] == 'empty_placeholder' for r in catalog['objects'].values()),
             'batches': [{'batch_id': key, 'phase': b['phase'], 'archive_count': len(b['object_ids']),
                 'expected_bytes': b.get('expected_bytes'), 'body_bytes_observed': b.get('body_bytes_observed'),
@@ -58,12 +67,19 @@ def update_report(path, value):
         'bulk JPEG decoding and scientific labeling remain deferred.', '',
         f"Scientific-quarantine records: {len(value['scientific_quarantine'])}; "
         f"unverified failure/hold records: {len(value['unverified_holds'])}; "
-        f"excluded empty placeholders: {value['empty_placeholders']}.", '',
+        f"excluded empty placeholders: {value['empty_placeholders']}; "
+        f"explicit source exclusions: {scope.get('excluded_archives',0)} of {scope.get('original_scope_archives',scope['scope_archives'])} original nonempty archives.", '',
         '| Batch | Archives | Globus task | Status | Cleanup |', '| --- | ---: | --- | --- | --- |']
     for row in value['batches']:
         task = row['task_id'] or 'not submitted / historical manual transfer'
         lines.append(f"| {row['batch_id']} | {row['archive_count']} | {task} | "
                      f"{row['globus_status'] or row['phase']} | {row['cleanup_complete']} |")
+    for excluded in value.get('source_exclusions', []):
+        lines.append(f"- Excluded `{','.join(excluded['sequence_ids'])}`: {excluded['reason']}; evidence `{excluded['evidence_delta']}`. Not verified or scientifically eligible.")
+    revisions = value.get('source_metadata_revisions', [])
+    lines += ['', f'Source metadata corrections: {len(revisions)}. Each retains original evidence and an exact per-archive reconciliation.']
+    for revision in revisions:
+        lines.append(f"- `{revision['revision_id']}`: {revision['original_expected_jpegs']} → {revision['corrected_expected_jpegs']} JPEGs; evidence: `{revision['evidence_delta']}`.")
     lines += ['', 'The first pilot batch is retained. Only newly verified staging payloads and their owned '
               'hard links may be removed. No remote data deletion is performed.', '']
     if value.get('storage'):
@@ -102,7 +118,8 @@ def storage_summary(config, expected_sha256):
     allowed = Path(config['delta_destination']).parent.resolve()
     seen = set();logical = allocated = count = 0
     for row in catalog['objects'].values():
-        if row['phase'] == 'empty_placeholder':continue
+        from firesight.data.figlib_source_exclusion import is_excluded
+        if row['phase'] == 'empty_placeholder' or is_excluded(row,catalog):continue
         archive = Path(row['destination_path'])
         if archive.is_symlink() or not archive.resolve().is_relative_to(allowed) or not archive.is_file():
             raise ValueError('Unowned/missing final archive path')
@@ -116,6 +133,19 @@ def storage_summary(config, expected_sha256):
     manifests = sum(p.stat().st_blocks * 512 for p in manifest_root.rglob('*') if p.is_file() and not p.is_symlink())
     return {'archive_count': count, 'logical_bytes': logical, 'allocated_bytes': allocated,
             'manifest_allocated_bytes': manifests, 'catalog_sha256': expected_sha256}
+
+
+def recover_source_metadata(config, catalog, run_path):
+    from firesight.data.figlib_listing_revision import reconcile_failed_listing, MetadataReconciliationRefused
+    revision_config = {**config, 'inventory': str(REPO / config['inventory'])}
+    try:
+        return reconcile_failed_listing(revision_config, catalog, run_path)
+    except MetadataReconciliationRefused as refusal:
+        from firesight.data.figlib_source_exclusion import enabled, exclude_failed_source
+        if not enabled(read_json(catalog)):
+            raise
+        return exclude_failed_source(revision_config, catalog, run_path,
+            'Ordinary metadata reconciliation could not establish exact source membership/annotations: ' + str(refusal))
 
 
 def run(config, run_id, output, report):
@@ -142,8 +172,30 @@ def run(config, run_id, output, report):
         try:
             emit('STARTING', report_update=True);thread.start()
             while True:
-                result = automate(config, catalog, Path(config['staging_root']), run_path,
-                                  max_batches=525)
+                from firesight.data.figlib_source_exclusion import enabled, SEMANTIC_FAILURES
+                state = read_json(catalog)
+                # Recover a crash after staging journals a failure but before its
+                # exception handler runs; never retry operational/structural failures.
+                recoverable = enabled(state) and any(
+                    r['status'] == 'quarantined' and r['phase'] == 'staging_failure'
+                    and r.get('errors', [])[-1:]
+                    and r['errors'][-1]['type'] == 'IntegrityFailure'
+                    and r['errors'][-1]['message'] in SEMANTIC_FAILURES
+                    for r in state['objects'].values())
+                if recoverable:
+                    emit('RECONCILING_LISTING', report_update=True)
+                    revision = recover_source_metadata(config, catalog, run_path)
+                    print(json.dumps({'utc':now(), 'source_metadata_revision':revision}), flush=True)
+                    continue
+                try:
+                    result = automate(config, catalog, Path(config['staging_root']), run_path,
+                                      max_batches=525)
+                except IntegrityFailure:
+                    emit('RECONCILING_LISTING', report_update=True)
+                    revision = recover_source_metadata(config, catalog, run_path)
+                    print(json.dumps({'utc': now(), 'source_metadata_revision': revision}), flush=True)
+                    emit('RUNNING', report_update=True)
+                    continue
                 emit('RUNNING', report_update=True)
                 if result['complete']:
                     stop.set();thread.join()

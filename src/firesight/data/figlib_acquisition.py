@@ -217,6 +217,9 @@ def validate_tgz(path, record, max_expanded_bytes=1_000_000_000, decode_jpegs=Fa
         for member in members:
             if member.isfile() and member.name.lower().endswith(('.jpg', '.jpeg')):
                 names.append(PurePosixPath(member.name).name)
+    if 'raw_member_preservation' in record:
+        from .figlib_bernardo_preservation import validate_preservation
+        return validate_preservation(path, record, members, expanded, decode_jpegs=decode_jpegs)
     if len(names) != len(set(names)):
         raise ValueError('Duplicate JPEG basenames')
     if record['expected_jpegs'] is not None and len(names) != record['expected_jpegs']:
@@ -420,6 +423,12 @@ def manifest_for(catalog, batch):
         quarantine = catalog['objects'][row['object_id']].get('scientific_quarantine')
         if quarantine:
             row['scientific_quarantine'] = quarantine
+        revisions = catalog['objects'][row['object_id']].get('source_metadata_revisions')
+        if revisions:
+            row['source_metadata_revisions'] = revisions
+        preservation = catalog['objects'][row['object_id']].get('raw_member_preservation')
+        if preservation is not None:
+            row['raw_member_preservation'] = preservation
     return result
 
 
@@ -440,7 +449,7 @@ def stage_batch(catalog_path, staging, settings, sequence=None, bulk=False,
         count = max_archives if max_archives is not None else (settings['max_archives'] if bulk else 1)
         if min(limit, budget, count) <= 0 or (not bulk and (limit > 200_000_000 or budget > 200_000_000 or count != 1)):
             raise ValueError('Validation is limited to one archive and 200 MB')
-        open_batches = [b for b in catalog['batches'].values() if b['phase'] != 'destination_verified']
+        open_batches = [b for b in catalog['batches'].values() if b['phase'] not in ('destination_verified', 'excluded_only')]
         if open_batches:
             batch = open_batches[0]
             if batch.get('automation_owner') != owner:
@@ -637,6 +646,10 @@ def apply_verification(catalog, receipt, digest):
                 raise ValueError('Receipt checksum/length differs from staged source')
             if not row['integrity']['gzip_crc_eof'] or not row['integrity']['safe_tar_members']:
                 raise ValueError('Receipt lacks integrity checks')
+            if 'raw_member_preservation' in record:
+                from .figlib_bernardo_preservation import receipt_matches_policy
+                if not receipt_matches_policy(record, row['integrity']):
+                    raise ValueError('Receipt lacks pinned raw-preservation verification')
         elif row['status'] != 'failed':
             raise ValueError('Unsupported verification status')
         watermark = record.get('receipt_watermark')

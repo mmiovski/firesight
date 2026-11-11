@@ -13,6 +13,9 @@ def main():
         result = delta_preflight(payload)
     elif mode == 'verify':
         result = delta_verify(payload)
+    elif mode == 'revision-evidence':
+        from firesight.data.figlib_listing_revision import store_evidence
+        result = store_evidence(payload)
     elif mode == 'ledger':
         result = publish_catalog(payload)
     elif mode == 'capacity':
