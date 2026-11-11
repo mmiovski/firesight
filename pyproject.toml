@@ -19,6 +19,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 auxiliary = ["cdsapi>=0.7.7", "pyproj>=3.6"]
+terrain = ["rasterio>=1.4,<1.5"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

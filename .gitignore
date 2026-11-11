@@ -53,6 +53,7 @@ coverage.xml
 !/reports/data_audit/delta_preparation.md
 !/reports/data_audit/figlib_full_acquisition.md
 !/reports/data_audit/remaining_data_sources.md
+!/reports/data_audit/auxiliary_full_acquisition.md
 /outputs/
 /artifacts/
 /checkpoints/
