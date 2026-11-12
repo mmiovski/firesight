@@ -65,3 +65,6 @@ coverage.xml
 
 # Copernicus account configuration must remain private
 .cdsapirc
+
+# Reviewed human-readable Task 8 audit
+!/reports/data_audit/label_adjudication.md
