@@ -1,0 +1,32 @@
+schema_version: 1
+catalog_sha256: 99625f5cac17372864308f469a2289bd7e39c6e199ffce61bbda82849712dbcc
+catalog: /projects/bidb/mmiovski/firesight/manifests/interim/figlib/acquisition_v1/catalog.json
+cache_root: /work/hdd/bidb/mmiovski/firesight/processed/dataset_preparation/v1/figlib
+metadata_root: /projects/bidb/mmiovski/firesight/manifests/dataset_preparation/v1
+compute:
+  account: bidb-delta-gpu
+  partition: gpuA40x4-interactive,gpuA100x4-interactive
+  nodes: 1
+  gpus: 1
+  cpus: 8
+  memory: 32G
+  maximum_walltime: '01:00:00'
+  workers: 8
+  cpu_preparation_in_gpu_allocation_explicitly_authorized: true
+  training: false
+policy:
+  preserve_literal_archive_members: true
+  overwrite_conflicts: false
+  smoke_labels_from_offsets: false
+  final_multimodal_construction: false
+  scientific_quarantines_preserved: true
+  source_anomaly_exclusions_preserved: true
+alignment_proposal:
+  time_zone: UTC
+  weather_endpoint: floor_to_last_completed_hour
+  weather_context_hours: 24
+  weather_spatial_match: existing_nearest_0.1_degree_grid_node
+  coordinates: current_proxy_until_historical_location_verified
+  nlcd_year: prior_local_event_year_fixed_across_event_images
+  terrain: source_version_and_resolution_preserved
+  split_unit: incident_risk_component_augmented_with_duplicate_observation_edges
