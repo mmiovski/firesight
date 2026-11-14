@@ -1,0 +1,41 @@
+version: task9-two-split-soft-supervision-v4
+parent_dataset: data/processed/multimodal/v3_auto
+output_dataset: data/processed/multimodal/v4_two_split
+scope:
+  uncertain_figlib_requested: 23742
+  human_training_requested: 965
+  pseudo_test_requested: 7261
+  human_test_requested: 667
+  combined_test_before_conflicts: 7928
+allocation:
+  test_priority: true
+  group_guard: existing_components_plus_encoded_pixel_camera_epoch_physical_event_edges
+  additional_guard: reserve_shared_test_weather_contexts
+  duplicate_priority: human_then_lexical_image_key
+  exclude_for_low_confidence: false
+  missing_modalities: explicit_masks_same_cohort
+supervision:
+  objective: binary_cross_entropy_logit_smoke_minus_logit_no_smoke
+  human: hard_0_or_1_weight_1
+  uncertain: preserved_teacher_smoke_probability_float32
+  uncertain_base_weight: 0.25
+  confidence_factor: 0.25_plus_0.75_abs_2p_minus_1
+  outside_feature_support_multiplier: 0.5
+  isolated_flip_multiplier: 0.5
+  unresolved_scientific_hold_multiplier: 0.5
+  minimum_nonzero_weight: 0.01
+  reduction: weighted_fixed_batch_mean
+training:
+  ablation_order:
+  - image
+  - image_lora
+  - temporal_lora
+  - full_lora_gate
+  config_root: configs/ablations/two_split
+  full_runs_authorized: false
+  validation_phase: false
+  epochs_each: 20
+  checkpoint_selection: final_fixed_epoch
+  decision_threshold: 0.5
+  transfer_policy: strict_copy_then_freeze
+  stage_policy: frozen_staged_v1

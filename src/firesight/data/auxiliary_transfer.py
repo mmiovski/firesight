@@ -46,7 +46,7 @@ REMOTE_FILES = r'''
 import json,sys,hashlib,os
 from pathlib import Path
 v=json.load(sys.stdin);root=Path(v['root'])
-assert str(root) in ['/work/hdd/bidb/mmiovski/firesight/raw/auxiliary_task6/v1','/work/hdd/bidb/mmiovski/firesight/processed/auxiliary_task6/v1','/work/hdd/bidb/mmiovski/firesight/raw/auxiliary_task6/sojr_tnm_v1','/work/hdd/bidb/mmiovski/firesight/processed/auxiliary_task6/sojr_tnm_v1']
+assert str(root) in ['/work/hdd/bidb/mmiovski/firesight/raw/auxiliary_task8b/v1','/work/hdd/bidb/mmiovski/firesight/raw/auxiliary_task6/v1','/work/hdd/bidb/mmiovski/firesight/processed/auxiliary_task6/v1','/work/hdd/bidb/mmiovski/firesight/raw/auxiliary_task6/sojr_tnm_v1','/work/hdd/bidb/mmiovski/firesight/processed/auxiliary_task6/sojr_tnm_v1']
 assert not root.is_symlink() and root.resolve()==root
 owner={'run_id':v['run_id'],'manifest_sha256':v['manifest_sha256']};marker=root/'.firesight-task6-owner.json'
 if root.exists() and any(root.iterdir()):assert marker.is_file() and json.loads(marker.read_text())==owner,'Unowned destination'

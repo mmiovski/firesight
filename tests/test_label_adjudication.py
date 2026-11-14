@@ -21,9 +21,14 @@ def test_low_confidence_requires_uncertain():
  r=review();r['confidence']='low'
  with pytest.raises(ValueError):validate_review(r,CELL,REG)
 def test_assistant_not_independent():assert not adjudicate([review(),review()],REG)['independent_verified']
-def test_human_agreement():
- r=review();r['reviewer_id']='human'
- assert adjudicate([review(),r],REG)['independent_verified']
+def test_assistant_plus_one_human_is_not_independent():
+ r=review();r.update(reviewer_id='human',full_context_verified=True,blind_independent_review=True)
+ assert not adjudicate([review(),r],REG)['independent_verified']
+def test_two_blinded_humans_can_supply_agreement_candidate():
+ registry={**REG,'human2':{'kind':'human'}}
+ first=review();first.update(reviewer_id='human',full_context_verified=True,blind_independent_review=True)
+ second={**first,'reviewer_id':'human2'}
+ assert adjudicate([first,second],registry)['independent_verified']
 def test_conflict_is_uncertain():
  r=review();r.update(reviewer_id='human',label='no_visible_smoke')
  assert adjudicate([review(),r],REG)['label']=='uncertain'

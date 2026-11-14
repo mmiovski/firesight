@@ -52,7 +52,10 @@ def test_final_storage_requires_verified_ledger_and_reconciles_existing_files(tm
     config={'delta_catalog':str(catalog),'delta_destination':str(raw),'delta_receipts':str(receipts)}
     summary=runner.storage_summary(config,file_hash(catalog))
     assert summary['archive_count']==1 and summary['logical_bytes']==len(body)
-    assert summary['allocated_bytes']>=len(body) and summary['manifest_allocated_bytes']>0
+    # Compression/tail packing may allocate fewer bytes than the logical length.
+    assert summary['allocated_bytes']==archive.stat().st_blocks*512
+    expected_manifests=sum(p.stat().st_blocks*512 for p in receipts.parent.rglob('*') if p.is_file() and not p.is_symlink())
+    assert summary['manifest_allocated_bytes']==expected_manifests
     with pytest.raises(ValueError,match='ledger differs'):runner.storage_summary(config,'0'*64)
     archive.write_bytes(b'changed')
     with pytest.raises(ValueError,match='size mismatch'):runner.storage_summary(config,file_hash(catalog))

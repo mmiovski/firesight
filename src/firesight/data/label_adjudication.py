@@ -86,7 +86,13 @@ def adjudicate(reviews, reviewers):
         return {'label':'uncertain','status':'unreviewed' if not reviews else 'uncertain_or_conflicting','independent_verified':False}
     label = next(iter(decisive))
     agreeing = [v for v in votes if v[1]==label and v[2]]
-    independent = len(agreeing)>=2 and any(reviewers[v[0]]['kind']=='human' for v in agreeing)
+    # AI/assistant evidence cannot supply a second human vote, even when its
+    # imported form self-reports an independent review.
+    human_agreeing = [v for v in agreeing if reviewers[v[0]]['kind']=='human'
+                      and reviewers[v[0]].get('independence_eligible', True)
+                      and any(r.get('full_context_verified') is True and r.get('blind_independent_review') is True
+                              for r in by_reviewer[v[0]])]
+    independent = len(human_agreeing)>=2
     # A second assessor's uncertainty prevents declaring consensus.
     independent = independent and all(v[1]==label and v[2] for v in votes)
     return {'label':label,'status':'independently_verified' if independent else 'single_assessor_supported','independent_verified':independent}

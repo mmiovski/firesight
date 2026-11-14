@@ -68,3 +68,18 @@ coverage.xml
 
 # Reviewed human-readable Task 8 audit
 !/reports/data_audit/label_adjudication.md
+
+# Task 8B reviewed audit
+!/reports/data_audit/scaled_label_adjudication.md
+
+# Human-primary annotation review audit
+!/reports/data_audit/human_review_results.md
+
+# Task 9 alignment and bounded training verification
+!/reports/data_audit/multimodal_alignment.md
+
+# Binary automatic-labeling and expanded dataset audit
+!/reports/data_audit/automatic_labeling.md
+
+# Revised Task 9 dataset allocation audit
+!/reports/data_audit/dataset_allocation.md
