@@ -1,0 +1,10 @@
+{
+  "all_training_weights_positive": true,
+  "event_duplicate_context_weather_separation": true,
+  "past_only_temporal_windows_and_UTC_weather": true,
+  "same_cohort_all_four_modes": true,
+  "source_probabilities_labels_hashes_unchanged": true,
+  "status": "PASSED",
+  "test_training_weights_zero": true,
+  "two_partitions_only": true
+}

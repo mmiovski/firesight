@@ -1,0 +1,299 @@
+[
+  {
+    "location": [
+      32.6,
+      -116.8
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/741dfedb3227b7cf48defc77df646c6c99beb3131f84ee47f619371d65163e32.zip",
+    "requested_hours": 1131,
+    "sha256": "93eee0be3ba8893f9f9abe90661005383fda82b7775f5a149e7b0a5a23e909ef"
+  },
+  {
+    "location": [
+      32.6,
+      -116.3
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/c5501325b8ed55cf0168d7cc94c9bc231226e834a1d37a77c64ca903a42302e4.zip",
+    "requested_hours": 159,
+    "sha256": "a3c05bb1eefb73f97a3a67c33e8dd05cb4af5ddf55cd965f7fd6f39d68cf9476"
+  },
+  {
+    "location": [
+      32.7,
+      -116.9
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/a7db289ee24bcb3e6cc17fb8078564f9916db8fc8c19cec120931328bf6e6871.zip",
+    "requested_hours": 589,
+    "sha256": "f208d4d998dc5f4597236a5ab1d55eb39f12523d2350f644fc19ff50e4405b56"
+  },
+  {
+    "location": [
+      32.7,
+      -116.8
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/f1b238becd16d1c32cf537bead3cf4a717268451840c555edd1c7b58c690a749.zip",
+    "requested_hours": 795,
+    "sha256": "e962e9f010d97a303dfaf696b50feb77594a2de5efb047aefa3b104f4fd8936f"
+  },
+  {
+    "location": [
+      32.7,
+      -116.6
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/d4be4bda49956b822086802d3da33ade9b617e532322a86c265c8b808500583c.zip",
+    "requested_hours": 757,
+    "sha256": "c05fb6db5c62881cf9c5b307661b200c4cb63ed4cf73a7513747612d64eb0c62"
+  },
+  {
+    "location": [
+      32.8,
+      -116.4
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/79044a6b247d925e224d7cdfe93a43a39f04e114cc27508e77327d8e4e45d577.zip",
+    "requested_hours": 278,
+    "sha256": "332f6b4628091a057783b368f48e9743d1991eb56f5f19c20de62dc6f4e2fbdb"
+  },
+  {
+    "location": [
+      32.9,
+      -117.2
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/b27d67d807d94cc5fd762eb529a030c1e73e4d017fe671d0527fe4ac39e8a161.zip",
+    "requested_hours": 151,
+    "sha256": "1cd799ce87f60210d148058d83f376845fa04c027807c70ecdb2a8f14b90ba30"
+  },
+  {
+    "location": [
+      32.9,
+      -116.6
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/61d3e713783145e0dad8c8c1addbed29cadf41b3202a6c8a0bc876f1f1b238f7.zip",
+    "requested_hours": 202,
+    "sha256": "fd6cfd4b34b3693ea821b640f457847cb2be359973b45a1f8e1cc5e82ec96c4a"
+  },
+  {
+    "location": [
+      32.9,
+      -116.4
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/0ba910d26cc65bd9795d26f82a4ada2cfe3ad8ace2d863f45316927bc3269c7a.zip",
+    "requested_hours": 26,
+    "sha256": "870c6c07f0f56a97e57fc94252a6f0ac5aa975892ff0ab150c2ec5381bd3112b"
+  },
+  {
+    "location": [
+      33.0,
+      -117.1
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/5e018b7c1ef4000c032db386a9920678c95ccdce54c6a64eea11b9bda97b5d0d.zip",
+    "requested_hours": 301,
+    "sha256": "a6792a295b71354bb4e415440836706319817161223e2e712ab0ab91d33e74ab"
+  },
+  {
+    "location": [
+      33.0,
+      -117.0
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/12acd56da2af76efe008f0c9b1b59fbef13d968f4e6a4ec0bb4cd7c596154746.zip",
+    "requested_hours": 556,
+    "sha256": "daa3af269e304a8ddf8346cceea97458460f6ba3fa24242f5310cacd37fab662"
+  },
+  {
+    "location": [
+      33.1,
+      -117.2
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/7fb33cd8f2921bc259c70937d7b45de8646a73985e490a344beda6988cc7cf79.zip",
+    "requested_hours": 25,
+    "sha256": "fee14685418a2ba561518a7eef795ca1cbce485a15037db872496d9c9fa4a38d"
+  },
+  {
+    "location": [
+      33.1,
+      -116.6
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/53213c90b6599110eebcbfa4fdb29d8f114487e0cb07a6f5e4e6ceac7495c2b6.zip",
+    "requested_hours": 151,
+    "sha256": "8ba12a8b45feced764200415784b2b1c7d81e2a80ab12efef7b11093ad24f37c"
+  },
+  {
+    "location": [
+      33.2,
+      -116.8
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/56d647fbb56f88edc9edf3f359a849c4697299783f4797df621aab0c61360258.zip",
+    "requested_hours": 655,
+    "sha256": "e240da3ff3901843409f28b4a4162a3119a5ff666167acdf5f26c37b14351a31"
+  },
+  {
+    "location": [
+      33.3,
+      -116.9
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/329a0e5b083d2364ba617263d23cffb5017e0158a345c9f28a8920d821e70998.zip",
+    "requested_hours": 542,
+    "sha256": "700760657088bf09957149c2bbb2d0601efc747c8effe9a0e72454c00a707817"
+  },
+  {
+    "location": [
+      33.4,
+      -117.6
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/0b44ae7fe6cf4476b58860e83715f9af7edef57c2bd6ff6d067d38548cb0f95a.zip",
+    "requested_hours": 25,
+    "sha256": "c85e646bd60c9ce96030e300bf545b543ed6ec3c92b3b1229558c68666a18d6c"
+  },
+  {
+    "location": [
+      33.4,
+      -117.4
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/da0feda90ee9838daa00a98effb553f85aba8ecbb03ba3fc1255369b20eec01f.zip",
+    "requested_hours": 50,
+    "sha256": "20da0902756d862fb40e7f7f7ac500d2ac2d78a73472166d18cc2a81544d1adf"
+  },
+  {
+    "location": [
+      33.4,
+      -117.2
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/5073c3cee175abd42506ddef479cd3b1574cbfb853e72a9dbabd74e405701e3b.zip",
+    "requested_hours": 1106,
+    "sha256": "869c7b7190c97dc205be6158a7f32f57476c01dd0f9a6bdcb13f6d52d0189c73"
+  },
+  {
+    "location": [
+      33.4,
+      -116.9
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/11e31ab210707e4896c444f3662424c4684b30741b4f7a522030354d9273e522.zip",
+    "requested_hours": 26,
+    "sha256": "74308264ab7b759169c8aa6d1e7438622a21874c9c3ed4c6c8143180c444c05e"
+  },
+  {
+    "location": [
+      33.4,
+      -116.8
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/a196cf3920ea7072950ae7b3f1b5a6dc8dca4aa6d5060f9fb7ebd547f0bab1a4.zip",
+    "requested_hours": 943,
+    "sha256": "cae7b038eb0cc930c3dbe6afcc2f082d14e3f7c0b7f86ac36c5c1fe76b57621a"
+  },
+  {
+    "location": [
+      33.4,
+      -116.6
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/c8e433ab208d0db2458df8b135aaa14505fcbe96a31b596256b92ad0716608a2.zip",
+    "requested_hours": 25,
+    "sha256": "7520e40111fefacddea3c0e54327450fa0addea8b32ae2084147c8e713b05068"
+  },
+  {
+    "location": [
+      33.5,
+      -117.6
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/bfb15e74becaeda499996a1e9e2750525515465e1199d5a136fd2174a330fa37.zip",
+    "requested_hours": 51,
+    "sha256": "8132bc297e57ee2f3539b4ef76146278bbeb5d5d067cfa7b351952bfd00f515d"
+  },
+  {
+    "location": [
+      33.5,
+      -117.5
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/52ddd598428ff1749313c0d333d8f59c7b3c9dc0a367c58b53decbed2233ffb1.zip",
+    "requested_hours": 77,
+    "sha256": "bd7d6d2aa4d0ede75159908917df168d52f233c94f35f7d92604d907c8b7946c"
+  },
+  {
+    "location": [
+      33.5,
+      -117.2
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/b2c0ff78dd369910a93050bb769d73fb131dc9aaeb2f1968dd814597e2f41591.zip",
+    "requested_hours": 76,
+    "sha256": "7cea417c4ffe3837a09095dc2d18c257f6f599a16c114e1b2841b677dd084ee4"
+  },
+  {
+    "location": [
+      33.5,
+      -117.1
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/2e41c5ca140b4568e506589481f686f8804673a6ef423cb8036557892146ef2b.zip",
+    "requested_hours": 225,
+    "sha256": "bb648476ee0c4899f95afea1d870749654152d28a749cef4f41e4aff0bdd3a07"
+  },
+  {
+    "location": [
+      33.5,
+      -116.4
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/0e621a5facf952634f1acfa98121c1260cd38bc61a8c09e65319b3618521e884.zip",
+    "requested_hours": 227,
+    "sha256": "981fcc0b9de1a19005d1b4e326e618288be5528dd53001886daa9e5217504d4e"
+  },
+  {
+    "location": [
+      33.6,
+      -117.8
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/bbb38d4fb3a60702c7ceca98c3788b5422077c7bffadb84ac6591075f882edee.zip",
+    "requested_hours": 25,
+    "sha256": "f3b09f048b3de2fe5e5f5f81a25aba536d1b8286c2e3579be55f8d8fae90fcba"
+  },
+  {
+    "location": [
+      33.6,
+      -117.5
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/d708c072d4041e8f0704d20db196ebeebee5adc8adfd1ce53614adfc3a291ce4.zip",
+    "requested_hours": 25,
+    "sha256": "0645bf755fed1283c0ba6a11207982bd1c121f31038ecc91c709f7660648d18b"
+  },
+  {
+    "location": [
+      33.7,
+      -117.5
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/521a77ec5d8bbf38e2521c21dbbb9eaf1d205adf2878e548c172f9db234c757e.zip",
+    "requested_hours": 150,
+    "sha256": "0a4280f95ea841bb76e03ac74371168ed39b374e3c6cb52b08069d62145a6dc0"
+  },
+  {
+    "location": [
+      34.1,
+      -118.6
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/5e97c7ef094adb6bc4f4eb692c2d4c8dbed2901b8f9a373d857e19452acbc453.zip",
+    "requested_hours": 101,
+    "sha256": "585f0e97598e8a2c54002b9240e2f9ed0ea60e06ebb5a23c3c03aedffdfd659e"
+  },
+  {
+    "location": [
+      34.1,
+      -118.5
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/ddfe801ffed7f12f465d0cb677e30e39c6559ce897d90473d60037e9ceb9017f.zip",
+    "requested_hours": 102,
+    "sha256": "62cc4891167a4db009d108c0434f86d934a0a9190cdca2337cfc53d2f15d6026"
+  },
+  {
+    "location": [
+      34.2,
+      -118.1
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/ce47f159949c9215ef8666e35342edb5d60b778887558b0cbb29977954a7685a.zip",
+    "requested_hours": 254,
+    "sha256": "e8798fab943c842aa110774a475afea7565f35010ad31e7b37b688e662748f4b"
+  },
+  {
+    "location": [
+      34.5,
+      -120.0
+    ],
+    "path": "data/raw/auxiliary_task6/v1/weather/1cb8496f847532147df431e0c9e74d8e9021fa1ddcdced04450b9f6396288d6f.zip",
+    "requested_hours": 101,
+    "sha256": "0c9bd7421f57c82edabd977b69fb00f5cee2f233a50074024b4a54b88fd1f00a"
+  }
+]

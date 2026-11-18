@@ -1,0 +1,6 @@
+{
+  "job_id": "23976108",
+  "status": "SUBMITTED",
+  "purpose": "CPU-only metadata/image/unit-fixture validation; GPU visibility disabled",
+  "actual_model_training": false
+}

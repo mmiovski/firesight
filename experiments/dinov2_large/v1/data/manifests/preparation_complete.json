@@ -1,0 +1,40 @@
+{
+  "status": "PREPARATION_COMPLETE",
+  "recorded_at_utc": "2026-11-14T20:30:57.566877+00:00",
+  "training": 15945,
+  "combined_test": 7928,
+  "validation_samples": 0,
+  "all_four_cohorts_identical": true,
+  "actual_training": false,
+  "training_jobs_submitted": 0,
+  "existing_model_weight_files_unchanged": 17,
+  "dataset_checksums_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+  "audit_sha256": "5bd3f96957955dbff1da1f6df3548eb14ac7729499d139f82fcb9be127fdd6ff",
+  "local_tests": {
+    "passed": 510,
+    "skipped": 3
+  },
+  "delta_tests": {
+    "passed": 506,
+    "skipped": 7,
+    "isolated_cpu_fixtures_passed": 24
+  },
+  "validation_job": "23976513",
+  "native_input_images_verified": 25414,
+  "dataset_storage": {
+    "files": 18,
+    "logical_bytes": 69139232,
+    "allocated_bytes": 69177344
+  },
+  "manifest_storage_before_completion_receipt": {
+    "files": 33,
+    "logical_bytes": 7495351,
+    "allocated_bytes": 7521280
+  },
+  "current_user_queue": "",
+  "new_experiment_output_exists": false,
+  "full_training_plans_submitted": false,
+  "future_training_reservation_GPU_hours": 27.5,
+  "future_final_evaluation_reservation_GPU_hours": 2,
+  "publication_bundle_sha256": "26ab3632a3bac5c7410b8399478b7a463bb5f7642034c40edbd482d6ec375ea5"
+}

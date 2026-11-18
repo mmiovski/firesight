@@ -1,0 +1,122 @@
+{
+  "historical_onsets_json_tags_are_source_history_only_not_active_partition": true,
+  "partitions": {
+    "test": {
+      "binary_no_smoke": 7006,
+      "binary_smoke": 922,
+      "model_soft_probability_quantiles": {
+        "0": 0.009896846488118172,
+        "0.25": 0.03826480358839035,
+        "0.5": 0.059994153678417206,
+        "0.75": 0.08589368313550949,
+        "1": 0.9929007291793823
+      },
+      "model_weight_quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "1": 0.0
+      },
+      "publisher_box_annotation": 100,
+      "publisher_questionable_hold": 0,
+      "recording_years": {
+        "2016": 194,
+        "2017": 74,
+        "2018": 518,
+        "2019": 375,
+        "2020": 1236,
+        "2021": 107,
+        "2022": 524,
+        "2023": 422,
+        "2024": 1431,
+        "2025": 1522,
+        "2026": 1525
+      },
+      "scientific_quarantines": {}
+    },
+    "train": {
+      "binary_no_smoke": 14962,
+      "binary_smoke": 983,
+      "model_soft_probability_quantiles": {
+        "0": 0.03470713645219803,
+        "0.25": 0.1366381272673607,
+        "0.5": 0.19233977794647217,
+        "0.75": 0.3291822671890259,
+        "1": 0.9308933019638062
+      },
+      "model_weight_quantiles": {
+        "0": 0.015719261020421982,
+        "0.25": 0.0941711850464344,
+        "0.5": 0.15692782402038574,
+        "0.75": 0.1942249909043312,
+        "1": 0.2124958485364914
+      },
+      "publisher_box_annotation": 41,
+      "publisher_questionable_hold": 636,
+      "recording_years": {
+        "2016": 334,
+        "2017": 1767,
+        "2018": 2191,
+        "2019": 3403,
+        "2020": 2928,
+        "2021": 518,
+        "2022": 567,
+        "2023": 1131,
+        "2024": 1863,
+        "2025": 563,
+        "2026": 680
+      },
+      "scientific_quarantines": {
+        "bernardo_literal_alias_offsets_unresolved": 17,
+        "paired_reference_annotations_unresolved": 2
+      }
+    }
+  },
+  "student_training_test_camera_overlap": [
+    "69bravo-e-mobo-c",
+    "bh-n-mobo-c",
+    "bh-w-mobo-c",
+    "bl-n-mobo-c",
+    "bm-n-mobo-c",
+    "bm-s-mobo-c",
+    "cp-s-mobo-c",
+    "cp-w-mobo-c",
+    "dwpgm-s-mobo-c",
+    "hp-e-mobo-c",
+    "hp-n-mobo-c",
+    "hp-s-mobo-c",
+    "hp-w-mobo-c",
+    "lp-e-mobo-c",
+    "lp-n-mobo-c",
+    "lp-s-mobo-c",
+    "lp-w-mobo-c",
+    "mg-s-iqeye",
+    "mg-s-mobo-c",
+    "ml-w-mobo-c",
+    "mlo-s-mobo-c",
+    "om-e-mobo-c",
+    "om-n-mobo-c",
+    "om-s-mobo-c",
+    "om-w-mobo-c",
+    "om-w-mobo-m",
+    "pi-e-mobo-c",
+    "pi-s-mobo-c",
+    "pi-w-mobo-c",
+    "rm-e-mobo-c",
+    "rm-n-mobo-c",
+    "rm-s-mobo-c",
+    "sm-n-mobo-c",
+    "sm-w-mobo-c",
+    "sp-n-mobo-c",
+    "sp-w-mobo-c",
+    "stgo-w-mobo-c",
+    "tp-e-mobo-c",
+    "tp-w-mobo-c",
+    "wc-e-mobo-c",
+    "wc-n-mobo-c",
+    "wilson-e-mobo-c"
+  ],
+  "teacher_training_images_in_new_test_components": 203,
+  "test_majority_no_smoke_reference_accuracy": 0.8837033299697276
+}

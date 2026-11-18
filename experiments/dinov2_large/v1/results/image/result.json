@@ -1,0 +1,60 @@
+{
+  "status": "COMPLETE",
+  "fixed_epochs": 20,
+  "training_samples": 15945,
+  "optimizer_steps": 159460,
+  "binding": {
+    "mode": "image",
+    "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+    "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+    "config": {
+      "mode": "image",
+      "schedule_type": "fixed_no_validation",
+      "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+      "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+      "cohort": "two_split",
+      "backbone": "dinov2_vitl14",
+      "backbone_trainable": false,
+      "trainable_adaptation": "classification_head_only",
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "epochs": 20,
+      "batch_size": 2,
+      "workers": 4,
+      "learning_rate": 0.0003,
+      "lora_learning_rate": 0.0001,
+      "weight_decay": 0.01,
+      "gradient_clip": 1.0,
+      "seed": 20261113,
+      "validation_phase": false,
+      "early_stopping": false,
+      "checkpoint_selection": "final_fixed_epoch",
+      "decision_threshold": 0.5,
+      "loss": "binary_soft_target_confidence_weighted_batch_mean",
+      "pos_weight": 1.0,
+      "full_runs_authorized": false,
+      "initialize_from": null,
+      "fusion": null,
+      "stage_policy": "frozen_staged_v1",
+      "frozen_representations": [
+        "vision"
+      ],
+      "trainable_parts": [
+        "head"
+      ],
+      "use_frozen_cache": true,
+      "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/two_split_frozen_v1/representation_cache",
+      "cache_batch_size": 16
+    },
+    "parent_checkpoint_sha256": null
+  },
+  "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/two_split_frozen_v1/image/final.pt",
+  "no_validation_or_test_selection": true,
+  "actual_training_executed": true,
+  "frozen_representations_unchanged": true,
+  "feature_cache": {
+    "vision": "/work/hdd/bidb/mmiovski/firesight/experiments/two_split_frozen_v1/representation_cache/40d3f213c9e2daf8f9d8b1b45ea617aaf57fc346399986349da8afc3050ab6ba",
+    "partition": "train",
+    "cached_vision_rows": 15945
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "measured_at_utc": "2026-11-18T22:21:53.540110+00:00",
+  "roots": {
+    "hdd": {
+      "path": "/work/hdd/bidb/mmiovski/firesight",
+      "allocated_bytes": 81392635904,
+      "logical_bytes": 81249308982,
+      "scope": "per-root du, hardlinks counted once; symlinks not followed"
+    },
+    "nvme": {
+      "path": "/work/nvme/bidb/mmiovski/firesight",
+      "allocated_bytes": 178450432,
+      "logical_bytes": 164173585,
+      "scope": "per-root du, hardlinks counted once; symlinks not followed"
+    },
+    "projects": {
+      "path": "/projects/bidb/mmiovski/firesight",
+      "allocated_bytes": 873000960,
+      "logical_bytes": 869279404,
+      "scope": "per-root du, hardlinks counted once; symlinks not followed"
+    },
+    "home_repository": {
+      "path": "/u/mmiovski/firesight",
+      "allocated_bytes": 15838327808,
+      "logical_bytes": 16701138996,
+      "scope": "per-root du, hardlinks counted once; symlinks not followed"
+    }
+  },
+  "retention": "All data retained; no cleanup authorized or performed"
+}

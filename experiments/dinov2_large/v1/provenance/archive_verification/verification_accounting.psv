@@ -1,0 +1,4 @@
+JobIDRaw|State|ExitCode|Elapsed|ElapsedRaw|AllocTRES|MaxRSS
+24132011|COMPLETED|0:0|00:01:20|80|billing=1000,cpu=4,gres/gpu=1,mem=32768M,node=1|
+24132011.batch|COMPLETED|0:0|00:01:20|80|cpu=4,gres/gpu=1,mem=32768M,node=1|5316.64M
+24132011.extern|COMPLETED|0:0|00:01:20|80|billing=1000,cpu=4,gres/gpu=1,mem=32768M,node=1|

@@ -1,0 +1,214 @@
+{
+  "bundle_sha256": "b87ca22b83967aeb853941034d9241a8ab89c79971713a51e319f021bafa41e2",
+  "members": {
+    "code/src/firesight/data/two_split.py": {
+      "sha256": "626d08ca2707328280f109f09c8725ffd5e14a41ad11e8dbb3eb0a1522c51686",
+      "before_sha256": null
+    },
+    "code/src/firesight/data/model_dataset.py": {
+      "sha256": "7880538eebc3d3ce1ed104109e0b2333bb3bfbe8db4bcfedc419940a6b8d8b4c",
+      "before_sha256": "4318723ddd49b178dc6d6794d6938449524141dd2cd0651a6c82047d996b84da"
+    },
+    "code/src/firesight/models/fixed_schedule.py": {
+      "sha256": "0bf498cbf3f6edb2ab96b686f4866f3311d4cd6cd789b622f0b44eecb476c975",
+      "before_sha256": null
+    },
+    "code/src/firesight/models/experiment_plan.py": {
+      "sha256": "ee63f2b5b55de029d8469da4dfe488a3589671a52b3f4958206e87a8c9391be3",
+      "before_sha256": null
+    },
+    "code/src/firesight/evaluation/combined_test.py": {
+      "sha256": "338403e25df8ab84af37bfbca6d8e8ee4145884d53ff232861e1bda2d1b5b53b",
+      "before_sha256": null
+    },
+    "code/scripts/build_two_split.py": {
+      "sha256": "8064e9bfc6c642cdf6c4fa221e6ffe57a798253eb4c64494db4c11005b42c660",
+      "before_sha256": null
+    },
+    "code/scripts/train_fixed_ablation.py": {
+      "sha256": "1a5cf5e082720c610c795634f0c62b15571f1243f8f0e37098565ba219856776",
+      "before_sha256": null
+    },
+    "code/scripts/run_ablations.py": {
+      "sha256": "ca3119b5a623159f3227c77693ca838afe9e521b0fd4673a6381513eb9e6ffee",
+      "before_sha256": "3d50b15eb98323df8ea63468df5a9a890467f64755133de4fd6a2d6661ad4db4"
+    },
+    "code/scripts/predict_final_checkpoint.py": {
+      "sha256": "4f4c26d57ebee2fe1fae8213c69ad6e273525f77d0b44f256b911ac037d2f3d6",
+      "before_sha256": null
+    },
+    "code/scripts/evaluate_combined_test.py": {
+      "sha256": "c756bd0bd2164df35d7db46ac4e43589115e258f085051c72a5c49e6d207a7c1",
+      "before_sha256": null
+    },
+    "code/scripts/validate_two_split.py": {
+      "sha256": "e18260e28e35046151909e8bc7ed421fe89e0b6b97f32e077432982a1c259d55",
+      "before_sha256": null
+    },
+    "code/scripts/snapshot_task9_weights.py": {
+      "sha256": "9781a615c5b914cadda6af29cc86becd670ffdfa9999f93980bf3e1e49fe126a",
+      "before_sha256": null
+    },
+    "code/scripts/allocation_validation.sbatch": {
+      "sha256": "6dd0cdd48c6243029186ef438a9177279ce4edd9788b0457ad4546e7d49fb078",
+      "before_sha256": null
+    },
+    "code/configs/two_split.yaml": {
+      "sha256": "3cdbce9c4c901a46701d739fdf796df2bbd40d50730da64d075ff4db2c8b8bfc",
+      "before_sha256": null
+    },
+    "code/tests/test_two_split.py": {
+      "sha256": "cbaa41f4760912c6f4333215365cd8ded1f29be7ffb61254273df4c842b22d02",
+      "before_sha256": null
+    },
+    "code/tests/test_combined_test.py": {
+      "sha256": "72e11e62dcf69661b05a190171ec00c87ba32ebf8a0fe8c539e0dfd0446cd803",
+      "before_sha256": null
+    },
+    "code/tests/test_fixed_schedule.py": {
+      "sha256": "d23fd5ff79b89167612494802d192a8c5b850ef4640ac9115516d8d562217a61",
+      "before_sha256": null
+    },
+    "code/tests/test_fixed_schedule_torch.py": {
+      "sha256": "cc154ee4aab3deca7eebf75f353a410eb0599ee033e054de7baf942067e0bc25",
+      "before_sha256": null
+    },
+    "code/configs/ablations/two_split/image_lora.yaml": {
+      "sha256": "28455cf2212ea3f8a9a70a6646357da2513c5e40f3ef8191f9ed611095cd4d7c",
+      "before_sha256": null
+    },
+    "code/configs/ablations/two_split/image.yaml": {
+      "sha256": "fe433195e8a7ebe41817e5a4c1f1fe67fe7ae9e45c83e34caa8cb97594eeeee1",
+      "before_sha256": null
+    },
+    "code/configs/ablations/two_split/full_lora_gate.yaml": {
+      "sha256": "ca91746be921e6c9a1c66a164ef0bccb3b15313d9ad63a7cec865cc8f99bdf52",
+      "before_sha256": null
+    },
+    "code/configs/ablations/two_split/temporal_lora.yaml": {
+      "sha256": "cf129d9122ad1bd8e4e29947f3051b46640a8a6cbf6ab481606cc534d92f11ba",
+      "before_sha256": null
+    },
+    "dataset/temporal_indices.npy": {
+      "sha256": "50ee99f0adf4fe5ad9b411e5fada08b2847b3100f7ad8e4e8d1f4dc6beaae640",
+      "before_sha256": null
+    },
+    "dataset/summary.json": {
+      "sha256": "0338e393a8ff02c98e8c2e0b4f0e4bc8c5c490b54d8bdf1b9363b1af97b9e062",
+      "before_sha256": null
+    },
+    "dataset/geographic_mask.npy": {
+      "sha256": "af9cad9cd7ce434c6f539cc4c945a0acb5d5820f2a825e31fc6783f777ba3371",
+      "before_sha256": null
+    },
+    "dataset/weather_mask.npy": {
+      "sha256": "8cac05240299f260ae8987be5612eddd635baca8fa8ef323a914d0104fd3d6b7",
+      "before_sha256": null
+    },
+    "dataset/labels.npy": {
+      "sha256": "5c29e809506cfe752586122b17bc5146270b7c938a9cc9c79a60489e634bbe4f",
+      "before_sha256": null
+    },
+    "dataset/temporal_ages_s.npy": {
+      "sha256": "3396ea076f328b7198105a49f6e1c1c18cff4359e33ec961dc861565c7746aa4",
+      "before_sha256": null
+    },
+    "dataset/geographic.npy": {
+      "sha256": "44f893bddf80ddb7b79590d1c0f99a075f2a9c58b9ba3fb3532700adc9c423e8",
+      "before_sha256": null
+    },
+    "dataset/temporal_mask.npy": {
+      "sha256": "aba62d99ccce11fe74847c76240e1e023cd3aac6e4869573c8aede260b5ff980",
+      "before_sha256": null
+    },
+    "dataset/normalization.json": {
+      "sha256": "4775c91de518e66ba88ebcd333c719342f0c17eae0908846476107c6be15f738",
+      "before_sha256": null
+    },
+    "dataset/onsets.json": {
+      "sha256": "d6bc59d335c8cef268aff97881e3a69ab9221394d77e0260092b5dbf7e4342ae",
+      "before_sha256": null
+    },
+    "dataset/weather_atom_indices.npy": {
+      "sha256": "abf1828bbb8a2232f12b24704a385459222f8bbd694214f11027b6aff700b997",
+      "before_sha256": null
+    },
+    "dataset/subsets.json": {
+      "sha256": "00acaf349775f510acc8b250dc89875f58b25940a1428407f1474c7221d18984",
+      "before_sha256": null
+    },
+    "dataset/sample_weights.npy": {
+      "sha256": "d834ad6eca3acdc35a57b9d9cea2b5496eaefe684b1c8b45a67f9718544603d3",
+      "before_sha256": null
+    },
+    "dataset/checksums.json": {
+      "sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+      "before_sha256": null
+    },
+    "dataset/target_probabilities.npy": {
+      "sha256": "0bd02afc5953b822b8a95edbdf73ffea2d97f1561558ebacb1ff8d99c22b53b8",
+      "before_sha256": null
+    },
+    "dataset/samples.parquet": {
+      "sha256": "a91219d67d070229498a0ef40f2556f265fe2b98360af13c1f68ddb1c9e7ab08",
+      "before_sha256": null
+    },
+    "dataset/feature_schema.json": {
+      "sha256": "0761c70b231f64eaacb2b15318e1a7478a8bb559f896dc0448b7f2cd8aefd510",
+      "before_sha256": null
+    },
+    "dataset/weather.npy": {
+      "sha256": "c75df7216fb988d40fb58bd8c5e7c31b439c073cbedcb1390a2169be2ec7b653",
+      "before_sha256": null
+    },
+    "metadata/training_manifest.parquet": {
+      "sha256": "135d20a366ffefd4f4a148eda817cce521e9c7af75b68139433f1e7ab96ac32a",
+      "before_sha256": null
+    },
+    "metadata/weather_atoms.parquet": {
+      "sha256": "a02e59a084a2d120ed04d5f5d21b1cf433c9c67d4663834826d13b9a8082ce4c",
+      "before_sha256": null
+    },
+    "metadata/allocation_decisions.parquet": {
+      "sha256": "cea28d302e3580c3f15888e061ea77fdbbc8267d72238ebf5fb17e22cc8628b0",
+      "before_sha256": null
+    },
+    "metadata/summary.json": {
+      "sha256": "0338e393a8ff02c98e8c2e0b4f0e4bc8c5c490b54d8bdf1b9363b1af97b9e062",
+      "before_sha256": null
+    },
+    "metadata/weather_sources.json": {
+      "sha256": "112c9e977cdc27e42b37c726fc9367f529f4a14a86df1a806c45faa75e4bf1d8",
+      "before_sha256": null
+    },
+    "metadata/binding.json": {
+      "sha256": "3bea4b81c022dd296c5cfda35a3aa17ec902af227a03ea0b10ec6a9fb1b415d5",
+      "before_sha256": null
+    },
+    "metadata/geographic_sources.json": {
+      "sha256": "696ba45d9c28f90b5a536fd33411027da52406ff959426ab8d4b2b19b1ad02f8",
+      "before_sha256": null
+    },
+    "metadata/validation.json": {
+      "sha256": "affdfa93b050700ccf63535fcb1c1557e155b99a7811abac513adc8d478062ee",
+      "before_sha256": null
+    },
+    "metadata/groups.json": {
+      "sha256": "0c175c5d7c57c5a2ab3a689f4c8e8156fd9e1a405b7fecab765c62cadb71e3f9",
+      "before_sha256": null
+    },
+    "metadata/combined_test_manifest.parquet": {
+      "sha256": "d217bc0018429f199a5bcc9b996d619c4d667710e17ca23bb76cb3ebff7fd6ce",
+      "before_sha256": null
+    },
+    "metadata/requested_pool_reconciliation.json": {
+      "sha256": "fb4f403720262b021be9090ec647ab6b4c91efb431f7d9fd4b7890831764451d",
+      "before_sha256": null
+    }
+  },
+  "source_backups": [
+    "/u/mmiovski/firesight/.cache/task9_allocation/code_backups/b87ca22b83967aeb/src/firesight/data/model_dataset.py",
+    "/u/mmiovski/firesight/.cache/task9_allocation/code_backups/b87ca22b83967aeb/scripts/run_ablations.py"
+  ],
+  "actual_training_forbidden": true
+}

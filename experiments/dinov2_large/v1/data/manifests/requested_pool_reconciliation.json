@@ -1,0 +1,12 @@
+{
+  "event_conflict_exclusions": 8446,
+  "excluded_for_low_confidence": 0,
+  "human_test_requested": 667,
+  "human_training_requested": 965,
+  "pseudo_test_requested": 7261,
+  "test_before_deduplication": 7928,
+  "test_duplicate_exclusions": 0,
+  "training_duplicate_exclusions": 64,
+  "uncertain_training_requested": 23742,
+  "weather_context_exclusions": 252
+}

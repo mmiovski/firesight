@@ -1,0 +1,75 @@
+{
+  "modes": [
+    {
+      "mode": "image",
+      "epochs": 20,
+      "train_samples": 15945,
+      "test_samples_once": 7928,
+      "historical_samples_per_second": 92.24721857550745,
+      "historical_device": "NVIDIA A100-SXM4-40GB",
+      "historical_batch_size": 2,
+      "historical_peak_allocated_bytes": 1261869056,
+      "point_GPU_hours": 1.150821603340931,
+      "planning_GPU_hours": [
+        1.7262324050113966,
+        3.4524648100227933
+      ],
+      "reservation_minutes": 210,
+      "new_model_execution_performed": false
+    },
+    {
+      "mode": "image_lora",
+      "epochs": 20,
+      "train_samples": 15945,
+      "test_samples_once": 7928,
+      "historical_samples_per_second": 43.52062295012473,
+      "historical_device": "NVIDIA A100-SXM4-40GB",
+      "historical_batch_size": 2,
+      "historical_peak_allocated_bytes": 2214542336,
+      "point_GPU_hours": 2.2527019621539837,
+      "planning_GPU_hours": [
+        3.3790529432309757,
+        6.758105886461951
+      ],
+      "reservation_minutes": 420,
+      "new_model_execution_performed": false
+    },
+    {
+      "mode": "temporal_lora",
+      "epochs": 20,
+      "train_samples": 15945,
+      "test_samples_once": 7928,
+      "historical_samples_per_second": 36.1757546302768,
+      "historical_device": "NVIDIA A100-SXM4-40GB",
+      "historical_batch_size": 2,
+      "historical_peak_allocated_bytes": 3206056448,
+      "point_GPU_hours": 2.6762357546760662,
+      "planning_GPU_hours": [
+        4.0143536320141,
+        8.0287072640282
+      ],
+      "reservation_minutes": 495,
+      "new_model_execution_performed": false
+    },
+    {
+      "mode": "full_lora_gate",
+      "epochs": 20,
+      "train_samples": 15945,
+      "test_samples_once": 7928,
+      "historical_samples_per_second": 33.48571506157747,
+      "historical_device": "NVIDIA A100-SXM4-40GB",
+      "historical_batch_size": 2,
+      "historical_peak_allocated_bytes": 3207670784,
+      "point_GPU_hours": 2.8778393380164764,
+      "planning_GPU_hours": [
+        4.316759007024714,
+        8.633518014049429
+      ],
+      "reservation_minutes": 525,
+      "new_model_execution_performed": false
+    }
+  ],
+  "total_point_GPU_hours": 8.957598658187457,
+  "total_reserved_GPU_hours": 27.5,
+  "assumptions": "Historic short warm-cache A100 benchmarks at batch 2/224px, not a new benchmark. Training rate used conservatively for one final test pass. Fixed 600s setup allowance per model; 1.5\u20133x allowances are not confidence intervals. Queue time excluded."
+}

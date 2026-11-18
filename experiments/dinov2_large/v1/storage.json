@@ -1,0 +1,21 @@
+{
+  "scope": "Payload sizes exclude self-referential seal/receipt files and local Matplotlib runtime caches; no files deleted",
+  "local_archive": {
+    "path": "/Users/mmiovski/Downloads/firesight/artifacts/experiments/dinov2_large/v1_18ff39b_20261118",
+    "files": 251,
+    "logical_bytes": 1586581467,
+    "allocated_bytes_sum_st_blocks": 1613053952
+  },
+  "publication": {
+    "files": 154,
+    "logical_bytes": 94416372,
+    "largest_file_bytes": 32575616,
+    "model_weight_bytes": 14587948
+  },
+  "git_lfs": {
+    "installed": false,
+    "required_for_selected_files": false
+  },
+  "delta_storage_snapshot": "provenance/archive_verification/storage_snapshot.json",
+  "no_deletion_performed": true
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "training_commit": "18ff39b35d90afa620e2e68b40da1ec9bba6c8b8",
+  "source_inventory_sha256": "0889ad911db5e91846aff9c5248d663a9817024ea65820ca409c6db01faed9f4",
+  "metric_reproduction": "all original metrics reproduced",
+  "human_reference_n": 667,
+  "pseudo_reference_n": 7261,
+  "threshold": 0.5,
+  "training_or_threshold_tuning_performed": false,
+  "figures": 5
+}

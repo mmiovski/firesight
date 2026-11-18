@@ -1,0 +1,142 @@
+{
+  "all_four_eligibility": {
+    "full_lora_gate": {
+      "test": 7928,
+      "train": 15945
+    },
+    "image": {
+      "test": 7928,
+      "train": 15945
+    },
+    "image_lora": {
+      "test": 7928,
+      "train": 15945
+    },
+    "temporal_lora": {
+      "test": 7928,
+      "train": 15945
+    }
+  },
+  "coverage": {
+    "test": {
+      "anchor_only": 280,
+      "any_geographic_values": 7330,
+      "any_weather_values": 7160,
+      "complete_geographic_values": 7330,
+      "complete_weather_values": 3800,
+      "four_actual_frames": 7150,
+      "historically_verified_locations": 0,
+      "timing_hold": 170,
+      "unresolved_locations": 598
+    },
+    "train": {
+      "anchor_only": 193,
+      "any_geographic_values": 14238,
+      "any_weather_values": 14238,
+      "complete_geographic_values": 14238,
+      "complete_weather_values": 6552,
+      "four_actual_frames": 14915,
+      "historically_verified_locations": 0,
+      "timing_hold": 0,
+      "unresolved_locations": 1707
+    }
+  },
+  "exclusion_reasons": {
+    "test_event_or_duplicate_component_reserved": 8446,
+    "test_weather_context_reserved": 252,
+    "training_duplicate_suppressed": 64
+  },
+  "no_validation_set": true,
+  "partitions": {
+    "test": {
+      "by_provenance": {
+        "human_reference": {
+          "classes": {
+            "0": 528,
+            "1": 139
+          },
+          "samples": 667
+        },
+        "pseudo_reference": {
+          "classes": {
+            "0": 6478,
+            "1": 783
+          },
+          "samples": 7261
+        }
+      },
+      "cameras": 86,
+      "classes": {
+        "0": 7006,
+        "1": 922
+      },
+      "components": 117,
+      "human": 667,
+      "model_generated": 7261,
+      "samples": 7928,
+      "scientific_hold_flags": 0,
+      "soft_positive_mass": 0.0,
+      "weight_max": 0.0,
+      "weight_min": 0.0,
+      "weight_sum": 0.0
+    },
+    "train": {
+      "by_provenance": {
+        "human_reference": {
+          "classes": {
+            "0": 580,
+            "1": 182
+          },
+          "samples": 762
+        },
+        "pseudo_reference": {
+          "classes": {
+            "0": 14382,
+            "1": 801
+          },
+          "samples": 15183
+        }
+      },
+      "cameras": 86,
+      "classes": {
+        "0": 14962,
+        "1": 983
+      },
+      "components": 184,
+      "human": 762,
+      "model_generated": 15183,
+      "samples": 15945,
+      "scientific_hold_flags": 655,
+      "soft_positive_mass": 628.6254272460938,
+      "weight_max": 1.0,
+      "weight_min": 0.015719261020421982,
+      "weight_sum": 2927.931640625
+    }
+  },
+  "policy": "task9-two-split-soft-supervision-v4",
+  "reconciliation": {
+    "event_conflict_exclusions": 8446,
+    "excluded_for_low_confidence": 0,
+    "human_test_requested": 667,
+    "human_training_requested": 965,
+    "pseudo_test_requested": 7261,
+    "test_before_deduplication": 7928,
+    "test_duplicate_exclusions": 0,
+    "training_duplicate_exclusions": 64,
+    "uncertain_training_requested": 23742,
+    "weather_context_exclusions": 252
+  },
+  "status": "COMPLETE",
+  "training_or_model_weight_updates_performed": false,
+  "validation": {
+    "all_training_weights_positive": true,
+    "event_duplicate_context_weather_separation": true,
+    "past_only_temporal_windows_and_UTC_weather": true,
+    "same_cohort_all_four_modes": true,
+    "source_probabilities_labels_hashes_unchanged": true,
+    "status": "PASSED",
+    "test_training_weights_zero": true,
+    "two_partitions_only": true
+  },
+  "weak_scientific_hold_training_rows": 655
+}

@@ -1,0 +1,8 @@
+{
+  "human_parent_checksums_sha256": "86f67f62646791e248cdf1495d0e6b62a2d8b691e49b86c9b685419e9b8b7abd",
+  "implementation_sha256": "626d08ca2707328280f109f09c8725ffd5e14a41ad11e8dbb3eb0a1522c51686",
+  "no_confidence_exclusions": true,
+  "policy": "task9-two-split-soft-supervision-v4",
+  "source_dataset_checksums_sha256": "e24b28002ffd87995c39bfffda421ac328b2d89a6ffb42d6117d3d57dfb8eda7",
+  "test_precedence": true
+}

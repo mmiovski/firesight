@@ -1,0 +1,8 @@
+# Preserve scientific payload bytes across platforms.
+/experiments/dinov2_large/v1/** -text
+# Raw logs/notices are copied verbatim, including original whitespace.
+/experiments/dinov2_large/v1/provenance/** -whitespace
+/experiments/dinov2_large/v1/dependencies/** -whitespace
+/experiments/dinov2_large/v1/**/*.log -whitespace
+# Matplotlib SVG path serialization deliberately contains trailing spaces.
+/reports/experiments/figures/dinov2_large_v1/*.svg -text -whitespace

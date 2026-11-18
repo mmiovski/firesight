@@ -83,3 +83,13 @@ coverage.xml
 
 # Revised Task 9 dataset allocation audit
 !/reports/data_audit/dataset_allocation.md
+
+# Published Large-experiment results and static figures
+!/reports/experiments/
+!/reports/experiments/**
+
+# Preserve the published archival verification log
+!/experiments/dinov2_large/v1/provenance/**/*.log
+
+# Publish all explicitly selected Large-study provenance logs
+!/experiments/dinov2_large/v1/**/*.log

@@ -1,0 +1,1985 @@
+{
+  "components": [
+    {
+      "allocation_group_id": "alloc4-b52722eee93d87d0",
+      "original_components": [
+        "split-02cb5ef2fe387e20"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-46f352902814bef6",
+      "original_components": [
+        "split-0305145b3cf7d8a5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-756f97b5e93206a1",
+      "original_components": [
+        "split-04beed5c954bb4f0"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-90a19a4497815992",
+      "original_components": [
+        "split-05923ba96a37a1f4"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-572ac1554c9a80e1",
+      "original_components": [
+        "split-066b7a0c75304fa9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-2d03a9b07ba79a21",
+      "original_components": [
+        "split-0790a45f946e47d6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-cf489085a2b324f9",
+      "original_components": [
+        "split-09b2a408693502b8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9e82269dd548ccce",
+      "original_components": [
+        "split-0a08975cc6b2b1d8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-04aab843aeb3c589",
+      "original_components": [
+        "split-0a669fe453b0aeed"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-27dd71d73a8c469a",
+      "original_components": [
+        "split-0aac2aaf25c85d23"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5a92a6190310407f",
+      "original_components": [
+        "split-0bf190b5cb1c7e14"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-2e3cfc3806d0ccc0",
+      "original_components": [
+        "split-0cb2c127c9a8d1dd"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-46c938660ec5e6a1",
+      "original_components": [
+        "split-0d6fdea29174609f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3c7a0c9b60888f59",
+      "original_components": [
+        "split-0dba7d4011ed0966"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5e0c3293796ad837",
+      "original_components": [
+        "split-0e5c59b5288f45f7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-8289140893d4d60d",
+      "original_components": [
+        "split-0e793ac395f8acc3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b3cc401f91e82cd3",
+      "original_components": [
+        "split-10dd07af6433351b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7ddaff77f11fa240",
+      "original_components": [
+        "split-111701ac909343cf"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6ccd3c9d8e98a795",
+      "original_components": [
+        "split-123402acf5382f48"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d841c262b5c487a6",
+      "original_components": [
+        "split-12551ec93180a86c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-85d3b76ae11a95b8",
+      "original_components": [
+        "split-129144b12429955e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-2faa7bb47a3477d8",
+      "original_components": [
+        "split-1329575dd90bf51e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-278721b8abb4ea31",
+      "original_components": [
+        "split-1332b83f0901201f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-71c2f2c3e5648c1f",
+      "original_components": [
+        "split-13830ff8b208b4c9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-0249fe77092b3f02",
+      "original_components": [
+        "split-153d79b9d9e50664"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f2a5a3673c6a3b02",
+      "original_components": [
+        "split-16cf3a8df84334ea"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-06f484fd09d2b535",
+      "original_components": [
+        "split-1845e53d97a8f1a9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-534942e523043b22",
+      "original_components": [
+        "split-186893961a2ac0b2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1245b7d47d1576b7",
+      "original_components": [
+        "split-1903839eb04f7566"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ad8f6ee6ddfe4dbd",
+      "original_components": [
+        "split-19a4fef8eaf20933"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d8a7468f33ac6768",
+      "original_components": [
+        "split-1a590129b8ac3be5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-43b5ea93b2ccb4e7",
+      "original_components": [
+        "split-1bdf60283646bce3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f32392ad497fc94e",
+      "original_components": [
+        "split-1c537850edd72f8f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-adf5c7aa0233a667",
+      "original_components": [
+        "split-1cded927fe2e5083"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5f170e3d483468ea",
+      "original_components": [
+        "split-1e01b6a031b154f3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b002d88f659cb6a2",
+      "original_components": [
+        "split-1e2fbb5d77538184"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7b58c8e6a000a566",
+      "original_components": [
+        "split-1e6636bc375af8c9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-558e07a110b88b98",
+      "original_components": [
+        "split-1f71329f6720c107"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-97efb49aceb58870",
+      "original_components": [
+        "split-1fdf00786439c807"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6b2a2357cf9dd11a",
+      "original_components": [
+        "split-2106b5103b6fc1e6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3292e7fe10c52024",
+      "original_components": [
+        "split-215e708ccbe00d2f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-215288357ca2e105",
+      "original_components": [
+        "split-21d3109731ec302c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6b996c69ddd9b0b6",
+      "original_components": [
+        "split-22174b8d66f11419"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9b8eb97f41f0dee6",
+      "original_components": [
+        "split-233ba570ffe3facc"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-890882e9f753d49b",
+      "original_components": [
+        "split-238088d736112784"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-94d55a78f1c9bdaa",
+      "original_components": [
+        "split-23882d554c079a6d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e1287e9eadcd5ca3",
+      "original_components": [
+        "split-25b0c95aa6e25fa5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d637bc6fd78d2e3d",
+      "original_components": [
+        "split-27fe5b6b66a58e2c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-229f53c93e613c22",
+      "original_components": [
+        "split-281006c559ea59c2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-180d8cd6bdfdffc0",
+      "original_components": [
+        "split-2950de7ed1832490"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a9e4b78f04e9fff7",
+      "original_components": [
+        "split-2989f8253bf3cb2d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-96ae0222689dec0c",
+      "original_components": [
+        "split-2d7bf0e37f7fbe68"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e7808b64a75007f9",
+      "original_components": [
+        "split-2ea08ecd82113b08"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c766172ba06fa48e",
+      "original_components": [
+        "split-2eb7ba4023d34726"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c46787e89561d9ec",
+      "original_components": [
+        "split-2ed478ffd609b46f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6e11458e9925afd5",
+      "original_components": [
+        "split-325e162e270af075"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3859312b1ef21909",
+      "original_components": [
+        "split-3344367e349b60b1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d1b83b2ca541af7b",
+      "original_components": [
+        "split-33fb0a56d2d7aa6f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3839c8448b03f633",
+      "original_components": [
+        "split-3408ed02dbfc2fe5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-29c1a096a2827ef3",
+      "original_components": [
+        "split-3417f1398b77903d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-56ef4503d8643f8e",
+      "original_components": [
+        "split-34fda2c5c161d431"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-8301edafdbcd61c6",
+      "original_components": [
+        "split-35328e9c5d63e3ad"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7095fab0fd53c00f",
+      "original_components": [
+        "split-3616bb99ab71b316"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6a8ec07f84b79862",
+      "original_components": [
+        "split-3697e15538485f4f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7953fe6ec4b7528f",
+      "original_components": [
+        "split-36a1671980b8ff57"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-cc70d920590828ca",
+      "original_components": [
+        "split-36d228f1e45a2fd0"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-880c32f1d389beff",
+      "original_components": [
+        "split-3780222ad41b0caa"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-974c0ed2228120ab",
+      "original_components": [
+        "split-38f07456a3cf334b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-703e2219ff28296f",
+      "original_components": [
+        "split-3b00c0943475fa5b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-94cc260c8322a5a6",
+      "original_components": [
+        "split-3b32062972405e60"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-0fed04cae43b64be",
+      "original_components": [
+        "split-3b5b7f4c9e6eec5c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-359246c9be3cde92",
+      "original_components": [
+        "split-3b770460a1521b07"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1344b3ac6ff6a9c5",
+      "original_components": [
+        "split-3c3be5cdb04114a8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-56a0d445fe5ef737",
+      "original_components": [
+        "split-3c3df18e37dd1a66"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f71d346923a63e30",
+      "original_components": [
+        "split-3d09073401c61084"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-40443cf2881f1dbd",
+      "original_components": [
+        "split-3e7984eae704ebea"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-66cfd1745a05f6de",
+      "original_components": [
+        "split-3f0a455c3ac6f429"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a9f97bcb68e22ad1",
+      "original_components": [
+        "split-3f39277841643be4"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-519f3715c7cf012a",
+      "original_components": [
+        "split-4235667b677250b3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-be051e0f8d1c78c9",
+      "original_components": [
+        "split-42c9b957f81516e6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-2144627314ee7212",
+      "original_components": [
+        "split-43c4bf0f9b0e2ee7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-0ef58df86579e1a4",
+      "original_components": [
+        "split-45b7790d55671292"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6d8f42a0e0f3fb7c",
+      "original_components": [
+        "split-45d299fd28fd6c7d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-756fc0b22f552866",
+      "original_components": [
+        "split-45fa5f08153fc673"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-02d748508829347f",
+      "original_components": [
+        "split-468fc9260a91e87c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-dd8f4b515b542030",
+      "original_components": [
+        "split-4723a78f0842b78e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1a5bdcebd75831fb",
+      "original_components": [
+        "split-474b45087855f001"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9d0785c5cd88d40e",
+      "original_components": [
+        "split-47945549819a84e8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3b94e50da091b32e",
+      "original_components": [
+        "split-48156d7deb7bbd16"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7306024258b60bc0",
+      "original_components": [
+        "split-483289d580365aa1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a1f05794c421495b",
+      "original_components": [
+        "split-4871baff892b04a9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7fb22e3c6f6775e9",
+      "original_components": [
+        "split-4a4fc65ac5e56316"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-49b82a142e79e4a9",
+      "original_components": [
+        "split-4b336ac8c52b701a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a10285d09f19e43f",
+      "original_components": [
+        "split-4c29e63ca95a1c35"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6bd6408018d344e6",
+      "original_components": [
+        "split-4f8a638dbbdc704d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-2c652afb46d8ef0c",
+      "original_components": [
+        "split-504375a60c395d36"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-45e73fe884112d89",
+      "original_components": [
+        "split-513c10ab8fc6f0fe"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-650e50acac8799a2",
+      "original_components": [
+        "split-5193b5023fdf9c6c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b0f578fc0c7fc055",
+      "original_components": [
+        "split-51a91540234630e0"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-eec93c4328a217da",
+      "original_components": [
+        "split-51cd4b2400e0cb0b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d6f0340a945bb1c9",
+      "original_components": [
+        "split-536803e864f4cc19"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-32a58f231e572d28",
+      "original_components": [
+        "split-53a49dd765238e66"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-96e6b3c46bfedb57",
+      "original_components": [
+        "split-5409c2405c5e03ef"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7f15ed6e6abb1b0f",
+      "original_components": [
+        "split-540f65ef4ec7300e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7cde665b1b561f92",
+      "original_components": [
+        "split-545821c33efe81bb"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ade7cbe8df7b3fba",
+      "original_components": [
+        "split-54e3dbb3a11342ac"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3a4eb6f5b8f4c1ba",
+      "original_components": [
+        "split-550c9580dad90d39"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-df45c7642c28a123",
+      "original_components": [
+        "split-55252249f16aefc1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-cf642859690c9261",
+      "original_components": [
+        "split-57d5fc84fd62b6ad"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-efb19118844ac6d8",
+      "original_components": [
+        "split-59eb61f7a4c5bdcd"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-808068e74653fe1c",
+      "original_components": [
+        "split-5a98b5cb4d248467"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-4f100167898d8f9a",
+      "original_components": [
+        "split-5abf3144c51a1c0f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-34f98e8e3403598e",
+      "original_components": [
+        "split-5cb80c53a15b98b8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-92537b9f66943781",
+      "original_components": [
+        "split-5d0d3ff7384f925d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-085ed934564b0294",
+      "original_components": [
+        "split-5e058a137d1c6206"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3af09abc3c3e94af",
+      "original_components": [
+        "split-5e910ba3c0f64204"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-261db8dce4d8bf87",
+      "original_components": [
+        "split-5ea96fcafd7538be"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6d346eac34408a64",
+      "original_components": [
+        "split-5ee588795e8f4c78"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-742ee764c4a6e251",
+      "original_components": [
+        "split-5fa2d3149e966d35"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-56e7bffdb3b174a1",
+      "original_components": [
+        "split-602023dafd888e44"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-208f47e80c03e323",
+      "original_components": [
+        "split-6119bd9c73fde031"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c0cc9601892ae0a3",
+      "original_components": [
+        "split-61428c7f83032bde"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-05eef81c8474b363",
+      "original_components": [
+        "split-6148516e93303aa3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-45051fcc2a3b8620",
+      "original_components": [
+        "split-61e6b5a9bb655f7b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ddac7c34c3d8f981",
+      "original_components": [
+        "split-6205452193633770"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-aac68530b60d460b",
+      "original_components": [
+        "split-62127f0f64cc9b33"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5ad35808014b31b5",
+      "original_components": [
+        "split-62633293ec638d4e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b3ddcd2fb67cdf69",
+      "original_components": [
+        "split-62c511b21ff8e923"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b48de6c24821cfe6",
+      "original_components": [
+        "split-640363c4ec489014"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-72b26cacd8adf0e4",
+      "original_components": [
+        "split-64f2c1eb7a4a8eb1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-89410ec01598a367",
+      "original_components": [
+        "split-6523656967163e07"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3dcbebfcd23c5d57",
+      "original_components": [
+        "split-661596a27f6f2bd2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-17b0fc50e3716bd9",
+      "original_components": [
+        "split-66d41c01df2edd9b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-4971149b4cf24730",
+      "original_components": [
+        "split-6c682d3aa710b25c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-fc9db996721c5472",
+      "original_components": [
+        "split-6d06524d02f749a5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ef075096c2791a7a",
+      "original_components": [
+        "split-6d4557e1e0db9aaf"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-530bacc61fffadaa",
+      "original_components": [
+        "split-6d6831cfd2ba9f3e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-bc946019e775829f",
+      "original_components": [
+        "split-6f69bd904538efbc"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-34663e4a87c0fe98",
+      "original_components": [
+        "split-6f707a84f9ca8b0f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c2ae628a755ccc62",
+      "original_components": [
+        "split-6f86e7269f6caec8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-edeed1c1b065779f",
+      "original_components": [
+        "split-70d8f1dc66adb019"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-33146053c3312959",
+      "original_components": [
+        "split-71e8c950473b783d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c8e57217edba8f65",
+      "original_components": [
+        "split-72f68e9c7c34ebe1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7de257ffaba7209a",
+      "original_components": [
+        "split-732b59003f24e926"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e5411b24573d81a9",
+      "original_components": [
+        "split-73303e2cf7df37b2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-0134a2322d540571",
+      "original_components": [
+        "split-744b7f200584068e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ef8cc68f34a25509",
+      "original_components": [
+        "split-746792a959e9331e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b11b7e57475319f9",
+      "original_components": [
+        "split-75a12cd357f6c920"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5bca3b0b07d5c046",
+      "original_components": [
+        "split-7609c18b725cd149"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-75decef6fb61fbc7",
+      "original_components": [
+        "split-767d78640a2831b9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-af49e82c3976e41d",
+      "original_components": [
+        "split-7857ce71a6212247"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-36aca8ec0b821190",
+      "original_components": [
+        "split-78b65edea29cde84"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-aa0ab3143ea3171a",
+      "original_components": [
+        "split-78e5e8ad654cd941"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c7fff8342459f44a",
+      "original_components": [
+        "split-79b5efb02885711d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-cb7f24e2bc75933b",
+      "original_components": [
+        "split-79e251de2b55af78"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-8630909cbc74ce7f",
+      "original_components": [
+        "split-79eecb16de7d7f46"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-946ab1d3efa01d06",
+      "original_components": [
+        "split-7a173eb8a6ac9248"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1c75d996fedd19aa",
+      "original_components": [
+        "split-7c06927621367ca0"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ba7fb034af9391c1",
+      "original_components": [
+        "split-7d9412a9fb60e1bb"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9f2bec53f9734e78",
+      "original_components": [
+        "split-7eadb1150aebab85"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d026450e34e534ca",
+      "original_components": [
+        "split-7ff0f2e4f397673d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5b58fcf3daae5b9e",
+      "original_components": [
+        "split-8019effe6928933f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-932c15f543844821",
+      "original_components": [
+        "split-811b0a34bb9f3818"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5bf79eb3b5daf542",
+      "original_components": [
+        "split-83e2d70878604afa"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-de3d0ad98b314922",
+      "original_components": [
+        "split-83f7390570355320"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-42e24a68a6095e9a",
+      "original_components": [
+        "split-853a6232749d258a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e4ad14234af934b8",
+      "original_components": [
+        "split-86e60a79faeabcdf"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-4153119879591ad4",
+      "original_components": [
+        "split-870473104c3abf38"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-58fdee9a252d0299",
+      "original_components": [
+        "split-874c1e75c2256e3a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d36d8af5a31f7d95",
+      "original_components": [
+        "split-8758576aa725ac13"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-03c12c3dcdcef43f",
+      "original_components": [
+        "split-87895888d67d6bba"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-390f3f6848faebd5",
+      "original_components": [
+        "split-891452d64fd455f6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a021bff71f9fa8ae",
+      "original_components": [
+        "split-89329866e7df09fb"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9cf5358509f79dc5",
+      "original_components": [
+        "split-89854c786015df8e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1ee33e070607581c",
+      "original_components": [
+        "split-8a077d1773fd7ab1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-eadd26598a3f4461",
+      "original_components": [
+        "split-8f1d79faae37f233"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-263b883f02346eac",
+      "original_components": [
+        "split-8f8f93534b6e3461"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-39877319d40fdcb8",
+      "original_components": [
+        "split-8f92510cc257fb37"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d7fedc5506ec7161",
+      "original_components": [
+        "split-905b6bc6991a4403"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1e8480f1386cd068",
+      "original_components": [
+        "split-9360faec23379bda"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9daa45537782475c",
+      "original_components": [
+        "split-93720a46de4a6942"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-8fe678c52f50f59f",
+      "original_components": [
+        "split-93a3e52cd9deb60c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-12408fcd0e649229",
+      "original_components": [
+        "split-9473943f0c063bc2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6db59d2bb02aac23",
+      "original_components": [
+        "split-96468469195fafab"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b79b8c904064e01c",
+      "original_components": [
+        "split-97ce52e7a195b63e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-46d9a825502bf96a",
+      "original_components": [
+        "split-992b072ba4a5c222"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-127a6918a29ca13e",
+      "original_components": [
+        "split-996ecf03e6a53e84"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-563eef4c0d1ffc0e",
+      "original_components": [
+        "split-998626009397165e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-14779ef14594905d",
+      "original_components": [
+        "split-99f01cb838eb7921"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9622a7125c4642b7",
+      "original_components": [
+        "split-9a2f62300082ddf7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-8f5823cf6dbacd6a",
+      "original_components": [
+        "split-9a79f8c04dadad95"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-91d6710f7ecf01e1",
+      "original_components": [
+        "split-9abc347ebd281bc3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a764d3f29ebd52ea",
+      "original_components": [
+        "split-9b7423ba2aa58d22"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-29ebc35894a01e82",
+      "original_components": [
+        "split-9b93a9d4f3d0a34a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e977f28216c3b18c",
+      "original_components": [
+        "split-9bfefb0fa559dc4f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7a857f59c71c7ac4",
+      "original_components": [
+        "split-9cb5a272259c3488"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7fa936c22fd60d8a",
+      "original_components": [
+        "split-9cc23fcbd4b2c13b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-985ad50b7c234fa7",
+      "original_components": [
+        "split-9d5dc5b46314dac6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-cf4ce22eb9181084",
+      "original_components": [
+        "split-9de10800346da6eb"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-59b220f9ddacfe0d",
+      "original_components": [
+        "split-9e34f8f685a2716c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-94f0693cccdf2ca1",
+      "original_components": [
+        "split-9e7ccb9b479ff0fc"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a8be898556af8494",
+      "original_components": [
+        "split-9f01ff40570115a8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f50b0df9560036b2",
+      "original_components": [
+        "split-9f5af0d053603b89"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-761c61abbd3bc85b",
+      "original_components": [
+        "split-9f935ca3c02481cd"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-cac187c3f631231d",
+      "original_components": [
+        "split-a00deaec496b1dd4"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3ee3f6a52dacce2b",
+      "original_components": [
+        "split-a0adff5fb8e9801b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ddc0992f61b79f08",
+      "original_components": [
+        "split-a1fbef610b1a3ef1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-06dc0ec1f2843bb0",
+      "original_components": [
+        "split-a1fdc82265aee2f8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-caf9a857d83863a5",
+      "original_components": [
+        "split-a28fcc9c0c1ab75d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d931e04190b33735",
+      "original_components": [
+        "split-a2c5f88c5cfb1019"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a821e4e9bd97b3fe",
+      "original_components": [
+        "split-a2e8e5e62b3825fb"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-46ec514742c58f95",
+      "original_components": [
+        "split-a34e2586433b83cf"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ee87479539d1feb8",
+      "original_components": [
+        "split-a3aefb9843702af8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ec65e8ee7dbe1c92",
+      "original_components": [
+        "split-a876e9f4a7441e5e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-fe0ba242a78f6f81",
+      "original_components": [
+        "split-a8a09e97852b7271"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5090cc019f3250d4",
+      "original_components": [
+        "split-a8f9b6e83e3bfeb6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c7161823609f9ee9",
+      "original_components": [
+        "split-a9fbdea5a0a284e4"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-4f4d06625f51b523",
+      "original_components": [
+        "split-aa1d8f6ae89b9fe7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-46834426228157e3",
+      "original_components": [
+        "split-aafbb2e90f7d6743"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-52401149c1242a0e",
+      "original_components": [
+        "split-ada84ee732cc04a3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d0d94914856abb3a",
+      "original_components": [
+        "split-aec9b240d37df459"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b5e732616c587ed3",
+      "original_components": [
+        "split-b080ef3c16bb3562"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ec178d9f60ae3085",
+      "original_components": [
+        "split-b1f06ddf3a4882ce"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-25e119b48950dd96",
+      "original_components": [
+        "split-b24777913ced0c9c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-bc7e0eb8e030204e",
+      "original_components": [
+        "split-b3000369dc083eb0"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-48aca2618ca77f91",
+      "original_components": [
+        "split-b3ae72d5d886f084"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b8a861e2dc71788b",
+      "original_components": [
+        "split-b43d6df3ccbb3dec"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-abbdd3d162d4b106",
+      "original_components": [
+        "split-b609338a59f58cf7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6f8f344ef3e70d08",
+      "original_components": [
+        "split-bd0398b5042849a8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ea58a44eb546e848",
+      "original_components": [
+        "split-be9166c5f7751226"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-ac1a9f71d029860b",
+      "original_components": [
+        "split-be9dba1426124a67"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d2651a99206a05df",
+      "original_components": [
+        "split-bf233f4bbe4c9c20"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-890073200911fd8b",
+      "original_components": [
+        "split-c13bfc116f80444f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-85a9e6ef0596699c",
+      "original_components": [
+        "split-c1c7791cc066e7a9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-19b5e3bb42ebf511",
+      "original_components": [
+        "split-c22ed1cd3925caa5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3ad77cc326d2d70f",
+      "original_components": [
+        "split-c2809b8aa2fbcc2c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-47aa85f693216bee",
+      "original_components": [
+        "split-c30f3464cd30d8bc"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f0903019943f6d9a",
+      "original_components": [
+        "split-c4ef56408b8b257b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-da1ac87a7fba188b",
+      "original_components": [
+        "split-c6599b82f5689d74"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6dddaeb192efa725",
+      "original_components": [
+        "split-c767aa092bcefd16"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-77df44f4438b684b",
+      "original_components": [
+        "split-c7dc2ab5795bf50a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-40c8a89350e54540",
+      "original_components": [
+        "split-c88a021ccd839bde"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1c8761716bf40e26",
+      "original_components": [
+        "split-c9c23472f25db903"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f0db5307fd31b405",
+      "original_components": [
+        "split-ca4ba9db957fc8a2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-665576752631907e",
+      "original_components": [
+        "split-ca8e548122c8364f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-617a6dab74e5e947",
+      "original_components": [
+        "split-cb05e1d25846bba6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-0a04d25ea43524ec",
+      "original_components": [
+        "split-cbe4ce75ac641d28"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-723d7b7ef1f7a4d0",
+      "original_components": [
+        "split-cc0405878645c81e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7f76e7c1084b7951",
+      "original_components": [
+        "split-cc108bf4531b1b75"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-599f848fbce3f243",
+      "original_components": [
+        "split-cc3fa7b8cd6935d1"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-4b524dca235d2215",
+      "original_components": [
+        "split-cc500adc5b620ad8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-fa84ddc86e98a5e8",
+      "original_components": [
+        "split-cc65c15e034ce268"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b00af3e8607af4ef",
+      "original_components": [
+        "split-cc8f62dd0266ccf9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5798c63b2e53cb4a",
+      "original_components": [
+        "split-cd62f4ff25c6415b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-df6f6e1ab9e8ecf0",
+      "original_components": [
+        "split-cdccb6fb97fdc28c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-efdeb67b1571f394",
+      "original_components": [
+        "split-cf4d7d72b4f590df"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6aa6b0f3f18fedc3",
+      "original_components": [
+        "split-cf75aa26afa2336f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7d10ae7960749c2e",
+      "original_components": [
+        "split-d00b0e7561421c67"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f9d7e45c745ed690",
+      "original_components": [
+        "split-d01a330689344a65"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d5e5faa42ec7be3c",
+      "original_components": [
+        "split-d0711d7884a6fd75"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-467582ee1059e772",
+      "original_components": [
+        "split-d12cd4549612e807"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3f1859a2a7d8a3f0",
+      "original_components": [
+        "split-d23d13c30fc5b777"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-bcefab2b12d9b6a0",
+      "original_components": [
+        "split-d28da9acab02d1ef"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e71b1384d12d3dc9",
+      "original_components": [
+        "split-d2dcb3ceb538b898"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f4cf375b75a3301c",
+      "original_components": [
+        "split-d2e7525a54669ea7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-41165f2ae5d563b5",
+      "original_components": [
+        "split-d443606014fa65a2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b152af8ed4a36496",
+      "original_components": [
+        "split-d53efa3a647ec965"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-3dc27b704e14f8e4",
+      "original_components": [
+        "split-d571af72f4c0417e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-2ae625501e1e88e4",
+      "original_components": [
+        "split-d64023d14a322279"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-dd3b171498ef1f93",
+      "original_components": [
+        "split-d66daa3db6669ef5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-0acd8a638562adfb",
+      "original_components": [
+        "split-d8592f1ffaf8f2f5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a25dae036dde4c51",
+      "original_components": [
+        "split-d8e59ad70d81fe9c"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-69100256c321920e",
+      "original_components": [
+        "split-d919cf58fa0bd18a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-431caae57acda0f6",
+      "original_components": [
+        "split-da4313deabbda128"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9118a376318bb1d0",
+      "original_components": [
+        "split-da7ce7e7c134513b"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-350f744f306fcfb9",
+      "original_components": [
+        "split-dab6fca6f5430490"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e740626134602e8d",
+      "original_components": [
+        "split-db0e868e61bc4d64"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-508a07fcc702d2b0",
+      "original_components": [
+        "split-db519d520d88da78"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b4fdf7dd68d74bc4",
+      "original_components": [
+        "split-db60cc3f7600e71a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5068022674d49c72",
+      "original_components": [
+        "split-dbed5d189778c050"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-60a892ee043c27fe",
+      "original_components": [
+        "split-dc1fab345b75b47f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b8b73623106d5b67",
+      "original_components": [
+        "split-ddf61b7388c60ec9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-947dc35db53fb1d0",
+      "original_components": [
+        "split-de102c9bc071129f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-bfe60ba3fa96d4c4",
+      "original_components": [
+        "split-de4c86d1cab57227"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-07eff57e03d2f73c",
+      "original_components": [
+        "split-df884e043b565bbd"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-714412ea064402bd",
+      "original_components": [
+        "split-e08e9bd842c11e0d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-db8813388cd5ab9b",
+      "original_components": [
+        "split-e25d0a76ad2c43f9"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-56cd765dabd3ddbe",
+      "original_components": [
+        "split-e37ffd297b04cdf3"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-1b97ec777485317e",
+      "original_components": [
+        "split-e390e58cc1fa3ae7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c19957edf60ebaea",
+      "original_components": [
+        "split-e4530ff299f5d978"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a7c64f22189829f0",
+      "original_components": [
+        "split-e457fdad9927d5ce"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-fcd2f55e61f61e88",
+      "original_components": [
+        "split-e4c0ecb7a26aa8b4"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-018bfdcf62c8f823",
+      "original_components": [
+        "split-e4ec2a584af034a4"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-27fc1181fc7379b2",
+      "original_components": [
+        "split-e531cb5d28db8e96"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-64b4f2cdd04f287d",
+      "original_components": [
+        "split-e5c0a595970fc244"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-4fbc44b67f71b013",
+      "original_components": [
+        "split-e5c279e8f436953e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-56828789b5c60c18",
+      "original_components": [
+        "split-e63548900150bff5"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a9d4957a776a7ff4",
+      "original_components": [
+        "split-e70002a4eea1889f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-03c1d56ff4939b4a",
+      "original_components": [
+        "split-e85d274f0a6c0315"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-132b9b30514b9826",
+      "original_components": [
+        "split-e8ee320553f6da42"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-0b1b29c2febe1086",
+      "original_components": [
+        "split-e93b7cf76b21a458"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f92710a23ef49c0f",
+      "original_components": [
+        "split-eb3194bf09a2e20f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6d5aaa9ee7b7e535",
+      "original_components": [
+        "split-eb7f413c5a4d2494"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-88fcc4def31c7db8",
+      "original_components": [
+        "split-ebe720907f7d0ec8"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-5a2468ab9bf8d759",
+      "original_components": [
+        "split-ecd164292fdf5d7f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-38b4c667e97a5bc7",
+      "original_components": [
+        "split-ed53d22dd85b6869"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-919a51ddc16453c5",
+      "original_components": [
+        "split-edcf5706d977dc38"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e01bc37d837d826a",
+      "original_components": [
+        "split-eec13353d7a86a14"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9730c6ac21cdbfbe",
+      "original_components": [
+        "split-f006cd524ee1718e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-071a8072b9406f1d",
+      "original_components": [
+        "split-f278f1052a372ebb"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-25938ca19965d211",
+      "original_components": [
+        "split-f2a2a2fa4a7a6b6f"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7e883a5a21b7255d",
+      "original_components": [
+        "split-f2f8433a8b6b7415"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-9b07eb729e91d445",
+      "original_components": [
+        "split-f4e78ca2dd3496dc"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e789d99c187ab962",
+      "original_components": [
+        "split-f5697e6843c22342"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-641293353ec03137",
+      "original_components": [
+        "split-f6d9797194cdf773"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-dac143e42c391e5a",
+      "original_components": [
+        "split-f79292bfdde270b7"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-c565ce28f6b01af0",
+      "original_components": [
+        "split-f7d1a4a72beb180d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-78757f266451482e",
+      "original_components": [
+        "split-f803beb87d2e27f2"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6e07bb3223e7b279",
+      "original_components": [
+        "split-f807c5533579abfa"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-6b4d7313542724ef",
+      "original_components": [
+        "split-f88599dd8ba28880"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-95789a54bdaa2656",
+      "original_components": [
+        "split-f9966715d9105c43"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b4faeea436065601",
+      "original_components": [
+        "split-f9b3d76edbeb5650"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-a22b2c0a6dd8d1ec",
+      "original_components": [
+        "split-fbd47a4bb77a315d"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-f0b29922cd217404",
+      "original_components": [
+        "split-fcd265b3943b67b6"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-b5dc8a9a35a59847",
+      "original_components": [
+        "split-fd06c32d99b3af4a"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-d0395c1159c2519d",
+      "original_components": [
+        "split-fe39bc3a346b3c40"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-7428e95d0a697847",
+      "original_components": [
+        "split-fe3a728808de0b58"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-e4d2f2c3047a2153",
+      "original_components": [
+        "split-fe5aad681f69ab8e"
+      ]
+    },
+    {
+      "allocation_group_id": "alloc4-48ee34a596e1dbdc",
+      "original_components": [
+        "split-fed1d76747a00731"
+      ]
+    }
+  ],
+  "edges": {
+    "camera_epoch": 625,
+    "encoded": 559,
+    "physical_event": 160,
+    "pixels": 559
+  },
+  "physical_independence_not_inferred_from_component_count": true
+}

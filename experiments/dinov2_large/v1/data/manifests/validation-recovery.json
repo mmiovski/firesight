@@ -1,0 +1,7 @@
+{
+  "job_id": "23976513",
+  "status": "SUBMITTED",
+  "failed_validation_job": "23976108",
+  "actual_training": false,
+  "purpose": "Validation only; CPU fixtures and native inputs, GPU visibility disabled"
+}

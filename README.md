@@ -105,3 +105,5 @@ See `reports/data_audit/figlib_full_acquisition.md` for measured results, safe r
 
 
 Task 5 source-access pilots are configured in `configs/auxiliary.yaml`; install optional support with `pip install -e '.[dev,auxiliary]'`. See [remaining data sources](reports/data_audit/remaining_data_sources.md) for bounded commands, observed coverage and limitations. CDS credentials belong only in the private user configuration, never in this repository. Candidate negatives, weather, camera history and terrain/land cover remain separate; no final training alignment is created.
+
+Completed DINOv2-Large study: [measured results](reports/experiments/dinov2_large_results.md) · [versioned data, inference weights and reproduction guide](experiments/dinov2_large/v1/README.md).

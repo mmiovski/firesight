@@ -1,0 +1,89 @@
+{
+  "absolute_timestamps_site_ids_and_publisher_offsets_are_not_model_features": true,
+  "geographic_features": [
+    "elevation_mean_m",
+    "elevation_std_m",
+    "elevation_p10_m",
+    "elevation_p90_m",
+    "slope_mean_deg",
+    "slope_std_deg",
+    "aspect_sin_mean",
+    "aspect_cos_mean",
+    "terrain_valid_fraction",
+    "nlcd_11_fraction",
+    "nlcd_12_fraction",
+    "nlcd_21_fraction",
+    "nlcd_22_fraction",
+    "nlcd_23_fraction",
+    "nlcd_24_fraction",
+    "nlcd_31_fraction",
+    "nlcd_41_fraction",
+    "nlcd_42_fraction",
+    "nlcd_43_fraction",
+    "nlcd_52_fraction",
+    "nlcd_71_fraction",
+    "nlcd_81_fraction",
+    "nlcd_82_fraction",
+    "nlcd_90_fraction",
+    "nlcd_95_fraction",
+    "nlcd_unknown_fraction",
+    "nlcd_valid_fraction"
+  ],
+  "label_map": {
+    "no_visible_smoke": 0,
+    "smoke_present": 1
+  },
+  "preprocessing": {
+    "image_size": 224,
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "padding_rgb": [
+      124,
+      116,
+      104
+    ],
+    "resize": "aspect_preserving_letterbox",
+    "top_banner_mask_fraction": 0.025
+  },
+  "supervision": {
+    "class_count": 2,
+    "human": "hard binary target, weight 1",
+    "uncertain": "preserved smoke probability, positive confidence/reason weighted loss",
+    "validation_partition": false
+  },
+  "temporal_offsets_s": [
+    -180,
+    -120,
+    -60,
+    0
+  ],
+  "training_target_provenance": "Human authoritative; selective binary model targets only in training",
+  "weather_units": [
+    "K",
+    "K",
+    "m s-1",
+    "m s-1",
+    "Pa",
+    "m",
+    "J m-2",
+    "m3 m-3"
+  ],
+  "weather_variables": [
+    "t2m",
+    "d2m",
+    "u10",
+    "v10",
+    "sp",
+    "tp",
+    "ssrd",
+    "swvl1"
+  ]
+}

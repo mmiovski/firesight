@@ -1,0 +1,13 @@
+{
+  "command": [
+    "sacct",
+    "-j",
+    "23983759,23983760,23983761,23983762,23983763",
+    "-P",
+    "--units=M",
+    "--format=JobIDRaw,JobName,State,ExitCode,Start,End,Elapsed,ElapsedRaw,AllocCPUS,AllocTRES,TotalCPU,CPUTimeRAW,MaxRSS,NodeList,TRESUsageInMax,TRESUsageInTot"
+  ],
+  "TZ": "UTC",
+  "exported_at_utc": "2026-11-18T22:02:18.221955+00:00",
+  "node_hardware_is_export_time_configuration": true
+}
