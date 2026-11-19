@@ -1,0 +1,13 @@
+{
+  "outputs_sha256_match_Delta": [
+    {
+      "name": "probe_predictions.parquet",
+      "sha256": "7c060b309427257c45677d4a49a9f431613243451f00debb96218b039b608176"
+    },
+    {
+      "name": "binding.json",
+      "sha256": "976148c686d2abb81195b25baccadd48e0ca59bbf35d212975c68b2c19b98f9e"
+    }
+  ],
+  "all_four_compact_checkpoint_hashes_match_v1_audit": true
+}

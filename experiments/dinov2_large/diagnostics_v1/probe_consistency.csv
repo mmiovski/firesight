@@ -1,0 +1,5 @@
+mode,n,mean_absolute_probability_difference,max_absolute_probability_difference,decision_flips
+full_lora_gate,7928,0.0,0.0,0
+image,7928,0.0,0.0,0
+image_lora,7928,0.0007735555736086211,0.041405439376831055,4
+temporal_lora,7928,7.487457705141016e-06,0.002136409282684326,0

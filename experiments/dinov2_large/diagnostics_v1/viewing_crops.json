@@ -1,0 +1,74 @@
+[
+  {
+    "review_id": "D06",
+    "manual_viewing_crop_xyxy": [
+      962,
+      721,
+      1085,
+      829
+    ],
+    "not_smoke_segmentation": true,
+    "native_size": [
+      2048,
+      1536
+    ],
+    "model_size": [
+      224,
+      224
+    ]
+  },
+  {
+    "review_id": "D07",
+    "manual_viewing_crop_xyxy": [
+      942,
+      706,
+      1105,
+      844
+    ],
+    "not_smoke_segmentation": true,
+    "native_size": [
+      2048,
+      1536
+    ],
+    "model_size": [
+      224,
+      224
+    ]
+  },
+  {
+    "review_id": "D18",
+    "manual_viewing_crop_xyxy": [
+      675,
+      660,
+      819,
+      783
+    ],
+    "not_smoke_segmentation": true,
+    "native_size": [
+      2048,
+      1536
+    ],
+    "model_size": [
+      224,
+      224
+    ]
+  },
+  {
+    "review_id": "D19",
+    "manual_viewing_crop_xyxy": [
+      634,
+      522,
+      860,
+      798
+    ],
+    "not_smoke_segmentation": true,
+    "native_size": [
+      2048,
+      1536
+    ],
+    "model_size": [
+      224,
+      224
+    ]
+  }
+]

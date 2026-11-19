@@ -25,6 +25,9 @@ def validate_configuration(config):
         if not parent or parent.get('mode')!=PARENTS[config['mode']] or parent.get('epochs')!=config['epochs']:raise ValueError('Required staged checkpoint dependency missing')
         if parent.get('jointly_finetune_transferred') is not False:raise ValueError('Inherited representations must remain frozen')
     elif parent:raise ValueError('Image baselines initialize independently from official pretrained weights')
+    if 'controlled_supervision' in config:
+        from .supervision_control import validate_control
+        validate_control(config)
     return True
 
 

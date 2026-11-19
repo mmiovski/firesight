@@ -1,0 +1,106 @@
+{
+  "experiment": "dinov2-large-v2-controlled-supervision",
+  "root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118",
+  "metadata_root": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118",
+  "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+  "training_n": 15945,
+  "combined_test_n": 7928,
+  "seed": 20261113,
+  "epochs": 20,
+  "no_monitoring_after_submission": true,
+  "arms": [
+    {
+      "arm": "A",
+      "root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+      "configs": [
+        {
+          "mode": "image",
+          "path": "configs/ablations/large_v2/arm_a_control/image.yaml",
+          "sha256": "0eba12657e0570f2f2ea56f60422296e07e05b0eb6ba9e546dfdb2596eca1d10",
+          "original_config_sha256": "96ba61b443095980c97e3aa030c5667ae9b2cb813479c427daf869a817c29671"
+        },
+        {
+          "mode": "image_lora",
+          "path": "configs/ablations/large_v2/arm_a_control/image_lora.yaml",
+          "sha256": "15179c6fa46f3892352b1ca10f9262d1fc51bb019db8a4e98678c933121d5c1f",
+          "original_config_sha256": "5412bd9d30aeec07699a557c9c9a0ed8e32a1fce58857123e234380db6ce7ebf"
+        },
+        {
+          "mode": "temporal_lora",
+          "path": "configs/ablations/large_v2/arm_a_control/temporal_lora.yaml",
+          "sha256": "a150031ed9e3d6ac995a511269afc3f92c02ebf0143659302da7bee22d4b0355",
+          "original_config_sha256": "ba705f4cdaaa43981ba27b5fbaf4d0079ff99e95b634b4c8183d4734e1ab7775"
+        },
+        {
+          "mode": "full_lora_gate",
+          "path": "configs/ablations/large_v2/arm_a_control/full_lora_gate.yaml",
+          "sha256": "414cc4c9ba071f842d445f4c9279fd4d9a60cc54f6e9afa5d59735905674aadb",
+          "original_config_sha256": "ec27ea7ad85444cbab8027ab0134c7d73ecdf13ab09cc706c75cc52870e32538"
+        }
+      ],
+      "supervision": {
+        "arm": "A",
+        "training_samples": 15945,
+        "human_samples": 762,
+        "pseudo_samples": 15183,
+        "v1_weight_sum": 2927.9315159190446,
+        "attenuated_weight_sum": 2927.9315159190446,
+        "objective_normalizer": 1.0,
+        "effective_weight_sum": 2927.9315159190446,
+        "human_raw_weights_unchanged": true,
+        "targets_unchanged": true,
+        "all_pseudo_rows_retained": true,
+        "human_effective_mass_fraction": 0.2602519887699002,
+        "soft_positive_fraction": 0.21469948898277147
+      }
+    },
+    {
+      "arm": "B",
+      "root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+      "configs": [
+        {
+          "mode": "image",
+          "path": "configs/ablations/large_v2/arm_b_weak_half/image.yaml",
+          "sha256": "55dc051ec4a749bf78d829d37f1aacaec8f849e1a0c04600ab7d74484c8412be",
+          "original_config_sha256": "96ba61b443095980c97e3aa030c5667ae9b2cb813479c427daf869a817c29671"
+        },
+        {
+          "mode": "image_lora",
+          "path": "configs/ablations/large_v2/arm_b_weak_half/image_lora.yaml",
+          "sha256": "d2552eff7d7420c257b5aa4b1c3e9efcad73dc2ed1a7a1cb4f98ef5386798ab4",
+          "original_config_sha256": "5412bd9d30aeec07699a557c9c9a0ed8e32a1fce58857123e234380db6ce7ebf"
+        },
+        {
+          "mode": "temporal_lora",
+          "path": "configs/ablations/large_v2/arm_b_weak_half/temporal_lora.yaml",
+          "sha256": "b82c5faa5095516f8b88a74e7a62628e83130bd021a92d80d484a7b897ea736e",
+          "original_config_sha256": "ba705f4cdaaa43981ba27b5fbaf4d0079ff99e95b634b4c8183d4734e1ab7775"
+        },
+        {
+          "mode": "full_lora_gate",
+          "path": "configs/ablations/large_v2/arm_b_weak_half/full_lora_gate.yaml",
+          "sha256": "119908060627042cae01aaea18e445c21defc5195e68644f3937d4e4d8e8d223",
+          "original_config_sha256": "ec27ea7ad85444cbab8027ab0134c7d73ecdf13ab09cc706c75cc52870e32538"
+        }
+      ],
+      "supervision": {
+        "arm": "B",
+        "training_samples": 15945,
+        "human_samples": 762,
+        "pseudo_samples": 15183,
+        "v1_weight_sum": 2927.9315159190446,
+        "attenuated_weight_sum": 1844.9657579595223,
+        "objective_normalizer": 1.5869842046051037,
+        "effective_weight_sum": 2927.9315159190446,
+        "human_raw_weights_unchanged": true,
+        "targets_unchanged": true,
+        "all_pseudo_rows_retained": true,
+        "human_effective_mass_fraction": 0.4130157953948964,
+        "soft_positive_fraction": 0.21968575751262134
+      }
+    }
+  ],
+  "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa",
+  "calibrated_metrics_available": false,
+  "test_interpretation": "already examined exploratory cohort; pseudo reference agreement is not independent accuracy"
+}

@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "experiments/dinov2_large/v1/data/v4_two_split/checksums.json": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+    "experiments/dinov2_large/v1/data/v4_two_split/samples.parquet": "a91219d67d070229498a0ef40f2556f265fe2b98360af13c1f68ddb1c9e7ab08",
+    "experiments/dinov2_large/v1/CHECKSUMS.json": "fb9c4933c8ab45507031e68db94bf94ad41c3e62b22c75bf4a6b2e37fcc43a6b",
+    "experiments/dinov2_large/v1/results/image/test_predictions.parquet": "87035883335bbb31e15dccb8e5b4f3e0435d69c2bfd884dc51631509436d2553",
+    "experiments/dinov2_large/v1/results/image_lora/test_predictions.parquet": "62670fe8641401f37eb5a638db28edb7e71efda90f4ba8b8ad2ffa18f3ac8578",
+    "experiments/dinov2_large/v1/results/temporal_lora/test_predictions.parquet": "2fc9c0e985a1fef2a499febd6e519ba9ac6db4e1eb310a8efeb4d4210b690396",
+    "experiments/dinov2_large/v1/results/full_lora_gate/test_predictions.parquet": "1473058d9d8af320dade5c2bdf34c2a48ff89a375624dbd1fac746b19caa5de1",
+    "review_images_sha_verified": 667
+  },
+  "test_observations": 7928,
+  "human_observations": 667,
+  "threshold_selection": false,
+  "calibration_fitting": false,
+  "training": false
+}

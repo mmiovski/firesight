@@ -1,0 +1,64 @@
+{
+  "v1_inventory_files_unchanged": 143,
+  "v1_checksums_sha256": "fb9c4933c8ab45507031e68db94bf94ad41c3e62b22c75bf4a6b2e37fcc43a6b",
+  "all_match": true,
+  "metrics_reproduction": {
+    "dataset_integrity": {
+      "files": 17,
+      "samples": 42416,
+      "native_images_verified": 0,
+      "passed": true
+    },
+    "models": {
+      "image": {
+        "status": "ALL_ARCHIVED_METRICS_REPRODUCED",
+        "test_observations": 7928,
+        "human_references": 667,
+        "pseudo_references": 7261,
+        "history": {
+          "epochs": 20,
+          "epoch_seconds": 702.5997083613183,
+          "first_loss": 0.0749929078943717,
+          "final_loss": 0.06599101048583798
+        }
+      },
+      "image_lora": {
+        "status": "ALL_ARCHIVED_METRICS_REPRODUCED",
+        "test_observations": 7928,
+        "human_references": 667,
+        "pseudo_references": 7261,
+        "history": {
+          "epochs": 20,
+          "epoch_seconds": 7835.466870907345,
+          "first_loss": 0.07132910602452358,
+          "final_loss": 0.06555877774231188
+        }
+      },
+      "temporal_lora": {
+        "status": "ALL_ARCHIVED_METRICS_REPRODUCED",
+        "test_observations": 7928,
+        "human_references": 667,
+        "pseudo_references": 7261,
+        "history": {
+          "epochs": 20,
+          "epoch_seconds": 819.0713795784395,
+          "first_loss": 0.06420232881667999,
+          "final_loss": 0.0637623247856711
+        }
+      },
+      "full_lora_gate": {
+        "status": "ALL_ARCHIVED_METRICS_REPRODUCED",
+        "test_observations": 7928,
+        "human_references": 667,
+        "pseudo_references": 7261,
+        "history": {
+          "epochs": 20,
+          "epoch_seconds": 915.1489586392418,
+          "first_loss": 0.06404420426109789,
+          "final_loss": 0.06372568247815946
+        }
+      }
+    },
+    "status": "PASSED"
+  }
+}

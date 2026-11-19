@@ -1,0 +1,246 @@
+{
+  "scope": "24 deterministic diagnostic examples, 3 also inspected at native resolution; qualitative, not segmented or relabeled",
+  "image_credit": "HPWREN, University of California San Diego; Regents of the University of California; CC BY-NC 4.0. Contact sheets and crops are FireSight diagnostic derivatives.",
+  "records": [
+    {
+      "review_id": "D01",
+      "image_key": "9c5ac8813cdd8d0df07132f3:20160604_FIRE_rm-n-mobo-c/1465065660_+00060.jpg",
+      "member_sha256": "83b0e4dfd5a4aff579e4908acf500705819c6ea1460ba83c7eaf462070bd4cea",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Daylight clear scene. Human-positive earliest selected plume is very subtle near far right horizon; all models miss. No quantitative smoke area established."
+    },
+    {
+      "review_id": "D02",
+      "image_key": "9c5ac8813cdd8d0df07132f3:20160604_FIRE_rm-n-mobo-c/1465068000_+02400.jpg",
+      "member_sha256": "5721a15be7dea58d97f1568449a04133262a72f8a2d80a7c394598149f8fd530",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Later brighter plume/cloud complex enters from far right edge; all models still below 0.5. Truncation at image boundary is a plausible visibility difficulty."
+    },
+    {
+      "review_id": "D03",
+      "image_key": "9c5ac8813cdd8d0df07132f3:20160604_FIRE_rm-n-mobo-c/1465067820_+02220.jpg",
+      "member_sha256": "c9078b5c843c5363550ebfb6e56b44e38c3ab9d52ec7bfd158aec2d745a9c51d",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Right-edge plume/cloud structure visible; baseline positive, LoRA/temporal/fusion negative. Visibility alone does not explain regression."
+    },
+    {
+      "review_id": "D04",
+      "image_key": "9c5ac8813cdd8d0df07132f3:20160604_FIRE_rm-n-mobo-c/1465067880_+02280.jpg",
+      "member_sha256": "e694a83b0ea5c0710928b78e6fc2ee81a7e914075c246b477817b2b5c8f86df4",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Similar right-edge structure. Scores near threshold; all four positive at 0.5. Camera/event and appearance are coupled."
+    },
+    {
+      "review_id": "D05",
+      "image_key": "9c5ac8813cdd8d0df07132f3:20160604_FIRE_rm-n-mobo-c/1465065600_+00000.jpg",
+      "member_sha256": "de03d160c20218036ea1962ebdee240fcad97695fbbe1c9f72adccbe2c595697",
+      "original_human_label": 0,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Human absence control at source reference time; no obvious plume at sheet scale. This does not certify the interval fire-free."
+    },
+    {
+      "review_id": "D06",
+      "image_key": "f288a350079cfd4ea2959e93:20160619_FIRE_om-e-mobo-c/1466359657_+00300.jpg",
+      "member_sha256": "361c3033624d44c62cbe0b5fe376e9f25c661fd870d759cf42e8a3fec75b1971",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Native-resolution inspection: tiny isolated pale plume in distant saddle near image center, against bright hazy terrain. It shrinks to only a few pixels after letterboxing; all four miss."
+    },
+    {
+      "review_id": "D07",
+      "image_key": "f288a350079cfd4ea2959e93:20160619_FIRE_om-e-mobo-c/1466361757_+02400.jpg",
+      "member_sha256": "61744a37d7a7acb8fd23a5a4d13eeebe1699b4fcbd3e2bc3ab8faaad984091bf",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Native-resolution inspection: plume is larger than D06, pale and low contrast against bright distant background. All four still miss; not only an earliest-onset problem."
+    },
+    {
+      "review_id": "D08",
+      "image_key": "f288a350079cfd4ea2959e93:20160619_FIRE_om-e-mobo-c/1466360917_+01560.jpg",
+      "member_sha256": "506e1a2a453f940c0cdaffc0f8381e70db5a387bff43b4170f914e261c385d9a",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Distant pale plume above ridge; low scores in all models. Exact smoke boundaries not annotated."
+    },
+    {
+      "review_id": "D09",
+      "image_key": "f288a350079cfd4ea2959e93:20160619_FIRE_om-e-mobo-c/1466359597_+00240.jpg",
+      "member_sha256": "bfaee0af4883593054ab4f6465f4a921d448336394062b9986393139087fad15",
+      "original_human_label": 0,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Adjacent human absence control: distant haze and bright horizon remain. Retain human label, no new smoke or onset adjudication."
+    },
+    {
+      "review_id": "D10",
+      "image_key": "107a6db4b2a85dc46ab59e43:20180706_FIRE_sm-n-mobo-c/1530902067_+00240.jpg",
+      "member_sha256": "97734e9e3f3485b0d9f7f0f438935697a19fb3ac98655f40f08f23dedb32e342",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Daylight with bright clouds at right and distant diffuse smoke near right skyline/antenna. Early positive low probabilities all four."
+    },
+    {
+      "review_id": "D11",
+      "image_key": "107a6db4b2a85dc46ab59e43:20180706_FIRE_sm-n-mobo-c/1530903567_+01740.jpg",
+      "member_sha256": "ef2188093cd48429db782d7e80333f14fe4c5fc7285bba528379b15086612feb",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Later broad vertical plume at right behind antenna, visually much more conspicuous. All models positive; baseline score strongest."
+    },
+    {
+      "review_id": "D12",
+      "image_key": "107a6db4b2a85dc46ab59e43:20180706_FIRE_sm-n-mobo-c/1530902547_+00720.jpg",
+      "member_sha256": "103fc7bbe502bf4662859963694451b3f2fc32173c95567de234cdedead49a9f",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Distant plume with clouds and tower nearby. Baseline detects; LoRA and downstream stages miss. Background cloud confusion plausible, not proven."
+    },
+    {
+      "review_id": "D13",
+      "image_key": "107a6db4b2a85dc46ab59e43:20180706_FIRE_sm-n-mobo-c/1530902787_+00960.jpg",
+      "member_sha256": "626b59f49e531a333f632187c7a3a0b362e5bb9ba06524d3efaeaf353ad52c49",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Similar skyline plume/clouds; temporal barely exceeds 0.5 while fusion falls below it. A modest score shift flips a correct decision."
+    },
+    {
+      "review_id": "D14",
+      "image_key": "107a6db4b2a85dc46ab59e43:20180706_FIRE_sm-n-mobo-c/1530902847_+01020.jpg",
+      "member_sha256": "4967be272844355c02e002b7421ebf4c0a7915175812a0b7257b909e8205d23b",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Plume/cloud structure persists; LoRA slightly below, temporal slightly above and fusion slightly below 0.5. Threshold sensitivity, not new evidence of onset."
+    },
+    {
+      "review_id": "D15",
+      "image_key": "107a6db4b2a85dc46ab59e43:20180706_FIRE_sm-n-mobo-c/1530902007_+00180.jpg",
+      "member_sha256": "07cb4e5295b011c67a1b241a426c1ff494bb7af6e70d04666055f268151bcfe9",
+      "original_human_label": 0,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Adjacent human absence control with clouds, haze and tower. Scores around 0.31\u20130.41 despite absence; lower thresholds would create false positives."
+    },
+    {
+      "review_id": "D16",
+      "image_key": "af6bc0e0e18c51f485e21b1c:20180725_Cranston_hp-n-mobo-c/1532545165_+00240.jpg",
+      "member_sha256": "a5ba1f1be712aac3aa2444315ad5a8729b6ff0d8252fc6959657f208d20e8748",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Daylight, scattered bright clouds, early weak distant plume near left-center ridge; all miss. Banner is present in raw image but masked in model input."
+    },
+    {
+      "review_id": "D17",
+      "image_key": "af6bc0e0e18c51f485e21b1c:20180725_Cranston_hp-n-mobo-c/1532547325_+02400.jpg",
+      "member_sha256": "31a518ad72d74c3a1d52d7831163ae7def455c8344eaa27bb95b166154bc5bc1",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Later tall distinct plume near left-center ridge, with other clouds farther right; all detect, but adapted stages are less confident."
+    },
+    {
+      "review_id": "D18",
+      "image_key": "af6bc0e0e18c51f485e21b1c:20180725_Cranston_hp-n-mobo-c/1532545585_+00660.jpg",
+      "member_sha256": "14c068fb6b9e67f89c416010dd0f285a56dfde49a6adb3162f3d87f3fbc16b06",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Native-resolution inspection: small dark rising plume above left-center ridge. Baseline 0.698 versus LoRA 0.315; downsampling and confidence shift both plausible."
+    },
+    {
+      "review_id": "D19",
+      "image_key": "af6bc0e0e18c51f485e21b1c:20180725_Cranston_hp-n-mobo-c/1532547085_+02160.jpg",
+      "member_sha256": "8ac8dfa6781652f156e15d394872b0efd2e8bdf141968a7dca2491b5fad8241b",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Large distinct distant vertical plume; baseline and temporal detect while LoRA and fusion are just below 0.5. Not all regressions are tiny plumes."
+    },
+    {
+      "review_id": "D20",
+      "image_key": "af6bc0e0e18c51f485e21b1c:20180725_Cranston_hp-n-mobo-c/1532546785_+01860.jpg",
+      "member_sha256": "a494a47866890d5d9e20f6dbda53b589d231a94a0550d5e43c261e4f67466c74",
+      "original_human_label": 1,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Substantial vertical plume; baseline high, other stages near 0.5. All four exceed 0.5; adapted scores remain close to the decision boundary."
+    },
+    {
+      "review_id": "D21",
+      "image_key": "af6bc0e0e18c51f485e21b1c:20180725_Cranston_hp-n-mobo-c/1532545105_+00180.jpg",
+      "member_sha256": "bf08fe6a02699972499a1343ff02e630ee189b5aacb4333bd05cb7f16017599d",
+      "original_human_label": 0,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Human absence control before first human positive; bright sky and clouds, no conspicuous vertical plume. No interval-level certification."
+    },
+    {
+      "review_id": "D22",
+      "image_key": "107a6db4b2a85dc46ab59e43:20180706_FIRE_sm-n-mobo-c/1530900147_-01680.jpg",
+      "member_sha256": "c22eb289c95fcfbc943556d6fde01dc62f0bd1a293d96d0fc3afa1f66061bc3b",
+      "original_human_label": 0,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Diagnostic false positive only at threshold 0.3: human absence, bright right-hand cloud bank and distant haze; original v1 threshold 0.5 remains correct."
+    },
+    {
+      "review_id": "D23",
+      "image_key": "pi-s-mobo-c_20260815_Q4_630:1786817639.jpg",
+      "member_sha256": "d8341ddd75670c11ae4017059e9f9469e8e4e48a159ffe4f1c2dd2b2e21db1d6",
+      "original_human_label": 0,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Diagnostic false positive only at threshold 0.2 for LoRA/time/fusion: HPWREN Los Pinos daytime blue sky, thin clouds and distant haze. Original v1 threshold 0.5 is correct."
+    },
+    {
+      "review_id": "D24",
+      "image_key": "hpwren-task8b:candidate_negative/hp-n-mobo-m/20261015/1792080210.jpg",
+      "member_sha256": "feae9c0ddf3639e09a18ece3e4156666e59498d470d5eaaf614d2511bf53e860",
+      "original_human_label": 0,
+      "reviewer": "AI_diagnostic",
+      "independent_human_review": false,
+      "changes_labels": false,
+      "notes": "Monochrome HPWREN High Point absence control, daylight terrain with horizon haze, low scores all four. Not an independent fire-free certification."
+    }
+  ]
+}

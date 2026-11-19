@@ -1,0 +1,17 @@
+mode,human,binary_label,n,mean_weighted_margin_residual,absolute_residual_sum,signed_residual_sum,note
+full_lora_gate,False,0,14382,0.0008375527630565874,18.774764987943826,12.04568383827984,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+full_lora_gate,False,1,801,-0.0015598612959885324,1.9068207671132806,-1.2494488980868144,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+full_lora_gate,True,0,580,4.473906804986513e-09,2.5948659468921775e-06,2.5948659468921775e-06,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+full_lora_gate,True,1,182,-1.7029898507254463e-08,3.0994415283203125e-06,-3.0994415283203125e-06,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image,False,0,14382,-8.816349389440887e-05,13.202369270261883,-1.2679673691893882,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image,False,1,801,-0.0016273793712108925,1.913359993053333,-1.303530876339925,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image,True,0,580,0.0016305578416849608,0.9457235481772773,0.9457235481772773,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image,True,1,182,-0.03308340223444687,6.021179206669331,-6.021179206669331,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image_lora,False,0,14382,0.0006367363343474222,22.986442194847573,9.157541960584625,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image_lora,False,1,801,6.910879187799237e-05,2.576025123860846,0.05535614229427188,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image_lora,True,0,580,3.2431709127402904e-05,0.018810391293893683,0.018810391293893683,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+image_lora,True,1,182,-3.733477749667325e-08,6.794929504394531e-06,-6.794929504394531e-06,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+temporal_lora,False,0,14382,0.0020306784639485312,33.66890241445964,29.205217668507775,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+temporal_lora,False,1,801,-0.002224278508321484,2.4693024560574877,-1.7816470851655086,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+temporal_lora,True,0,580,3.2629715815738594e-07,0.00018925235173128385,0.00018925235173128385,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient
+temporal_lora,True,1,182,-5.881864945967119e-07,0.00010704994201660156,-0.00010704994201660156,Inference-mode w*(p-q) residual proxy; not an archived training gradient or backbone gradient

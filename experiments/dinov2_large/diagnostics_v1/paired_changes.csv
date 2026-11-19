@@ -1,0 +1,7 @@
+reference,from,to,prediction_changes,correct_to_wrong,wrong_to_correct,probability_increases,mean_probability_change
+human,image,image_lora,28,28,0,335,-0.04046466801584062
+pseudo,image,image_lora,6,6,0,6169,0.025262567638898288
+human,image_lora,temporal_lora,8,3,5,455,0.008190688566867109
+pseudo,image_lora,temporal_lora,4,4,0,5040,0.0058522417600709595
+human,temporal_lora,full_lora_gate,8,8,0,244,0.0029673956847390713
+pseudo,temporal_lora,full_lora_gate,4,4,0,2115,-0.0010759517927050608

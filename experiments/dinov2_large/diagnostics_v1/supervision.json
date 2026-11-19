@@ -1,0 +1,154 @@
+{
+  "training_n": 15945,
+  "human_n": 762,
+  "human_positive_n": 182,
+  "human_negative_n": 580,
+  "model_n": 15183,
+  "human_components": 5,
+  "human_positive_components": 4,
+  "human_weight_fraction": 0.2602519887699002,
+  "batch_size": 2,
+  "uniform_batch_probability_any_human_positive": 0.022698188082052484,
+  "uniform_batch_probability_any_human": 0.0932947364042731,
+  "human_positive_ratio_from_training_only": 3.1868131868131866,
+  "strata": [
+    {
+      "human": false,
+      "binary_label": 0,
+      "n": 14382,
+      "weight_sum": 2101.2978515625,
+      "soft_positive_mass": 403.677490234375,
+      "probability_quantiles": {
+        "0": 0.03470713645219803,
+        "0.1": 0.10933751687407493,
+        "0.25": 0.1341879554092884,
+        "0.5": 0.1847197264432907,
+        "0.75": 0.2940298914909363,
+        "0.9": 0.3851313680410385,
+        "1": 0.4998793601989746
+      },
+      "weight_quantiles": {
+        "0": 0.015719261020421982,
+        "0.1": 0.0725615605711937,
+        "0.25": 0.09729651547968388,
+        "0.5": 0.16205259412527084,
+        "0.75": 0.19542144611477852,
+        "0.9": 0.20622246712446213,
+        "1": 0.2124958485364914
+      }
+    },
+    {
+      "human": false,
+      "binary_label": 1,
+      "n": 801,
+      "weight_sum": 64.6336669921875,
+      "soft_positive_mass": 42.94788360595703,
+      "probability_quantiles": {
+        "0": 0.5001959800720215,
+        "0.1": 0.5152574181556702,
+        "0.25": 0.552396297454834,
+        "0.5": 0.6118682622909546,
+        "0.75": 0.7009696364402771,
+        "0.9": 0.78827965259552,
+        "1": 0.9308933019638062
+      },
+      "weight_quantiles": {
+        "0": 0.0160895437002182,
+        "0.1": 0.035990241914987564,
+        "0.25": 0.04928899183869362,
+        "0.5": 0.07541012763977051,
+        "0.75": 0.10357697308063507,
+        "0.9": 0.13495957851409912,
+        "1": 0.17400050163269043
+      }
+    },
+    {
+      "human": true,
+      "binary_label": 0,
+      "n": 580,
+      "weight_sum": 580.0,
+      "soft_positive_mass": 0.0,
+      "probability_quantiles": {
+        "0": 0.0,
+        "0.1": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "1": 0.0
+      },
+      "weight_quantiles": {
+        "0": 1.0,
+        "0.1": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.9": 1.0,
+        "1": 1.0
+      }
+    },
+    {
+      "human": true,
+      "binary_label": 1,
+      "n": 182,
+      "weight_sum": 182.0,
+      "soft_positive_mass": 182.0,
+      "probability_quantiles": {
+        "0": 1.0,
+        "0.1": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.9": 1.0,
+        "1": 1.0
+      },
+      "weight_quantiles": {
+        "0": 1.0,
+        "0.1": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.9": 1.0,
+        "1": 1.0
+      }
+    }
+  ],
+  "counterfactual_weight_mass_only": [
+    {
+      "scenario": "v1",
+      "pseudo_multiplier": 1.0,
+      "human_positive_multiplier": 1.0,
+      "weighted_mass": 2927.9315159190446,
+      "human_mass_fraction": 0.2602519887699002,
+      "soft_positive_fraction": 0.21469948898277147,
+      "does_not_predict_performance": true
+    },
+    {
+      "scenario": "pseudo_weights_times_0.5",
+      "pseudo_multiplier": 0.5,
+      "human_positive_multiplier": 1.0,
+      "weighted_mass": 1844.9657579595223,
+      "human_mass_fraction": 0.4130157953948964,
+      "soft_positive_fraction": 0.2196857575126213,
+      "does_not_predict_performance": true
+    },
+    {
+      "scenario": "pseudo_weights_times_0.25",
+      "pseudo_multiplier": 0.25,
+      "human_positive_multiplier": 1.0,
+      "weighted_mass": 1303.4828789797612,
+      "human_mass_fraction": 0.5845876553410652,
+      "soft_positive_fraction": 0.22528592802917216,
+      "does_not_predict_performance": true
+    },
+    {
+      "scenario": "human_positive_weight_training_ratio",
+      "pseudo_multiplier": 1.0,
+      "human_positive_multiplier": 3.1868131868131866,
+      "weighted_mass": 3325.9315159190446,
+      "human_mass_fraction": 0.3487744694825626,
+      "soft_positive_fraction": 0.30867304252375327,
+      "does_not_predict_performance": true
+    }
+  ]
+}
