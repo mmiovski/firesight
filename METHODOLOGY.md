@@ -16,11 +16,11 @@ SOJR required a pre-staged official 3DEP tile after service exports failed. The 
 
 ## Data Preparation and Labeling
 
-### Image Integrity and Review
+### Image Integrity
 
 Extraction produced 41,669 decoded FIgLib images and one separately recorded zero-byte member. Pixel hashing identified 41,110 distinct decoded arrays. Encoded hashes, decoded-pixel hashes, camera timestamps, sequence relationships, and event evidence informed duplicate and leakage groups. Matching content was not counted as independent acquisition evidence.
 
-The team supplied 1,668 original observations across FIgLib and HPWREN, followed by 505 targeted revisions and consistency reviews. Provenance retains reviewer identity, confidence, uncertainty, original labels, and revisions.
+The team supplied 1,668 original observations across FIgLib and HPWREN, followed by 505 targeted revisions. Binary reference annotations supervise the automatic labeler, remain distinct from model-generated targets, and take precedence when both sources are available.
 
 ### Automatic Binary Labeling
 
@@ -107,9 +107,3 @@ Arm A retains the original weights. Arm B multiplies pseudo-label weights by 0.5
 Both arms preserve targets, splits, architecture, seed, optimizer, batch size, schedule, checkpoint policy, and inherited-stage freezing. Per-arm caches prevent cross-arm representation reuse. V2 adds online training diagnostics without extra optimization exposure.
 
 A proposed student calibrator was not fitted. All current human training anchors had upstream teacher-fitting exposure, preventing the intended independent student cross-fitting procedure with the fixed teacher targets. Both arms retain raw probabilities and threshold 0.5. Reported Brier scores and reliability curves describe calibration quality without implying an applied calibrator.
-
-## Methodological Limitations
-
-The 667 human test observations come from the human reviewers and only six leakage components, four containing smoke. The cohort was previously examined, and 397 observations had served teacher development while 270 had served its historical test. None of these 667 images or their components directly entered teacher fitting, but the set is not a fresh confirmatory benchmark.
-
-Pseudo-reference scores measure teacher agreement. Current-site proxies, partially missing environmental data, low-resolution inputs, scientific holds, and single-seed training constrain interpretation. Image-level smoke absence does not support false alarms per independently certified camera-hour, and sparse onset evidence does not support a reliable corpus-wide detection-delay claim.

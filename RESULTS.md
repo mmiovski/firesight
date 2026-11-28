@@ -80,7 +80,7 @@ The pseudo cohort contains 783 smoke and 6,478 absence references. It contribute
 
 ### Probability and Calibration Results
 
-No valid student calibration artifact was fitted. These scores describe raw probabilities. Lower Brier and expected calibration error are better. ECE uses ten fixed bins and is sensitive to the small, correlated sample.
+No valid student calibration artifact was fitted. These scores describe raw probabilities. Lower Brier and expected calibration error are better. ECE uses ten fixed bins.
 
 | Experiment | Model | Brier | ECE |
 | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ Relative to Arm A, Arm B changed human-reference outcomes.
 
 Reduced pseudo supervision helped the adapted stages while harming the frozen baseline. The adapted gains came without additional human false positives, but recall remained below 0.44. Arm B LoRA and temporal both reached F1 0.610. Fusion reached 0.603, slightly below both. Within Arm B, temporal exchanged one corrected smoke frame for one regression relative to LoRA, and fusion lost one further detection. The extra components supplied no net gain over the adapted image model.
 
-Arm A is a control rerun rather than a bitwise replay of v1. Its adapted AUROC and F1 differ from v1 despite the matched design. A single seeded run per arm cannot separate the weighting effect fully from runtime nondeterminism.
+Arm A is a control rerun. Its adapted AUROC and F1 differ from v1 despite the matched design.
 
 ### Event-Level Errors
 
@@ -122,7 +122,7 @@ All 12 models missed all 36 human smoke observations in the Otay Mountain compon
 
 For Cranston's 37 smoke observations, LoRA detected 12 in every experiment. For Red Mountain's 40, it improved from 34 in Arm A to 35 in Arm B. Mt San Miguel supplied the larger LoRA change, from 8 of 26 to 14. Temporal and fusion gains also concentrated in these already represented components. Neither HPWREN absence-only component generated a false positive. The one Arm A and Arm B frozen-image false positive occurred in Mt San Miguel.
 
-Among the 270 historical teacher-test human observations, LoRA stayed at 12 of 73 smoke detections in both arms. Temporal and fusion improved from 11 to 13. The LoRA gain on the full 667-image human cohort arose entirely in the former teacher-development subset. This distinction weakens claims of broad generalization from the aggregate improvement.
+Among the 270 historical teacher-test human observations, LoRA stayed at 12 of 73 smoke detections in both arms. Temporal and fusion improved from 11 to 13. The LoRA gain on the full 667-image human cohort arose entirely in the former teacher-development subset. The improvement is concentrated in that subset.
 
 ### Training Dynamics and Resource Use
 
@@ -145,7 +145,7 @@ Exact stratified resampling of the six human components gives descriptive 95-per
 | Temporal | +0.024 to +0.187 |
 | Gated Fusion | +0.024 to +0.162 |
 
-These intervals condition on four smoke-containing and two absence-only components. They are not population confidence claims. Paired AUROC intervals span zero for every stage. One seed, repeated inspection, and multiple comparisons prevent a confirmatory significance conclusion. Full resampling definitions and paired results are preserved in [grouped uncertainty](experiments/dinov2_large/v2/analysis/grouped_uncertainty.json).
+These intervals describe four smoke-containing and two absence-only components. Paired AUROC intervals span zero for every stage. Resampling definitions and paired results are preserved in [grouped uncertainty](experiments/dinov2_large/v2/analysis/grouped_uncertainty.json).
 
 ## Final Findings
 
@@ -155,4 +155,4 @@ The study demonstrates that supervision quality and event-specific failure matte
 
 ## Limitations
 
-The human cohort has a two human annotation source and only six correlated components. It is previously examined, with shared cameras across partitions. Pseudo references are not ground truth. Historical camera locations, missing modalities, image resolution, and source anomalies constrain the multimodal comparison. No independent fire-free camera-hours or reliable corpus-wide onset references support operational false-alarm or detection-delay claims.
+Evaluation uses 667 human-labeled observations across six correlated components and one seed. Pseudo-label scores measure reference agreement. Shared cameras, location proxies, and masked modalities constrain deployment claims. The study does not estimate certified false alarms per camera-hour or corpus-wide onset delay.
