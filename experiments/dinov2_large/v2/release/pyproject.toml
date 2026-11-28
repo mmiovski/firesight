@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firesight"
+version = "0.1.0"
+description = "Spatiotemporal multimodal wildfire early detection"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "requests>=2.32",
+    "Pillow>=10.4",
+    "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+auxiliary = ["cdsapi>=0.7.7", "pyproj>=3.6"]
+terrain = ["rasterio>=1.4,<1.5"]
+training = ["torch>=2.8,<2.9"]
+reports = ["matplotlib>=3.9,<4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+"firesight.data" = ["offline_review_assets/*"]

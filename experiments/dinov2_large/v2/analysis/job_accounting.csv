@@ -1,0 +1,11 @@
+JobID,JobName,State,ExitCode,ElapsedRaw,AllocTRES,MaxRSS,NodeList,Start,End
+24139747,firesight-v2-A-image,COMPLETED,0:0,791,"billing=500,cpu=8,gres/gpu=1,mem=48G,node=1",,gpub038,2026-11-19T05:23:55,2026-11-19T05:37:06
+24139748,firesight-v2-A-image_lora,COMPLETED,0:0,8625,"billing=1000,cpu=8,gres/gpu=1,mem=48G,node=1",,gpua060,2026-11-19T18:58:46,2026-11-19T21:22:31
+24139749,firesight-v2-A-temporal_lora,COMPLETED,0:0,1682,"billing=1000,cpu=8,gres/gpu=1,mem=48G,node=1",,gpua052,2026-11-21T07:24:23,2026-11-21T07:52:25
+24139750,firesight-v2-A-full_lora_gate,COMPLETED,0:0,1025,"billing=1000,cpu=8,gres/gpu=1,mem=48G,node=1",,gpua011,2026-11-22T12:36:47,2026-11-22T12:53:52
+24139751,firesight-v2-A-evaluation,COMPLETED,0:0,657,"billing=1000,cpu=8,gres/gpu=1,mem=48G,node=1",,gpua027,2026-11-24T04:33:09,2026-11-24T04:44:06
+24139752,firesight-v2-B-image,COMPLETED,0:0,783,"billing=500,cpu=8,gres/gpu=1,mem=48G,node=1",,gpub022,2026-11-19T05:24:55,2026-11-19T05:37:58
+24139753,firesight-v2-B-image_lora,COMPLETED,0:0,8060,"billing=1000,cpu=8,gres/gpu=1,mem=48G,node=1",,gpua059,2026-11-20T06:28:14,2026-11-20T08:42:34
+24139754,firesight-v2-B-temporal_lora,COMPLETED,0:0,1629,"billing=1000,cpu=8,gres/gpu=1,mem=48G,node=1",,gpua096,2026-11-21T16:31:19,2026-11-21T16:58:28
+24139755,firesight-v2-B-full_lora_gate,COMPLETED,0:0,1013,"billing=1000,cpu=8,gres/gpu=1,mem=48G,node=1",,gpua064,2026-11-23T02:24:29,2026-11-23T02:41:22
+24139756,firesight-v2-B-evaluation,COMPLETED,0:0,626,"billing=500,cpu=8,gres/gpu=1,mem=48G,node=1",,gpub077,2026-11-25T06:52:22,2026-11-25T07:02:48

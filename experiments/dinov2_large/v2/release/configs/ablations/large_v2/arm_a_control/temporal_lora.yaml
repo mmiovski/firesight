@@ -1,0 +1,51 @@
+mode: temporal_lora
+schedule_type: fixed_no_validation
+dataset_root: /work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split
+model_root: /work/hdd/bidb/mmiovski/firesight/models/dinov2-task9
+cohort: two_split
+backbone: dinov2_vitl14
+backbone_trainable: false
+trainable_adaptation: temporal_encoder_and_new_head_only
+lora_rank: 8
+lora_alpha: 16
+epochs: 20
+batch_size: 2
+workers: 4
+learning_rate: 0.0003
+lora_learning_rate: 0.0001
+weight_decay: 0.01
+gradient_clip: 1.0
+seed: 20261113
+validation_phase: false
+early_stopping: false
+checkpoint_selection: final_fixed_epoch
+decision_threshold: 0.5
+loss: binary_soft_target_confidence_weighted_batch_mean
+pos_weight: 1.0
+full_runs_authorized: false
+initialize_from:
+  mode: image_lora
+  path: /work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/image_lora/final.pt
+  epochs: 20
+  representations:
+  - backbone_lora
+  jointly_finetune_transferred: false
+fusion: null
+stage_policy: frozen_staged_v1
+frozen_representations:
+- vision
+trainable_parts:
+- time_gru
+- head
+use_frozen_cache: true
+feature_cache_root: /work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache
+cache_batch_size: 16
+controlled_supervision:
+  version: large-v2-controlled-supervision-v1
+  arm: A
+  pseudo_multiplier: 1.0
+  normalization: preserve_v1_weight_sum
+  dataset_sha256: 80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202
+  arm_root: /work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control
+  calibration_policy_path: /projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json
+  calibration_policy_sha256: b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa

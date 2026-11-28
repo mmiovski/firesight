@@ -1,0 +1,77 @@
+{
+  "format": "firesight-dinov2-large-inference-v1",
+  "training_commit": "ee1504d0cc38569fa437773e320482efb649af47",
+  "models": {
+    "image": {
+      "original_checkpoint_sha256": "20441a2dfae8e3a90cdb2261d71fcf4bb0cec5a71eeefa543df8fe065114d69e",
+      "original_checkpoint_bytes": 1623923,
+      "compact_checkpoint_sha256": "f8149c975812cd88a570383bb0f223b3a7f6ec17dd89d77f0ff013262b2f0fb9",
+      "compact_checkpoint_bytes": 540577,
+      "parameter_tensor_bytes": 534024,
+      "trainable_parameters": 133506,
+      "parameter_tensors": 6,
+      "pretrained_backbone_embedded": false,
+      "original_optimizer_present": true,
+      "compact_optimizer_present": false,
+      "original_rng_and_optimizer_retained_on_disk": true,
+      "predecessor_frozen_tensors_match": true,
+      "cpu_deserialization_and_official_architecture_schema": "PASSED",
+      "parameter_roundtrip": "BITWISE_IDENTICAL"
+    },
+    "image_lora": {
+      "original_checkpoint_sha256": "a55f7c9f83abf601890ca8dbeb9ed1f2aaf9eaa8578c8024bf5fa72744215631",
+      "original_checkpoint_bytes": 11118314,
+      "compact_checkpoint_sha256": "7be5716065cc533b0c298196269db6c9ad2251c1005ea5ede6b9d928f94fa614",
+      "compact_checkpoint_bytes": 3701097,
+      "parameter_tensor_bytes": 3679752,
+      "trainable_parameters": 919938,
+      "parameter_tensors": 54,
+      "pretrained_backbone_embedded": false,
+      "original_optimizer_present": true,
+      "compact_optimizer_present": false,
+      "original_rng_and_optimizer_retained_on_disk": true,
+      "predecessor_frozen_tensors_match": true,
+      "cpu_deserialization_and_official_architecture_schema": "PASSED",
+      "parameter_roundtrip": "BITWISE_IDENTICAL"
+    },
+    "temporal_lora": {
+      "original_checkpoint_sha256": "7f6de132ecd750aad7b43626638a2485ca19798b0eba99a5845095b181150b1f",
+      "original_checkpoint_bytes": 8720947,
+      "compact_checkpoint_sha256": "46221fe1df6275586a1bb6b00c9d073a6437c7dc176997e78ea1209360f1a864",
+      "compact_checkpoint_bytes": 5012533,
+      "parameter_tensor_bytes": 4989448,
+      "trainable_parameters": 460930,
+      "parameter_tensors": 58,
+      "pretrained_backbone_embedded": false,
+      "original_optimizer_present": true,
+      "compact_optimizer_present": false,
+      "original_rng_and_optimizer_retained_on_disk": true,
+      "predecessor_frozen_tensors_match": true,
+      "cpu_deserialization_and_official_architecture_schema": "PASSED",
+      "parameter_roundtrip": "BITWISE_IDENTICAL"
+    },
+    "full_lora_gate": {
+      "original_checkpoint_sha256": "c3845012186f188c0170b7008c179d1b9ea04fca961493eded37c731108acabe",
+      "original_checkpoint_bytes": 6140566,
+      "compact_checkpoint_sha256": "89655a25ab6014b7ef2cefc849a77fecca86729bfcecdbc3748e4b45f28883be",
+      "compact_checkpoint_bytes": 5336749,
+      "parameter_tensor_bytes": 5310984,
+      "trainable_parameters": 97410,
+      "parameter_tensors": 66,
+      "pretrained_backbone_embedded": false,
+      "original_optimizer_present": true,
+      "compact_optimizer_present": false,
+      "original_rng_and_optimizer_retained_on_disk": true,
+      "predecessor_frozen_tensors_match": true,
+      "cpu_deserialization_and_official_architecture_schema": "PASSED",
+      "parameter_roundtrip": "BITWISE_IDENTICAL"
+    }
+  },
+  "optimization_performed": false,
+  "status": "PASSED",
+  "validation_scope": "CPU deserialization, official architecture schema, exact tensor round-trip, optimizer membership, frozen predecessor tensor identity; no new forward or optimization",
+  "runtime": {
+    "python": "3.11.13",
+    "torch": "2.8.0+cu128"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "dataset_directory": "../v1/data/v4_two_split",
+  "checksums_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+  "new_raw_data_publication": false,
+  "files": {
+    "feature_schema.json": "0761c70b231f64eaacb2b15318e1a7478a8bb559f896dc0448b7f2cd8aefd510",
+    "geographic.npy": "44f893bddf80ddb7b79590d1c0f99a075f2a9c58b9ba3fb3532700adc9c423e8",
+    "geographic_mask.npy": "af9cad9cd7ce434c6f539cc4c945a0acb5d5820f2a825e31fc6783f777ba3371",
+    "labels.npy": "5c29e809506cfe752586122b17bc5146270b7c938a9cc9c79a60489e634bbe4f",
+    "normalization.json": "4775c91de518e66ba88ebcd333c719342f0c17eae0908846476107c6be15f738",
+    "onsets.json": "d6bc59d335c8cef268aff97881e3a69ab9221394d77e0260092b5dbf7e4342ae",
+    "sample_weights.npy": "d834ad6eca3acdc35a57b9d9cea2b5496eaefe684b1c8b45a67f9718544603d3",
+    "samples.parquet": "a91219d67d070229498a0ef40f2556f265fe2b98360af13c1f68ddb1c9e7ab08",
+    "subsets.json": "00acaf349775f510acc8b250dc89875f58b25940a1428407f1474c7221d18984",
+    "summary.json": "0338e393a8ff02c98e8c2e0b4f0e4bc8c5c490b54d8bdf1b9363b1af97b9e062",
+    "target_probabilities.npy": "0bd02afc5953b822b8a95edbdf73ffea2d97f1561558ebacb1ff8d99c22b53b8",
+    "temporal_ages_s.npy": "3396ea076f328b7198105a49f6e1c1c18cff4359e33ec961dc861565c7746aa4",
+    "temporal_indices.npy": "50ee99f0adf4fe5ad9b411e5fada08b2847b3100f7ad8e4e8d1f4dc6beaae640",
+    "temporal_mask.npy": "aba62d99ccce11fe74847c76240e1e023cd3aac6e4869573c8aede260b5ff980",
+    "weather.npy": "c75df7216fb988d40fb58bd8c5e7c31b439c073cbedcb1390a2169be2ec7b653",
+    "weather_atom_indices.npy": "abf1828bbb8a2232f12b24704a385459222f8bbd694214f11027b6aff700b997",
+    "weather_mask.npy": "8cac05240299f260ae8987be5612eddd635baca8fa8ef323a914d0104fd3d6b7"
+  }
+}

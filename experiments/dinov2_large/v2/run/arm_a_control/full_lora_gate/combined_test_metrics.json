@@ -1,0 +1,5201 @@
+{
+  "decision_threshold": 0.5,
+  "calibration_fit_performed": false,
+  "checkpoint_selection_performed": false,
+  "combined_reference": {
+    "n": 7928,
+    "accuracy": 0.9875126135216953,
+    "precision": 0.9975816203143894,
+    "recall": 0.8947939262472885,
+    "balanced_accuracy": 0.9472542283249004,
+    "f1": 0.9433962264150944,
+    "auroc": 0.9946922625354283,
+    "tp": 825,
+    "fp": 2,
+    "tn": 7004,
+    "fn": 97,
+    "brier": 0.02726126739177207,
+    "log_loss": 0.15723643151876315,
+    "ece_10_bins": 0.12051544137698564,
+    "reliability_bins": [
+      {
+        "lower": 0.0,
+        "count": 1481,
+        "mean_probability": 0.07428540218815688,
+        "observed_smoke_fraction": 0.0
+      },
+      {
+        "lower": 0.1,
+        "count": 5420,
+        "mean_probability": 0.12023846951632922,
+        "observed_smoke_fraction": 0.010701107011070111
+      },
+      {
+        "lower": 0.2,
+        "count": 109,
+        "mean_probability": 0.22808134938598773,
+        "observed_smoke_fraction": 0.03669724770642202
+      },
+      {
+        "lower": 0.30000000000000004,
+        "count": 65,
+        "mean_probability": 0.3291106081925906,
+        "observed_smoke_fraction": 0.18461538461538463
+      },
+      {
+        "lower": 0.4,
+        "count": 26,
+        "mean_probability": 0.4501953319861339,
+        "observed_smoke_fraction": 0.8846153846153846
+      },
+      {
+        "lower": 0.5,
+        "count": 78,
+        "mean_probability": 0.5632873758291587,
+        "observed_smoke_fraction": 0.9743589743589743
+      },
+      {
+        "lower": 0.6000000000000001,
+        "count": 121,
+        "mean_probability": 0.6493691984286978,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.7000000000000001,
+        "count": 430,
+        "mean_probability": 0.7593803656655689,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.8,
+        "count": 197,
+        "mean_probability": 0.836872103553133,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.9,
+        "count": 1,
+        "mean_probability": 0.9032942056655884,
+        "observed_smoke_fraction": 1.0
+      }
+    ],
+    "confusion_matrix_true_by_predicted": [
+      [
+        7004,
+        2
+      ],
+      [
+        97,
+        825
+      ]
+    ],
+    "interpretation": "Agreement with model-generated/mixed references; not independently verified accuracy or probability calibration",
+    "calibration_interpretation": "Reference-agreement diagnostic only, not true-label calibration",
+    "average_precision": 0.977421137647273
+  },
+  "human_reference": {
+    "n": 667,
+    "accuracy": 0.8680659670164917,
+    "precision": 1.0,
+    "recall": 0.3669064748201439,
+    "balanced_accuracy": 0.6834532374100719,
+    "f1": 0.5368421052631579,
+    "auroc": 0.8827869522563767,
+    "tp": 51,
+    "fp": 0,
+    "tn": 528,
+    "fn": 88,
+    "brier": 0.10526992472272781,
+    "log_loss": 0.3399609549062114,
+    "ece_10_bins": 0.08287082584621104,
+    "reliability_bins": [
+      {
+        "lower": 0.0,
+        "count": 195,
+        "mean_probability": 0.027351995807004908,
+        "observed_smoke_fraction": 0.0
+      },
+      {
+        "lower": 0.1,
+        "count": 314,
+        "mean_probability": 0.14088075750382842,
+        "observed_smoke_fraction": 0.18471337579617833
+      },
+      {
+        "lower": 0.2,
+        "count": 41,
+        "mean_probability": 0.21236965023889776,
+        "observed_smoke_fraction": 0.0975609756097561
+      },
+      {
+        "lower": 0.30000000000000004,
+        "count": 51,
+        "mean_probability": 0.32879820875093047,
+        "observed_smoke_fraction": 0.21568627450980393
+      },
+      {
+        "lower": 0.4,
+        "count": 15,
+        "mean_probability": 0.44053846001625063,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.5,
+        "count": 13,
+        "mean_probability": 0.5665243176313547,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.6000000000000001,
+        "count": 16,
+        "mean_probability": 0.6609321758151054,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.7000000000000001,
+        "count": 22,
+        "mean_probability": 0.7159225886518304,
+        "observed_smoke_fraction": 1.0
+      }
+    ],
+    "confusion_matrix_true_by_predicted": [
+      [
+        528,
+        0
+      ],
+      [
+        88,
+        51
+      ]
+    ],
+    "interpretation": "Single-human reference classification; not independent human certification",
+    "calibration_interpretation": "Descriptive Brier/ECE against human annotations, no recalibration",
+    "average_precision": 0.7526612254323627
+  },
+  "pseudo_reference": {
+    "n": 7261,
+    "accuracy": 0.9984850571546618,
+    "precision": 0.9974226804123711,
+    "recall": 0.9885057471264368,
+    "balanced_accuracy": 0.9940985049309246,
+    "f1": 0.9929441949967928,
+    "auroc": 0.9999884667113803,
+    "tp": 774,
+    "fp": 2,
+    "tn": 6476,
+    "fn": 9,
+    "brier": 0.020095343353795557,
+    "log_loss": 0.14045124255038027,
+    "ece_10_bins": 0.1277645589705158,
+    "reliability_bins": [
+      {
+        "lower": 0.0,
+        "count": 1286,
+        "mean_probability": 0.08140205401111539,
+        "observed_smoke_fraction": 0.0
+      },
+      {
+        "lower": 0.1,
+        "count": 5106,
+        "mean_probability": 0.11896904561737216,
+        "observed_smoke_fraction": 0.0
+      },
+      {
+        "lower": 0.2,
+        "count": 68,
+        "mean_probability": 0.23755457975408611,
+        "observed_smoke_fraction": 0.0
+      },
+      {
+        "lower": 0.30000000000000004,
+        "count": 14,
+        "mean_probability": 0.33024863473006655,
+        "observed_smoke_fraction": 0.07142857142857142
+      },
+      {
+        "lower": 0.4,
+        "count": 11,
+        "mean_probability": 0.4633637937632474,
+        "observed_smoke_fraction": 0.7272727272727273
+      },
+      {
+        "lower": 0.5,
+        "count": 65,
+        "mean_probability": 0.5626399874687195,
+        "observed_smoke_fraction": 0.9692307692307692
+      },
+      {
+        "lower": 0.6000000000000001,
+        "count": 105,
+        "mean_probability": 0.6476072209221976,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.7000000000000001,
+        "count": 408,
+        "mean_probability": 0.7617236771712116,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.8,
+        "count": 197,
+        "mean_probability": 0.836872103553133,
+        "observed_smoke_fraction": 1.0
+      },
+      {
+        "lower": 0.9,
+        "count": 1,
+        "mean_probability": 0.9032942056655884,
+        "observed_smoke_fraction": 1.0
+      }
+    ],
+    "confusion_matrix_true_by_predicted": [
+      [
+        6476,
+        2
+      ],
+      [
+        9,
+        774
+      ]
+    ],
+    "interpretation": "Agreement with model-generated/mixed references; not independently verified accuracy or probability calibration",
+    "calibration_interpretation": "Reference-agreement diagnostic only, not true-label calibration",
+    "average_precision": 0.9999029685118654
+  },
+  "component_metrics": [
+    {
+      "component": "alloc4-0134a2322d540571",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 79,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 79,
+        "fn": 0,
+        "brier": 0.013278574525346096,
+        "log_loss": 0.12227024262044212,
+        "ece_10_bins": 0.11506885780563837,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 79,
+            "mean_probability": 0.11506885780563837,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-0249fe77092b3f02",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 6,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.04517247518730253,
+        "log_loss": 0.23847675068472818,
+        "ece_10_bins": 0.21203531821568805,
+        "reliability_bins": [
+          {
+            "lower": 0.7000000000000001,
+            "count": 5,
+            "mean_probability": 0.7849228620529175,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 1,
+            "mean_probability": 0.8031737804412842,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-02d748508829347f",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 16,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "tn": 13,
+        "fn": 0,
+        "brier": 0.0335676335249422,
+        "log_loss": 0.18409696831013445,
+        "ece_10_bins": 0.1633756780065596,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 13,
+            "mean_probability": 0.1253345958315409,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5917232036590576,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.7118078470230103,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-04aab843aeb3c589",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 19,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 19,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.045372429916116966,
+        "log_loss": 0.23746303907843078,
+        "ece_10_bins": 0.2107750146012557,
+        "reliability_bins": [
+          {
+            "lower": 0.7000000000000001,
+            "count": 13,
+            "mean_probability": 0.7723604624087994,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 6,
+            "mean_probability": 0.8257647852102915,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-06dc0ec1f2843bb0",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 80,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 80,
+        "fn": 0,
+        "brier": 0.013531471695611216,
+        "log_loss": 0.12364324825025515,
+        "ece_10_bins": 0.11630195183679462,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 80,
+            "mean_probability": 0.11630195183679462,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-07eff57e03d2f73c",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 94,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 20,
+        "fp": 0,
+        "tn": 74,
+        "fn": 0,
+        "brier": 0.019224620080490543,
+        "log_loss": 0.1406472427495617,
+        "ece_10_bins": 0.12976324907008638,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 45,
+            "mean_probability": 0.09391562706894345,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 29,
+            "mean_probability": 0.1262225596041515,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 16,
+            "mean_probability": 0.7793131843209267,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 4,
+            "mean_probability": 0.8049752712249756,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-0acd8a638562adfb",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 69,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 69,
+        "fn": 0,
+        "brier": 0.014310577935468142,
+        "log_loss": 0.12728546366627969,
+        "ece_10_bins": 0.11950050564347833,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 69,
+            "mean_probability": 0.11950050564347833,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-0ef58df86579e1a4",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 46,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 46,
+        "fn": 0,
+        "brier": 0.017636149473234664,
+        "log_loss": 0.141542833976326,
+        "ece_10_bins": 0.13183026987573374,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 46,
+            "mean_probability": 0.13183026987573374,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-0fed04cae43b64be",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 79,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 79,
+        "fn": 0,
+        "brier": 0.013529241706412506,
+        "log_loss": 0.12304526733126123,
+        "ece_10_bins": 0.11569727146172826,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 6,
+            "mean_probability": 0.07956678668657939,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 73,
+            "mean_probability": 0.11866690034735693,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-132b9b30514b9826",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 36,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "brier": 0.014721184129719412,
+        "log_loss": 0.12900840390151228,
+        "ece_10_bins": 0.1209857203066349,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 36,
+            "mean_probability": 0.1209857203066349,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-1344b3ac6ff6a9c5",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 80,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 80,
+        "fn": 0,
+        "brier": 0.019154249691310948,
+        "log_loss": 0.14844622078132258,
+        "ece_10_bins": 0.13786594420671464,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 80,
+            "mean_probability": 0.13786594420671464,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-2144627314ee7212",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 80,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 80,
+        "fn": 0,
+        "brier": 0.012004817887594308,
+        "log_loss": 0.11604491478861845,
+        "ece_10_bins": 0.10956452907994389,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 80,
+            "mean_probability": 0.10956452907994389,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-25e119b48950dd96",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 21,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 21,
+        "fn": 0,
+        "brier": 0.021671245035119333,
+        "log_loss": 0.15884446724057633,
+        "ece_10_bins": 0.14679996101629167,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 21,
+            "mean_probability": 0.14679996101629167,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-27dd71d73a8c469a",
+      "provenance": "human_reference",
+      "metrics": {
+        "n": 78,
+        "accuracy": 0.6666666666666666,
+        "precision": 1.0,
+        "recall": 0.2972972972972973,
+        "balanced_accuracy": 0.6486486486486487,
+        "f1": 0.4583333333333333,
+        "auroc": 0.8513513513513513,
+        "tp": 11,
+        "fp": 0,
+        "tn": 41,
+        "fn": 26,
+        "brier": 0.2497077727913212,
+        "log_loss": 0.7203010051986669,
+        "ece_10_bins": 0.24898781856665245,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 64,
+            "mean_probability": 0.1406756362412125,
+            "observed_smoke_fraction": 0.359375
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 2,
+            "mean_probability": 0.3562231808900833,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.4841362237930298,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 2,
+            "mean_probability": 0.5886501967906952,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 6,
+            "mean_probability": 0.6597271462281545,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 3,
+            "mean_probability": 0.7478211919466654,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "human_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-2ae625501e1e88e4",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 1,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 1,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.1729291268694375,
+        "log_loss": 0.53759316637641,
+        "ece_10_bins": 0.4158474802970886,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5841525197029114,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-2c652afb46d8ef0c",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 14,
+        "accuracy": 0.8571428571428571,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "balanced_accuracy": null,
+        "f1": 0.9230769230769231,
+        "auroc": null,
+        "tp": 12,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "brier": 0.12363318121737425,
+        "log_loss": 0.41380235616423366,
+        "ece_10_bins": 0.3192452724490847,
+        "reliability_bins": [
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.32723814249038696,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.47414419054985046,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5302364826202393,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 4,
+            "mean_probability": 0.6525704562664032,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 3,
+            "mean_probability": 0.7604279319445292,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 4,
+            "mean_probability": 0.8268454372882843,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-2d03a9b07ba79a21",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 171,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 171,
+        "fn": 0,
+        "brier": 0.017437397158991126,
+        "log_loss": 0.13913829197325012,
+        "ece_10_bins": 0.12947960393993477,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 167,
+            "mean_probability": 0.1264079606193982,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 4,
+            "mean_probability": 0.2577207125723362,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-34663e4a87c0fe98",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 34,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 34,
+        "fn": 0,
+        "brier": 0.002035484289902192,
+        "log_loss": 0.02261121157019331,
+        "ece_10_bins": 0.021496529682648917,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 32,
+            "mean_probability": 0.013146968258602953,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 2,
+            "mean_probability": 0.15508951246738434,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-34f98e8e3403598e",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 70,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 70,
+        "fn": 0,
+        "brier": 0.013191106567085073,
+        "log_loss": 0.11656445899835191,
+        "ece_10_bins": 0.10927776779447282,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 48,
+            "mean_probability": 0.09085570353393753,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 21,
+            "mean_probability": 0.14346907358793987,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.2755194306373596,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-359246c9be3cde92",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 55,
+        "accuracy": 0.9818181818181818,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "balanced_accuracy": 0.9545454545454546,
+        "f1": 0.9523809523809523,
+        "auroc": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "tn": 44,
+        "fn": 1,
+        "brier": 0.051412453914605936,
+        "log_loss": 0.22857972272633356,
+        "ece_10_bins": 0.19383387375961647,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 44,
+            "mean_probability": 0.13696618276563557,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.46587347984313965,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 7,
+            "mean_probability": 0.5538568326405117,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 3,
+            "mean_probability": 0.6742592255274454,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-36aca8ec0b821190",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 6,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "brier": 0.014298643896054222,
+        "log_loss": 0.12729968784817117,
+        "ece_10_bins": 0.11952288324634235,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 6,
+            "mean_probability": 0.11952288324634235,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-3859312b1ef21909",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 192,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 19,
+        "fp": 0,
+        "tn": 173,
+        "fn": 0,
+        "brier": 0.01827959772083013,
+        "log_loss": 0.13666441906839785,
+        "ece_10_bins": 0.12622533401008695,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 171,
+            "mean_probability": 0.11076666331953472,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 2,
+            "mean_probability": 0.21734925359487534,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 3,
+            "mean_probability": 0.6663779020309448,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 13,
+            "mean_probability": 0.7429459324249854,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 3,
+            "mean_probability": 0.8277009924252828,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-390f3f6848faebd5",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 8,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 8,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.017197659704556223,
+        "log_loss": 0.1390595149222217,
+        "ece_10_bins": 0.12959298491477966,
+        "reliability_bins": [
+          {
+            "lower": 0.8,
+            "count": 7,
+            "mean_probability": 0.8657088450023106,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.9,
+            "count": 1,
+            "mean_probability": 0.9032942056655884,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-39877319d40fdcb8",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 71,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 71,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.045460744133484374,
+        "log_loss": 0.22707392997801754,
+        "ece_10_bins": 0.19907013631202808,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 3,
+            "mean_probability": 0.5713136792182922,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 4,
+            "mean_probability": 0.6478710472583771,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 24,
+            "mean_probability": 0.7720182314515114,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 40,
+            "mean_probability": 0.8508039385080337,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-3a4eb6f5b8f4c1ba",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 16,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "brier": 0.013248684197819001,
+        "log_loss": 0.12226289385816284,
+        "ece_10_bins": 0.11508151888847351,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 16,
+            "mean_probability": 0.11508151888847351,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-3ad77cc326d2d70f",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 28,
+        "accuracy": 0.9642857142857143,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "balanced_accuracy": 0.9166666666666667,
+        "f1": 0.9090909090909091,
+        "auroc": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "tn": 22,
+        "fn": 1,
+        "brier": 0.060986328988305534,
+        "log_loss": 0.2486982670960281,
+        "ece_10_bins": 0.20576439159257073,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 22,
+            "mean_probability": 0.13525183227929202,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.44601204991340637,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 5,
+            "mean_probability": 0.5536250591278076,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-3af09abc3c3e94af",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 18,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 18,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.07668074244085767,
+        "log_loss": 0.3227052749964698,
+        "ece_10_bins": 0.27512007289462626,
+        "reliability_bins": [
+          {
+            "lower": 0.6000000000000001,
+            "count": 3,
+            "mean_probability": 0.6736175219217936,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 15,
+            "mean_probability": 0.7351324081420898,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-3c7a0c9b60888f59",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 94,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 92,
+        "fn": 0,
+        "brier": 0.012296623217751315,
+        "log_loss": 0.10630261272302947,
+        "ece_10_bins": 0.09918554610711462,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 89,
+            "mean_probability": 0.08836076408624649,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 1,
+            "mean_probability": 0.18952108919620514,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.21337716281414032,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.30404165387153625,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6238032877445221,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-3f1859a2a7d8a3f0",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 2,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "brier": 0.017010546450472952,
+        "log_loss": 0.13967664906867852,
+        "ece_10_bins": 0.13034934550523758,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 2,
+            "mean_probability": 0.13034934550523758,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-40443cf2881f1dbd",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 81,
+        "fn": 0,
+        "brier": 0.013822250976094588,
+        "log_loss": 0.1247914838055965,
+        "ece_10_bins": 0.11728078071717862,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 81,
+            "mean_probability": 0.11728078071717862,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-40c8a89350e54540",
+      "provenance": "human_reference",
+      "metrics": {
+        "n": 78,
+        "accuracy": 0.9102564102564102,
+        "precision": 1.0,
+        "recall": 0.825,
+        "balanced_accuracy": 0.9125,
+        "f1": 0.9041095890410958,
+        "auroc": 1.0,
+        "tp": 33,
+        "fp": 0,
+        "tn": 38,
+        "fn": 7,
+        "brier": 0.09411297617250067,
+        "log_loss": 0.3360677225264662,
+        "ece_10_bins": 0.23524640156672552,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 39,
+            "mean_probability": 0.12418848390762623,
+            "observed_smoke_fraction": 0.02564102564102564
+          },
+          {
+            "lower": 0.2,
+            "count": 2,
+            "mean_probability": 0.21670975536108017,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.396301805973053,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.4,
+            "count": 3,
+            "mean_probability": 0.4338694413503011,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 5,
+            "mean_probability": 0.5728336215019226,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 9,
+            "mean_probability": 0.6657556030485365,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 19,
+            "mean_probability": 0.7108859670789618,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "human_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-4153119879591ad4",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 32,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 32,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.10066978529036796,
+        "log_loss": 0.3703641808613603,
+        "ece_10_bins": 0.3028562664985657,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 9,
+            "mean_probability": 0.5720131397247314,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 3,
+            "mean_probability": 0.6122815410296122,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 13,
+            "mean_probability": 0.7444744247656602,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 7,
+            "mean_probability": 0.8064955813544137,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-467582ee1059e772",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 61,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 61,
+        "fn": 0,
+        "brier": 0.016313824515460647,
+        "log_loss": 0.13655860419012858,
+        "ece_10_bins": 0.1276308623005132,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 61,
+            "mean_probability": 0.1276308623005132,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-46834426228157e3",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 59,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 59,
+        "fn": 0,
+        "brier": 0.016676008176533266,
+        "log_loss": 0.13690566188955,
+        "ece_10_bins": 0.12773462902691404,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 59,
+            "mean_probability": 0.12773462902691404,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-48aca2618ca77f91",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 61,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 61,
+        "fn": 0,
+        "brier": 0.011975148449006092,
+        "log_loss": 0.11516345118942074,
+        "ece_10_bins": 0.10868616890711862,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 8,
+            "mean_probability": 0.09860524162650108,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 53,
+            "mean_probability": 0.11020781830796655,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-4f100167898d8f9a",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 51,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 46,
+        "fp": 0,
+        "tn": 5,
+        "fn": 0,
+        "brier": 0.05868610824016178,
+        "log_loss": 0.2744240216783809,
+        "ece_10_bins": 0.2390539799542988,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 5,
+            "mean_probability": 0.12371452003717423,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 46,
+            "mean_probability": 0.7484091222286224,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-530bacc61fffadaa",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 44,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 44,
+        "fn": 0,
+        "brier": 0.019600048078660604,
+        "log_loss": 0.15062838883125382,
+        "ece_10_bins": 0.13980023461309346,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 44,
+            "mean_probability": 0.13980023461309346,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-56828789b5c60c18",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 40,
+        "accuracy": 0.975,
+        "precision": 1.0,
+        "recall": 0.975,
+        "balanced_accuracy": null,
+        "f1": 0.9873417721518988,
+        "auroc": null,
+        "tp": 39,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1,
+        "brier": 0.06745561045301607,
+        "log_loss": 0.29484619550365526,
+        "ece_10_bins": 0.2524210415780544,
+        "reliability_bins": [
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.4824291169643402,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 3,
+            "mean_probability": 0.6354801058769226,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 34,
+            "mean_probability": 0.7605059532558217,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 2,
+            "mean_probability": 0.8285432457923889,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-56a0d445fe5ef737",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 66,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "tn": 58,
+        "fn": 0,
+        "brier": 0.028595175143958162,
+        "log_loss": 0.16167757173954986,
+        "ece_10_bins": 0.1436489148799217,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 58,
+            "mean_probability": 0.11135404133077326,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5355842709541321,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 6,
+            "mean_probability": 0.6217149992783865,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 1,
+            "mean_probability": 0.7118317484855652,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-5798c63b2e53cb4a",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 59,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "tn": 53,
+        "fn": 0,
+        "brier": 0.015986212489512215,
+        "log_loss": 0.1287810810995345,
+        "ece_10_bins": 0.11983635491233761,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 53,
+            "mean_probability": 0.10796785157806468,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 6,
+            "mean_probability": 0.7753251989682516,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-58fdee9a252d0299",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 79,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 79,
+        "fn": 0,
+        "brier": 0.012067752666821797,
+        "log_loss": 0.1162651287558704,
+        "ece_10_bins": 0.10974777433313901,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 79,
+            "mean_probability": 0.10974777433313901,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-59b220f9ddacfe0d",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 26,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 26,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.054582895443214596,
+        "log_loss": 0.2636074113826483,
+        "ece_10_bins": 0.230795117524954,
+        "reliability_bins": [
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6522033214569092,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 23,
+            "mean_probability": 0.7769274167392565,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 1,
+            "mean_probability": 0.8255897164344788,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-5a92a6190310407f",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 124,
+        "accuracy": 0.9919354838709677,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "balanced_accuracy": 0.9285714285714286,
+        "f1": 0.9230769230769231,
+        "auroc": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "tn": 117,
+        "fn": 1,
+        "brier": 0.020827386493521748,
+        "log_loss": 0.13792978412340667,
+        "ece_10_bins": 0.12489060162296219,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 30,
+            "mean_probability": 0.0970341607928276,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 87,
+            "mean_probability": 0.1115042067978574,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.4576214551925659,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5219584703445435,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 5,
+            "mean_probability": 0.6291752576828002,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-5bca3b0b07d5c046",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 0.9753086419753086,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 2,
+        "tn": 79,
+        "fn": 0,
+        "brier": 0.03665201845127251,
+        "log_loss": 0.18320975273822807,
+        "ece_10_bins": 0.15893096256035344,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 26,
+            "mean_probability": 0.09708618544615231,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 38,
+            "mean_probability": 0.12002879792922422,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 7,
+            "mean_probability": 0.24382270659719193,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 5,
+            "mean_probability": 0.3349520921707153,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.4,
+            "count": 3,
+            "mean_probability": 0.4440375467141469,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 2,
+            "mean_probability": 0.5372203886508942,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-5bf79eb3b5daf542",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 79,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 79,
+        "fn": 0,
+        "brier": 0.015247508398852007,
+        "log_loss": 0.1283991393024852,
+        "ece_10_bins": 0.1199903482500511,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 1,
+            "mean_probability": 0.09947021305561066,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 74,
+            "mean_probability": 0.11538015044218786,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 4,
+            "mean_probability": 0.2104090414941311,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-5f170e3d483468ea",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 2,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 2,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.17550686883620337,
+        "log_loss": 0.542893048086861,
+        "ece_10_bins": 0.41893479228019714,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 2,
+            "mean_probability": 0.5810652077198029,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-60a892ee043c27fe",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 5,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 5,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.13771464746493506,
+        "log_loss": 0.4633805780880909,
+        "ece_10_bins": 0.37047624588012695,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5931380391120911,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 4,
+            "mean_probability": 0.6386201828718185,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-64b4f2cdd04f287d",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 162,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 162,
+        "fn": 0,
+        "brier": 0.011178178547875303,
+        "log_loss": 0.11137455495317257,
+        "ece_10_bins": 0.10535209561571662,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 81,
+            "mean_probability": 0.09680009182588553,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 81,
+            "mean_probability": 0.11390409940554772,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-665576752631907e",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 46,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 46,
+        "fn": 0,
+        "brier": 0.017771373528862267,
+        "log_loss": 0.14305646701305605,
+        "ece_10_bins": 0.13329224677189536,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 46,
+            "mean_probability": 0.13329224677189536,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-69100256c321920e",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 79,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 79,
+        "fn": 0,
+        "brier": 0.010659500323181758,
+        "log_loss": 0.10894817137146802,
+        "ece_10_bins": 0.10322028068424781,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 6,
+            "mean_probability": 0.09797459964950879,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 73,
+            "mean_probability": 0.10365143255011676,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-6b4d7313542724ef",
+      "provenance": "human_reference",
+      "metrics": {
+        "n": 252,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 252,
+        "fn": 0,
+        "brier": 0.015618818257122758,
+        "log_loss": 0.10129140255581483,
+        "ece_10_bins": 0.09237338103458037,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 154,
+            "mean_probability": 0.03082914515919481,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 63,
+            "mean_probability": 0.17902766913175583,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 35,
+            "mean_probability": 0.20719030031136104,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "human_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-6f8f344ef3e70d08",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 80,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 80,
+        "fn": 0,
+        "brier": 0.00909002209022223,
+        "log_loss": 0.10009055475179529,
+        "ece_10_bins": 0.09523303331807255,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 68,
+            "mean_probability": 0.0938569554949508,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 12,
+            "mean_probability": 0.10303080764909585,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-72b26cacd8adf0e4",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 81,
+        "fn": 0,
+        "brier": 0.01041907381237975,
+        "log_loss": 0.10764458198715456,
+        "ece_10_bins": 0.10205067271067772,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 3,
+            "mean_probability": 0.09716936945915222,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 78,
+            "mean_probability": 0.1022384151434287,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-7306024258b60bc0",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 50,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 50,
+        "fn": 0,
+        "brier": 0.0036878678745511915,
+        "log_loss": 0.04378199499608763,
+        "ece_10_bins": 0.041790851610712706,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 42,
+            "mean_probability": 0.026446855266667194,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 8,
+            "mean_probability": 0.12234683241695166,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-742ee764c4a6e251",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 59,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 59,
+        "fn": 0,
+        "brier": 0.01275784336807194,
+        "log_loss": 0.11979217546127423,
+        "ece_10_bins": 0.11288705354524871,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 59,
+            "mean_probability": 0.11288705354524871,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-77df44f4438b684b",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 60,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 11,
+        "fp": 0,
+        "tn": 49,
+        "fn": 0,
+        "brier": 0.024943898155092927,
+        "log_loss": 0.16260104306126835,
+        "ece_10_bins": 0.14797048767407736,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 48,
+            "mean_probability": 0.12822525886197886,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.32209935784339905,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5751108527183533,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6926419734954834,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.759721040725708,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 7,
+            "mean_probability": 0.83021251644407,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-7a857f59c71c7ac4",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 51,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "tn": 48,
+        "fn": 0,
+        "brier": 0.024591638097485893,
+        "log_loss": 0.15886151690627784,
+        "ece_10_bins": 0.14414631516910067,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 48,
+            "mean_probability": 0.12874686112627387,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5983121991157532,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6150375306606293,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-7b58c8e6a000a566",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 61,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 61,
+        "fn": 0,
+        "brier": 0.018616699040560913,
+        "log_loss": 0.14667878950936122,
+        "ece_10_bins": 0.13642596783208066,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 61,
+            "mean_probability": 0.13642596783208066,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-7d10ae7960749c2e",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 81,
+        "fn": 0,
+        "brier": 0.013113413972711879,
+        "log_loss": 0.10751988544235591,
+        "ece_10_bins": 0.10003512619454183,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 58,
+            "mean_probability": 0.07287185883213734,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 16,
+            "mean_probability": 0.12973679462447762,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 7,
+            "mean_probability": 0.25721267078604015,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-7de257ffaba7209a",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 272,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 272,
+        "fn": 0,
+        "brier": 0.01410159395072592,
+        "log_loss": 0.12217332552825179,
+        "ece_10_bins": 0.11439726811231057,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 114,
+            "mean_probability": 0.09068508570392926,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 148,
+            "mean_probability": 0.12490178564110317,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 9,
+            "mean_probability": 0.22057053943475088,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.3073580265045166,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-7e883a5a21b7255d",
+      "provenance": "human_reference",
+      "metrics": {
+        "n": 114,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 114,
+        "fn": 0,
+        "brier": 0.008549587397204994,
+        "log_loss": 0.08279346433368494,
+        "ece_10_bins": 0.07816666187122073,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 41,
+            "mean_probability": 0.014291483606096491,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 73,
+            "mean_probability": 0.11404176199272888,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "human_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-8289140893d4d60d",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 56,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 56,
+        "fn": 0,
+        "brier": 0.014531324349152514,
+        "log_loss": 0.10756259048523795,
+        "ece_10_bins": 0.0991416500490264,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 19,
+            "mean_probability": 0.03762645317774035,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 33,
+            "mean_probability": 0.11043406277894974,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 2,
+            "mean_probability": 0.2810312509536743,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 2,
+            "mean_probability": 0.315321609377861,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-8301edafdbcd61c6",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 19,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 19,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.06343600942240862,
+        "log_loss": 0.282912754299319,
+        "ece_10_bins": 0.24337806513434967,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5841525197029114,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6459122002124786,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 11,
+            "mean_probability": 0.7666406468911604,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 5,
+            "mean_probability": 0.8133585453033447,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-89410ec01598a367",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 81,
+        "fn": 0,
+        "brier": 0.0057626541758913855,
+        "log_loss": 0.078632933400884,
+        "ece_10_bins": 0.07559467383005002,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 81,
+            "mean_probability": 0.07559467383005002,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-8f5823cf6dbacd6a",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 21,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 21,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.0840481145546387,
+        "log_loss": 0.3381669525373319,
+        "ece_10_bins": 0.28457540841329665,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5510905385017395,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 5,
+            "mean_probability": 0.6577647089958191,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 15,
+            "mean_probability": 0.745600155989329,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-90a19a4497815992",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 29,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 29,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.07171143543635937,
+        "log_loss": 0.3036630523573256,
+        "ece_10_bins": 0.25810621935745764,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 3,
+            "mean_probability": 0.5715703964233398,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 3,
+            "mean_probability": 0.6669795513153076,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 19,
+            "mean_probability": 0.7643950581550598,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 4,
+            "mean_probability": 0.8189409226179123,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-92537b9f66943781",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 25,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 25,
+        "fn": 0,
+        "brier": 0.01699807775839099,
+        "log_loss": 0.13836712993881692,
+        "ece_10_bins": 0.12900879740715027,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 24,
+            "mean_probability": 0.12592272087931633,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.2030746340751648,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-946ab1d3efa01d06",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 75,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 75,
+        "fn": 0,
+        "brier": 0.011049231413909682,
+        "log_loss": 0.11093840996252581,
+        "ece_10_bins": 0.10499150733153026,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 75,
+            "mean_probability": 0.10499150733153026,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-94cc260c8322a5a6",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 26,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 26,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.04561727717152609,
+        "log_loss": 0.23465271325434114,
+        "ece_10_bins": 0.20753815082403326,
+        "reliability_bins": [
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6951311230659485,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 14,
+            "mean_probability": 0.7608464445386615,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 11,
+            "mean_probability": 0.8415478847243569,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-94d55a78f1c9bdaa",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 63,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "tn": 53,
+        "fn": 0,
+        "brier": 0.028060712892534034,
+        "log_loss": 0.1573877493618081,
+        "ece_10_bins": 0.13981221332436516,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 37,
+            "mean_probability": 0.09830838643215797,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 16,
+            "mean_probability": 0.10539348050951958,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5879430770874023,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 7,
+            "mean_probability": 0.6404795561517987,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.7221182882785797,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-94f0693cccdf2ca1",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 57,
+        "accuracy": 0.9824561403508771,
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "balanced_accuracy": 0.9444444444444444,
+        "f1": 0.9411764705882353,
+        "auroc": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "tn": 48,
+        "fn": 1,
+        "brier": 0.03856444020582536,
+        "log_loss": 0.19349404541035353,
+        "ece_10_bins": 0.1683160552853032,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 48,
+            "mean_probability": 0.12663124377528825,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.4985351264476776,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 4,
+            "mean_probability": 0.5581431686878204,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6643576920032501,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.7122306823730469,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-9622a7125c4642b7",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 81,
+        "fn": 0,
+        "brier": 0.01731323046754833,
+        "log_loss": 0.14064720846927897,
+        "ece_10_bins": 0.1311365415652593,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 81,
+            "mean_probability": 0.1311365415652593,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-96ae0222689dec0c",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 54,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "tn": 52,
+        "fn": 0,
+        "brier": 0.0192798434560584,
+        "log_loss": 0.13989331139303543,
+        "ece_10_bins": 0.12870008263874935,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 50,
+            "mean_probability": 0.11563930168747902,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 2,
+            "mean_probability": 0.22337780892848969,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6394581198692322,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-9730c6ac21cdbfbe",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 20,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 4,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "brier": 0.03720633911289599,
+        "log_loss": 0.1982817848521054,
+        "ece_10_bins": 0.17537452578544618,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 16,
+            "mean_probability": 0.13760800659656525,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6141451895236969,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.7329736053943634,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-985ad50b7c234fa7",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 77,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 77,
+        "fn": 0,
+        "brier": 0.021490708050309407,
+        "log_loss": 0.15740563055691192,
+        "ece_10_bins": 0.14543896255555092,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 75,
+            "mean_probability": 0.1437311633427938,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 2,
+            "mean_probability": 0.20948143303394318,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-9b07eb729e91d445",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 39,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 39,
+        "fn": 0,
+        "brier": 0.019331030409832282,
+        "log_loss": 0.14961386745290253,
+        "ece_10_bins": 0.13894488223088095,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 39,
+            "mean_probability": 0.13894488223088095,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-9cf5358509f79dc5",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 87,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 87,
+        "fn": 0,
+        "brier": 0.01412249487652831,
+        "log_loss": 0.1262574243191466,
+        "ece_10_bins": 0.11857637480415147,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 87,
+            "mean_probability": 0.11857637480415147,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-a7c64f22189829f0",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 51,
+        "accuracy": 0.9803921568627451,
+        "precision": 1.0,
+        "recall": 0.9615384615384616,
+        "balanced_accuracy": 0.9807692307692308,
+        "f1": 0.9803921568627451,
+        "auroc": 1.0,
+        "tp": 25,
+        "fp": 0,
+        "tn": 25,
+        "fn": 1,
+        "brier": 0.04568134048502293,
+        "log_loss": 0.21922477643334992,
+        "ece_10_bins": 0.18994024936475004,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 25,
+            "mean_probability": 0.11500684887170792,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.47852882742881775,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 3,
+            "mean_probability": 0.5833264191945394,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6346828937530518,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 16,
+            "mean_probability": 0.7769968956708908,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 4,
+            "mean_probability": 0.8145985752344131,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-a8be898556af8494",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 80,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 80,
+        "fn": 0,
+        "brier": 0.012043341944871324,
+        "log_loss": 0.11612277508962605,
+        "ece_10_bins": 0.10961881689727307,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 80,
+            "mean_probability": 0.10961881689727307,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-aac68530b60d460b",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 81,
+        "fn": 0,
+        "brier": 0.01488578437528058,
+        "log_loss": 0.12721350215132907,
+        "ece_10_bins": 0.11903592410646839,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 9,
+            "mean_probability": 0.09838840944899453,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 72,
+            "mean_probability": 0.12161686343865262,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-ad8f6ee6ddfe4dbd",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 60,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 60,
+        "fn": 0,
+        "brier": 0.016609559591016433,
+        "log_loss": 0.13384287839190323,
+        "ece_10_bins": 0.12455109792451063,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 58,
+            "mean_probability": 0.11851297151939623,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.2806163728237152,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.31869715452194214,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-b002d88f659cb6a2",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 20,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0,
+        "brier": 0.018712773255871083,
+        "log_loss": 0.14672908871882495,
+        "ece_10_bins": 0.13641091734170913,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 20,
+            "mean_probability": 0.13641091734170913,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-b0f578fc0c7fc055",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 71,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "tn": 65,
+        "fn": 0,
+        "brier": 0.023434689733262747,
+        "log_loss": 0.15373961758395954,
+        "ece_10_bins": 0.14008456909320724,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 58,
+            "mean_probability": 0.1131714826513981,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 7,
+            "mean_probability": 0.23026402933256968,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 3,
+            "mean_probability": 0.6925893425941467,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 3,
+            "mean_probability": 0.7173405885696411,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-b3cc401f91e82cd3",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 24,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 24,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.04430853506940421,
+        "log_loss": 0.2324033825286251,
+        "ece_10_bins": 0.20627694825331375,
+        "reliability_bins": [
+          {
+            "lower": 0.7000000000000001,
+            "count": 14,
+            "mean_probability": 0.7636030827249799,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 10,
+            "mean_probability": 0.8358910083770752,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-b3ddcd2fb67cdf69",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 5,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "tn": 4,
+        "fn": 0,
+        "brier": 0.07043349220458675,
+        "log_loss": 0.2794101810201832,
+        "ece_10_bins": 0.22970628142356875,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 4,
+            "mean_probability": 0.16335351020097733,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5048826336860657,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-b4fdf7dd68d74bc4",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 23,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 23,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.06246588597046346,
+        "log_loss": 0.27919235589177516,
+        "ece_10_bins": 0.23975657898446784,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5117166042327881,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6493709683418274,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 11,
+            "mean_probability": 0.7689970298246904,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 9,
+            "mean_probability": 0.8017969793743558,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-b8a861e2dc71788b",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 81,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 81,
+        "fn": 0,
+        "brier": 0.01670005878397557,
+        "log_loss": 0.1383703388965347,
+        "ece_10_bins": 0.12922300453539248,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 81,
+            "mean_probability": 0.12922300453539248,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-b8b73623106d5b67",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 3,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.07272729432945131,
+        "log_loss": 0.3094750509356164,
+        "ece_10_bins": 0.26405862967173255,
+        "reliability_bins": [
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6592954993247986,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.7742643058300018,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-bc7e0eb8e030204e",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 124,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 124,
+        "fn": 0,
+        "brier": 0.012647495405293242,
+        "log_loss": 0.11900604539415716,
+        "ece_10_bins": 0.11215922128288977,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 124,
+            "mean_probability": 0.11215922128288977,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-bc946019e775829f",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 285,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 285,
+        "fn": 0,
+        "brier": 0.010981725119680796,
+        "log_loss": 0.1088341543609966,
+        "ece_10_bins": 0.10289945293936813,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 128,
+            "mean_probability": 0.08388567180372775,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 157,
+            "mean_probability": 0.11840113437479469,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-bcefab2b12d9b6a0",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 73,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 73,
+        "fn": 0,
+        "brier": 0.011106979674809983,
+        "log_loss": 0.11130009400840958,
+        "ece_10_bins": 0.10532179944319268,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 6,
+            "mean_probability": 0.09728346889217694,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 67,
+            "mean_probability": 0.10604164994029856,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-be051e0f8d1c78c9",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 11,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 11,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.1332621467739582,
+        "log_loss": 0.45072848978904256,
+        "ece_10_bins": 0.3603496714071794,
+        "reliability_bins": [
+          {
+            "lower": 0.5,
+            "count": 2,
+            "mean_probability": 0.5717515051364899,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 8,
+            "mean_probability": 0.637765035033226,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 1,
+            "mean_probability": 0.7905303239822388,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-c46787e89561d9ec",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 409,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 409,
+        "fn": 0,
+        "brier": 0.014094180678226226,
+        "log_loss": 0.12409783174969416,
+        "ece_10_bins": 0.11636181878868701,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 31,
+            "mean_probability": 0.09408311065166228,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 372,
+            "mean_probability": 0.1158590234255278,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 5,
+            "mean_probability": 0.24702925384044647,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.34070447087287903,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-c565ce28f6b01af0",
+      "provenance": "human_reference",
+      "metrics": {
+        "n": 78,
+        "accuracy": 0.5384615384615384,
+        "precision": 0.0,
+        "recall": 0.0,
+        "balanced_accuracy": 0.5,
+        "f1": 0.0,
+        "auroc": 0.8736772486772487,
+        "tp": 0,
+        "fp": 0,
+        "tn": 42,
+        "fn": 36,
+        "brier": 0.3359708229277408,
+        "log_loss": 0.9271929902405196,
+        "ece_10_bins": 0.3139905731838483,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 75,
+            "mean_probability": 0.14381565978129704,
+            "observed_smoke_fraction": 0.4533333333333333
+          },
+          {
+            "lower": 0.2,
+            "count": 3,
+            "mean_probability": 0.2408536026875178,
+            "observed_smoke_fraction": 0.6666666666666666
+          }
+        ],
+        "reference_assurance": "human_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-c7fff8342459f44a",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 11,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 11,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.04838883630942125,
+        "log_loss": 0.24784207358027868,
+        "ece_10_bins": 0.2193411317738619,
+        "reliability_bins": [
+          {
+            "lower": 0.7000000000000001,
+            "count": 10,
+            "mean_probability": 0.776505845785141,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 1,
+            "mean_probability": 0.8221890926361084,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-caf9a857d83863a5",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 66,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 66,
+        "fn": 0,
+        "brier": 0.012599322231815917,
+        "log_loss": 0.1182700900452064,
+        "ece_10_bins": 0.1114394273044485,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 66,
+            "mean_probability": 0.1114394273044485,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-cf489085a2b324f9",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 38,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "brier": 0.013562821925522776,
+        "log_loss": 0.12179609725439226,
+        "ece_10_bins": 0.11437201127409936,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 37,
+            "mean_probability": 0.11087821564964347,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.24364244937896729,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-cf642859690c9261",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 27,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "tn": 19,
+        "fn": 0,
+        "brier": 0.05926622048752292,
+        "log_loss": 0.25505029325495193,
+        "ece_10_bins": 0.21611324228622297,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 19,
+            "mean_probability": 0.14532478467414253,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 3,
+            "mean_probability": 0.5685881972312927,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 5,
+            "mean_probability": 0.6440697550773621,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-d36d8af5a31f7d95",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 28,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "tn": 25,
+        "fn": 0,
+        "brier": 0.017494761029603425,
+        "log_loss": 0.13630035233634977,
+        "ece_10_bins": 0.12648533870066916,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 25,
+            "mean_probability": 0.11351958453655243,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.7453839778900146,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 1,
+            "mean_probability": 0.8056321740150452,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-d7fedc5506ec7161",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 45,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 45,
+        "fn": 0,
+        "brier": 0.015563306998480082,
+        "log_loss": 0.13323370300652362,
+        "ece_10_bins": 0.12473723590373993,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 45,
+            "mean_probability": 0.12473723590373993,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-d841c262b5c487a6",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 67,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "tn": 59,
+        "fn": 0,
+        "brier": 0.03429123538399524,
+        "log_loss": 0.17857789584578318,
+        "ece_10_bins": 0.1564507297615507,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 57,
+            "mean_probability": 0.11686084667841594,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.2632204592227936,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.39793840050697327,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 5,
+            "mean_probability": 0.5622618079185486,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 2,
+            "mean_probability": 0.6596486270427704,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 1,
+            "mean_probability": 0.7094219326972961,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-ddac7c34c3d8f981",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 160,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 160,
+        "fn": 0,
+        "brier": 0.008906096849465223,
+        "log_loss": 0.09786503571630487,
+        "ece_10_bins": 0.09308976177126169,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 137,
+            "mean_probability": 0.08829748820866981,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 23,
+            "mean_probability": 0.12163504342670026,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-de3d0ad98b314922",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 2,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 2,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.0653902590944746,
+        "log_loss": 0.29533151009500425,
+        "ece_10_bins": 0.25571519136428833,
+        "reliability_bins": [
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.7442848086357117,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-df45c7642c28a123",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 5,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 5,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.0814770524341732,
+        "log_loss": 0.33110168106334475,
+        "ece_10_bins": 0.2792462468147278,
+        "reliability_bins": [
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6057990789413452,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 4,
+            "mean_probability": 0.749492421746254,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-df6f6e1ab9e8ecf0",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 54,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 54,
+        "fn": 0,
+        "brier": 0.0018383579976716804,
+        "log_loss": 0.03756885840578053,
+        "ece_10_bins": 0.03660353357662205,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 51,
+            "mean_probability": 0.0320595009252429,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 3,
+            "mean_probability": 0.11385208865006764,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-e1287e9eadcd5ca3",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 56,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 56,
+        "fn": 0,
+        "brier": 0.018454646280751944,
+        "log_loss": 0.14472181566601508,
+        "ece_10_bins": 0.1345304971826928,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 56,
+            "mean_probability": 0.1345304971826928,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-e5411b24573d81a9",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 29,
+        "accuracy": 0.9655172413793104,
+        "precision": 1.0,
+        "recall": 0.9655172413793104,
+        "balanced_accuracy": null,
+        "f1": 0.9824561403508771,
+        "auroc": null,
+        "tp": 28,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1,
+        "brier": 0.045927766518362695,
+        "log_loss": 0.22551338619936992,
+        "ece_10_bins": 0.19603848662869688,
+        "reliability_bins": [
+          {
+            "lower": 0.4,
+            "count": 1,
+            "mean_probability": 0.46174484491348267,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6025294065475464,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 7,
+            "mean_probability": 0.7670483418873378,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 20,
+            "mean_probability": 0.8440635621547699,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-e7808b64a75007f9",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 156,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 21,
+        "fp": 0,
+        "tn": 135,
+        "fn": 0,
+        "brier": 0.015750086857364544,
+        "log_loss": 0.12407455607816693,
+        "ece_10_bins": 0.11521254413020916,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 55,
+            "mean_probability": 0.0694806768135591,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 74,
+            "mean_probability": 0.12433495634310954,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 6,
+            "mean_probability": 0.2209265281756719,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 7,
+            "mean_probability": 0.7523504069873265,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 14,
+            "mean_probability": 0.8648695307118552,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-e977f28216c3b18c",
+      "provenance": "human_reference",
+      "metrics": {
+        "n": 67,
+        "accuracy": 0.7164179104477612,
+        "precision": 1.0,
+        "recall": 0.2692307692307692,
+        "balanced_accuracy": 0.6346153846153846,
+        "f1": 0.42424242424242425,
+        "auroc": 0.9924953095684803,
+        "tp": 7,
+        "fp": 0,
+        "tn": 41,
+        "fn": 19,
+        "brier": 0.18329405997673523,
+        "log_loss": 0.5533172319853238,
+        "ece_10_bins": 0.2565528928343929,
+        "reliability_bins": [
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.2995148301124573,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 48,
+            "mean_probability": 0.32624917663633823,
+            "observed_smoke_fraction": 0.16666666666666666
+          },
+          {
+            "lower": 0.4,
+            "count": 11,
+            "mean_probability": 0.438393850218166,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.5,
+            "count": 6,
+            "mean_probability": 0.5538912713527679,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6247515082359314,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "human_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-edeed1c1b065779f",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 76,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 76,
+        "fn": 0,
+        "brier": 0.015649354566461198,
+        "log_loss": 0.12857278407726672,
+        "ece_10_bins": 0.11983375712052771,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 72,
+            "mean_probability": 0.11179237243615919,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 4,
+            "mean_probability": 0.2645786814391613,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-ee87479539d1feb8",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 15,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 15,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.05341185029692094,
+        "log_loss": 0.2593969813304023,
+        "ece_10_bins": 0.22732449769973753,
+        "reliability_bins": [
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6740504503250122,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 11,
+            "mean_probability": 0.7692323814738881,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 3,
+            "mean_probability": 0.8181752959887186,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-ef8cc68f34a25509",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 170,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 170,
+        "fn": 0,
+        "brier": 0.010699128169685823,
+        "log_loss": 0.1088019217590794,
+        "ece_10_bins": 0.10304687838344014,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 48,
+            "mean_probability": 0.09285708190873265,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 122,
+            "mean_probability": 0.10705597863578406,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-efb19118844ac6d8",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 33,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": null,
+        "f1": 1.0,
+        "auroc": null,
+        "tp": 33,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "brier": 0.03766823527553856,
+        "log_loss": 0.20959433626128687,
+        "ece_10_bins": 0.18743847536318228,
+        "reliability_bins": [
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6361271142959595,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 10,
+            "mean_probability": 0.7699072360992432,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 22,
+            "mean_probability": 0.839969583533027,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-f0903019943f6d9a",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 114,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 41,
+        "fp": 0,
+        "tn": 73,
+        "fn": 0,
+        "brier": 0.02529754483584345,
+        "log_loss": 0.16240298145073406,
+        "ece_10_bins": 0.14773566047089143,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "count": 27,
+            "mean_probability": 0.09715242049208393,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.1,
+            "count": 46,
+            "mean_probability": 0.11512170926384303,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 4,
+            "mean_probability": 0.6823110729455948,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 26,
+            "mean_probability": 0.7795339868618891,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 11,
+            "mean_probability": 0.8254291577772661,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-f32392ad497fc94e",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 122,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 122,
+        "fn": 0,
+        "brier": 0.013402126432736526,
+        "log_loss": 0.12265744015065863,
+        "ece_10_bins": 0.11538216691525256,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 122,
+            "mean_probability": 0.11538216691525256,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-fc9db996721c5472",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 2,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "balanced_accuracy": null,
+        "f1": 0.0,
+        "auroc": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0,
+        "brier": 0.01891676119460417,
+        "log_loss": 0.14796139826501872,
+        "ece_10_bins": 0.13753509521484375,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 2,
+            "mean_probability": 0.13753509521484375,
+            "observed_smoke_fraction": 0.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": false,
+      "predicted_frame_presence": false,
+      "physical_incident_presence_inferred": false
+    },
+    {
+      "component": "alloc4-fcd2f55e61f61e88",
+      "provenance": "pseudo_reference",
+      "metrics": {
+        "n": 257,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "tn": 248,
+        "fn": 0,
+        "brier": 0.0183570345526399,
+        "log_loss": 0.13546826402295342,
+        "ece_10_bins": 0.12463307722765184,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 247,
+            "mean_probability": 0.11469463648101096,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.2,
+            "count": 1,
+            "mean_probability": 0.21601153910160065,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 4,
+            "mean_probability": 0.5500010997056961,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 5,
+            "mean_probability": 0.6629763007164001,
+            "observed_smoke_fraction": 1.0
+          }
+        ],
+        "reference_assurance": "pseudo_reference"
+      },
+      "reviewed_frame_presence": true,
+      "predicted_frame_presence": true,
+      "physical_incident_presence_inferred": false
+    }
+  ],
+  "macro_component_metrics": {
+    "human_reference": {
+      "accuracy": 0.8053004209720628,
+      "precision": 0.5,
+      "recall": 0.3478820166320166,
+      "f1": 0.2977808911028089,
+      "auroc": 0.9293809773992701,
+      "brier": 0.1478756729204376
+    },
+    "pseudo_reference": {
+      "accuracy": 0.9970617695287023,
+      "precision": 0.4594594594594595,
+      "recall": 0.9852481284022867,
+      "f1": 0.45584677700522036,
+      "auroc": 1.0,
+      "brier": 0.03273436357439235
+    }
+  },
+  "physical_event_metrics": [
+    {
+      "physical_event_id": "CALFIRE-2017-07-08-whittier",
+      "reference_provenance": "pseudo_reference",
+      "metrics": {
+        "n": 60,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "balanced_accuracy": 1.0,
+        "f1": 1.0,
+        "auroc": 1.0,
+        "tp": 11,
+        "fp": 0,
+        "tn": 49,
+        "fn": 0,
+        "brier": 0.024943898155092927,
+        "log_loss": 0.16260104306126835,
+        "ece_10_bins": 0.14797048767407736,
+        "reliability_bins": [
+          {
+            "lower": 0.1,
+            "count": 48,
+            "mean_probability": 0.12822525886197886,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.30000000000000004,
+            "count": 1,
+            "mean_probability": 0.32209935784339905,
+            "observed_smoke_fraction": 0.0
+          },
+          {
+            "lower": 0.5,
+            "count": 1,
+            "mean_probability": 0.5751108527183533,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.6000000000000001,
+            "count": 1,
+            "mean_probability": 0.6926419734954834,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.7000000000000001,
+            "count": 2,
+            "mean_probability": 0.759721040725708,
+            "observed_smoke_fraction": 1.0
+          },
+          {
+            "lower": 0.8,
+            "count": 7,
+            "mean_probability": 0.83021251644407,
+            "observed_smoke_fraction": 1.0
+          }
+        ]
+      },
+      "identity_status": "preserved source association; not newly verified",
+      "scope": "classification of observed frames, not physical incident detection certification"
+    }
+  ],
+  "unsupported_metrics": {
+    "certified_false_alarms_per_camera_hour": null,
+    "independent_ignition_or_onset_delay": null
+  },
+  "arm": "A",
+  "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+  "prediction_sha256": "a2f051ca9a54e5993525125f8f43de156bf73f9e6bffa1bb559f6a0cc232558a",
+  "calibrated_metrics": {
+    "status": "UNAVAILABLE",
+    "reason": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE",
+    "candidates_not_fitted": [
+      "bias_only",
+      "regularized_platt"
+    ],
+    "fallback": "raw_fixed_0.5"
+  },
+  "test_cohort_status": "previously examined exploratory cohort; pseudo labels are reference agreement"
+}

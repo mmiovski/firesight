@@ -1,0 +1,2302 @@
+[
+  {
+    "epoch": 1,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 795.945532893762,
+        "mean_unweighted_bce": 0.5061748879048226,
+        "soft_positive_loss_sum": 515.6818908774787,
+        "soft_negative_loss_sum": 280.26365923488527,
+        "probability_quantiles": {
+          "0": 0.0005703157070783359,
+          "0.1": 0.08632347658627028,
+          "0.5": 0.19072402531203367,
+          "0.9": 0.38316802881286127,
+          "1": 0.9777138144607745
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 33.7416341425851,
+        "mean_unweighted_bce": 0.6696414475922079,
+        "soft_positive_loss_sum": 15.105162954178205,
+        "soft_negative_loss_sum": 18.636472037595084,
+        "probability_quantiles": {
+          "0": 0.06052939020253899,
+          "0.1": 0.4402285935070098,
+          "0.5": 0.5893618976069925,
+          "0.9": 0.8633916099737806,
+          "1": 0.990216123982345
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 44.718672837796476,
+        "mean_unweighted_bce": 0.04858344515429614,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 44.71867103859616,
+        "probability_quantiles": {
+          "0": 1.2606946239951314e-05,
+          "0.1": 0.00028028630210341345,
+          "0.5": 0.002736303918200293,
+          "0.9": 0.12391636259596857,
+          "1": 0.73297427916906
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 215.26415247272212,
+        "mean_unweighted_bce": 0.7452941655621292,
+        "soft_positive_loss_sum": 215.2641591926889,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.010818448652863185,
+          "0.1": 0.10152137379209777,
+          "0.5": 0.9108475127276761,
+          "0.9": 0.9995394886662399,
+          "1": 0.9999980666415416
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 0.0006481383937751976,
+        "in_sample_online_bce": 0.0050586854172654785,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.11112761425492033,
+        "in_sample_online_bce": 0.40159314553409153,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.252747834080675,
+        "in_sample_online_bce": 0.7521258312404476,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.08499713933030346,
+        "in_sample_online_bce": 0.28210321263578075,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.08743297791620477,
+        "in_sample_online_bce": 0.2822719513839674,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.07693279534578323,
+    "mean_gradient_norm": 0.24130239284408625,
+    "gradient_clip_fraction": 0.027216856892010536,
+    "gates": null
+  },
+  {
+    "epoch": 2,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 787.1888982066885,
+        "mean_unweighted_bce": 0.5006138703228952,
+        "soft_positive_loss_sum": 506.19643598253356,
+        "soft_negative_loss_sum": 280.9924796300239,
+        "probability_quantiles": {
+          "0": 0.004133968090452445,
+          "0.1": 0.0946777017913266,
+          "0.5": 0.1914788633607133,
+          "0.9": 0.3843227393918113,
+          "1": 0.9940889311437562
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 32.71695792581886,
+        "mean_unweighted_bce": 0.6537073031978119,
+        "soft_positive_loss_sum": 14.83517085141423,
+        "soft_negative_loss_sum": 17.88178784805751,
+        "probability_quantiles": {
+          "0": 0.23581158639446712,
+          "0.1": 0.469277034978481,
+          "0.5": 0.5869964297463166,
+          "0.9": 0.8407825918539462,
+          "1": 0.9956005868372635
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 23.283827199733878,
+        "mean_unweighted_bce": 0.025296111667792512,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 23.283829944147335,
+        "probability_quantiles": {
+          "0": 1.1610741114742279e-07,
+          "0.1": 8.637995036614985e-06,
+          "0.5": 0.0005884088185569387,
+          "0.9": 0.05441944681835774,
+          "1": 0.6215409097858049
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 174.60371061696517,
+        "mean_unweighted_bce": 0.6045183339330618,
+        "soft_positive_loss_sum": 174.6037147677643,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.015663648711668324,
+          "0.1": 0.08948647060911347,
+          "0.5": 0.9982143801394824,
+          "0.9": 0.9999996421724229,
+          "1": 0.9999999992417439
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 9.69877695509142e-07,
+        "in_sample_online_bce": 0.0004699063089939777,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.05338803321826427,
+        "in_sample_online_bce": 0.16383793609474798,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.272876666166431,
+        "in_sample_online_bce": 0.8502444395310578,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.052516688584201776,
+        "in_sample_online_bce": 0.18219846149090677,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.04223894246875322,
+        "in_sample_online_bce": 0.15888273831615932,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.06477298587560654,
+    "mean_gradient_norm": 0.17657498363348145,
+    "gradient_clip_fraction": 0.016305029474476356,
+    "gates": null
+  },
+  {
+    "epoch": 3,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 782.6993911433965,
+        "mean_unweighted_bce": 0.4979530756981609,
+        "soft_positive_loss_sum": 501.8882765504919,
+        "soft_negative_loss_sum": 280.811132599346,
+        "probability_quantiles": {
+          "0": 0.0038844765487658054,
+          "0.1": 0.09947021388210706,
+          "0.5": 0.19072402531203367,
+          "0.9": 0.3835258482178422,
+          "1": 0.9348724531603766
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 32.268249506130815,
+        "mean_unweighted_bce": 0.6482124383297374,
+        "soft_positive_loss_sum": 14.650886881730358,
+        "soft_negative_loss_sum": 17.61736343229829,
+        "probability_quantiles": {
+          "0": 0.30177342102883326,
+          "0.1": 0.463444249660361,
+          "0.5": 0.5938448384231803,
+          "0.9": 0.8122723960432147,
+          "1": 0.9992083703927161
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 14.839071277029689,
+        "mean_unweighted_bce": 0.016121525076185316,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 14.839077538668597,
+        "probability_quantiles": {
+          "0": 6.758262498631447e-09,
+          "0.1": 4.040077308930567e-07,
+          "0.5": 0.0002632463479970037,
+          "0.9": 0.03904829272622639,
+          "1": 0.5600120441649928
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 198.05803082897202,
+        "mean_unweighted_bce": 0.6857226023188522,
+        "soft_positive_loss_sum": 198.05803858685454,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.004609572179374208,
+          "0.1": 0.05381956301401013,
+          "0.5": 0.9996724057148327,
+          "0.9": 0.9999999789059123,
+          "1": 0.9999999999810174
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 7.266520446359701e-07,
+        "in_sample_online_bce": 0.0002739623046465384,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.04179724228317207,
+        "in_sample_online_bce": 0.15817197765470767,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.27922634474392666,
+        "in_sample_online_bce": 0.9303228156731291,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.049729906228535105,
+        "in_sample_online_bce": 0.18076359887414206,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.05402920622838289,
+        "in_sample_online_bce": 0.20496805365795034,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.08743039518594742,
+    "mean_gradient_norm": 0.1646250062024211,
+    "gradient_clip_fraction": 0.012918600275931268,
+    "gates": null
+  },
+  {
+    "epoch": 4,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 780.8399943774566,
+        "mean_unweighted_bce": 0.49691445128844247,
+        "soft_positive_loss_sum": 499.56852564022455,
+        "soft_negative_loss_sum": 281.271485796348,
+        "probability_quantiles": {
+          "0": 0.0015011822567369917,
+          "0.1": 0.10158944591881584,
+          "0.5": 0.19012183026908458,
+          "0.9": 0.3828334079301898,
+          "1": 0.9932024684496267
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 32.42382963374257,
+        "mean_unweighted_bce": 0.6486587446654795,
+        "soft_positive_loss_sum": 14.55331316515474,
+        "soft_negative_loss_sum": 17.870517087044977,
+        "probability_quantiles": {
+          "0": 0.3153141611162926,
+          "0.1": 0.46879062662624377,
+          "0.5": 0.596903176040698,
+          "0.9": 0.8267117940706734,
+          "1": 0.9895916858989275
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 17.45778221425053,
+        "mean_unweighted_bce": 0.01896655582329398,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 17.457786497420784,
+        "probability_quantiles": {
+          "0": 1.9171715133907573e-10,
+          "0.1": 1.0467401685178159e-08,
+          "0.5": 0.0001365877096565344,
+          "0.9": 0.027606316262235503,
+          "1": 0.8006920020959544
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 194.28425219224093,
+        "mean_unweighted_bce": 0.6726569099229245,
+        "soft_positive_loss_sum": 194.28425824598958,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0005976693711028653,
+          "0.1": 0.052595409749051844,
+          "0.5": 0.9999406100830459,
+          "0.9": 0.9999999980379441,
+          "1": 0.9999999999898395
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 4.382867600310318e-07,
+        "in_sample_online_bce": 0.00018768817705632507,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.05067811993294829,
+        "in_sample_online_bce": 0.28316095876662856,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.2803540114667433,
+        "in_sample_online_bce": 0.9131449433617805,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.03336587676063794,
+        "in_sample_online_bce": 0.11805250916817811,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.047305342000027624,
+        "in_sample_online_bce": 0.2139737129213288,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 6.295001367107034e-05,
+    "mean_gradient_norm": 0.14823453476022697,
+    "gradient_clip_fraction": 0.010535557506584723,
+    "gates": null
+  },
+  {
+    "epoch": 5,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 779.3902494767681,
+        "mean_unweighted_bce": 0.496126517853526,
+        "soft_positive_loss_sum": 497.69440759957257,
+        "soft_negative_loss_sum": 281.6958590022632,
+        "probability_quantiles": {
+          "0": 0.01098694263059318,
+          "0.1": 0.1037486268663797,
+          "0.5": 0.19072402531203367,
+          "0.9": 0.37822940283905465,
+          "1": 0.90192067652954
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 32.19425709545612,
+        "mean_unweighted_bce": 0.6448126767446642,
+        "soft_positive_loss_sum": 14.41182708735585,
+        "soft_negative_loss_sum": 17.78243064164949,
+        "probability_quantiles": {
+          "0": 0.3729618496455532,
+          "0.1": 0.4743876716653013,
+          "0.5": 0.6025294319093685,
+          "0.9": 0.7972412731250682,
+          "1": 0.9972850145309949
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 27.589355962906666,
+        "mean_unweighted_bce": 0.029973742000977435,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 27.589376952858217,
+        "probability_quantiles": {
+          "0": 2.129785170951249e-12,
+          "0.1": 1.2354631814541133e-09,
+          "0.5": 3.705749242838734e-05,
+          "0.9": 0.01723026798142772,
+          "1": 0.9946150620382221
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 121.5310914929788,
+        "mean_unweighted_bce": 0.4207686806357231,
+        "soft_positive_loss_sum": 121.53109509833874,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.015306354560694806,
+          "0.1": 0.15169051273269737,
+          "0.5": 0.9999938258655893,
+          "0.9": 0.9999999998673851,
+          "1": 0.9999999999999847
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 2.279172250522039e-08,
+        "in_sample_online_bce": 4.4666417726472176e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.018000478774013437,
+        "in_sample_online_bce": 0.08642165429218898,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.24296339800394648,
+        "in_sample_online_bce": 0.7721429171794467,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.030325397713410668,
+        "in_sample_online_bce": 0.11200421724493499,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.021674699123981435,
+        "in_sample_online_bce": 0.07728778817602731,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.013578119687736034,
+    "mean_gradient_norm": 0.11614805262824689,
+    "gradient_clip_fraction": 0.009281324470086541,
+    "gates": null
+  },
+  {
+    "epoch": 6,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 778.4482788899913,
+        "mean_unweighted_bce": 0.4954432807039624,
+        "soft_positive_loss_sum": 497.17687990782116,
+        "soft_negative_loss_sum": 281.27141503083,
+        "probability_quantiles": {
+          "0": 0.0010005044009099887,
+          "0.1": 0.1030244283262171,
+          "0.5": 0.19012183026908458,
+          "0.9": 0.3793783841197297,
+          "1": 0.7468781860434985
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092196,
+        "weighted_loss_sum": 32.069765070453286,
+        "mean_unweighted_bce": 0.6429078895205742,
+        "soft_positive_loss_sum": 14.509819489851482,
+        "soft_negative_loss_sum": 17.559946311328744,
+        "probability_quantiles": {
+          "0": 0.36251771993279763,
+          "0.1": 0.4697635017088386,
+          "0.5": 0.6060322292713071,
+          "0.9": 0.7975568078599278,
+          "1": 0.9830850867332734
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 14.267017080740061,
+        "mean_unweighted_bce": 0.015500031594669651,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 14.267024433111018,
+        "probability_quantiles": {
+          "0": 3.068246448278105e-13,
+          "0.1": 3.33154454205542e-11,
+          "0.5": 1.983578803078931e-05,
+          "0.9": 0.011158031248084035,
+          "1": 0.8300437698548124
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 141.27751338315292,
+        "mean_unweighted_bce": 0.4891353494768809,
+        "soft_positive_loss_sum": 141.2775178732091,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0006263341581094202,
+          "0.1": 0.12110447167869917,
+          "0.5": 0.9999785445802346,
+          "0.9": 0.9999999953551186,
+          "1": 0.9999999999915765
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 8.066933510044285e-08,
+        "in_sample_online_bce": 7.009238955551631e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.015589715176139543,
+        "in_sample_online_bce": 0.04639867256780231,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.23319700013950187,
+        "in_sample_online_bce": 0.7068904310001131,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.03605829449224829,
+        "in_sample_online_bce": 0.15517254911479597,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.03840892564812762,
+        "in_sample_online_bce": 0.14608961235841125,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.07603500783443451,
+    "mean_gradient_norm": 0.10867930096302446,
+    "gradient_clip_fraction": 0.008277938040887996,
+    "gates": null
+  },
+  {
+    "epoch": 7,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 778.4451754018664,
+        "mean_unweighted_bce": 0.4954983585308183,
+        "soft_positive_loss_sum": 496.519424296365,
+        "soft_negative_loss_sum": 281.9257688970029,
+        "probability_quantiles": {
+          "0": 0.015906391711814714,
+          "0.1": 0.1037486268663797,
+          "0.5": 0.19012183026908458,
+          "0.9": 0.38119653267895925,
+          "1": 0.9808759632491112
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 31.913812301121652,
+        "mean_unweighted_bce": 0.6405254385019578,
+        "soft_positive_loss_sum": 14.432002948969513,
+        "soft_negative_loss_sum": 17.48181011734299,
+        "probability_quantiles": {
+          "0": 0.36795135364884046,
+          "0.1": 0.48169763418867945,
+          "0.5": 0.598781508347227,
+          "0.9": 0.7902067130085041,
+          "1": 0.9515039967560431
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 15.481061785063048,
+        "mean_unweighted_bce": 0.01681899905422018,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 15.481079491643808,
+        "probability_quantiles": {
+          "0": 2.49372205333537e-15,
+          "0.1": 2.1168814549139543e-12,
+          "0.5": 3.966985914946731e-06,
+          "0.9": 0.008683102108285462,
+          "1": 0.9579122720843811
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 119.46038629916787,
+        "mean_unweighted_bce": 0.4135994214635901,
+        "soft_positive_loss_sum": 119.46038918062715,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0037072528743862213,
+          "0.1": 0.1870652842475289,
+          "0.5": 0.9999936666622106,
+          "0.9": 0.9999999992782,
+          "1": 0.9999999999998721
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 1.3769946374537463e-07,
+        "in_sample_online_bce": 3.386745857652481e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.03365030969346164,
+        "in_sample_online_bce": 0.13801008039531534,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.2020499912478057,
+        "in_sample_online_bce": 0.6228662895545,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.019901672917766882,
+        "in_sample_online_bce": 0.07260992752833215,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.04140191373481799,
+        "in_sample_online_bce": 0.1435090030812893,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.059671901166439056,
+    "mean_gradient_norm": 0.10902840837833383,
+    "gradient_clip_fraction": 0.008654207951837451,
+    "gates": null
+  },
+  {
+    "epoch": 8,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 777.9355471050367,
+        "mean_unweighted_bce": 0.49506782255879084,
+        "soft_positive_loss_sum": 496.73930956175053,
+        "soft_negative_loss_sum": 281.1962541455657,
+        "probability_quantiles": {
+          "0": 0.005139611097568845,
+          "0.1": 0.10447732313023693,
+          "0.5": 0.18952109132967757,
+          "0.9": 0.3816803980361366,
+          "1": 0.7130321352710473
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 32.0335923936218,
+        "mean_unweighted_bce": 0.6417858106383281,
+        "soft_positive_loss_sum": 14.422632105131559,
+        "soft_negative_loss_sum": 17.610960994811094,
+        "probability_quantiles": {
+          "0": 0.3904758374334973,
+          "0.1": 0.48389229459025357,
+          "0.5": 0.6053325285300185,
+          "0.9": 0.8006920020959544,
+          "1": 0.9817357216481429
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 22.582420963025015,
+        "mean_unweighted_bce": 0.024534087008527036,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 22.582427222362824,
+        "probability_quantiles": {
+          "0": 2.49372205333537e-15,
+          "0.1": 6.1627377325968404e-12,
+          "0.5": 2.2603242979035746e-06,
+          "0.9": 0.006097562192575309,
+          "1": 0.9343951625409306
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 70.12162327205401,
+        "mean_unweighted_bce": 0.2427772395175269,
+        "soft_positive_loss_sum": 70.12162526506808,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.00498226973042126,
+          "0.1": 0.48813782005187895,
+          "0.5": 0.9999993674195324,
+          "0.9": 0.9999999999290164,
+          "1": 0.9999999999998019
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 6.404770182592447e-08,
+        "in_sample_online_bce": 3.644131057294494e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.03299533057043922,
+        "in_sample_online_bce": 0.09538841352801739,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.12042831391976486,
+        "in_sample_online_bce": 0.36578867809066634,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.013118182868162272,
+        "in_sample_online_bce": 0.056462274562181766,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.03916102320289075,
+        "in_sample_online_bce": 0.14691340258116292,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.04627452418208122,
+    "mean_gradient_norm": 0.09936957816082156,
+    "gradient_clip_fraction": 0.008403361344537815,
+    "gates": null
+  },
+  {
+    "epoch": 9,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 777.7139725359157,
+        "mean_unweighted_bce": 0.4949833933954251,
+        "soft_positive_loss_sum": 496.50879724174956,
+        "soft_negative_loss_sum": 281.20519047005405,
+        "probability_quantiles": {
+          "0": 0.010818448652863185,
+          "0.1": 0.10447732313023693,
+          "0.5": 0.18982127883026315,
+          "0.9": 0.38121956625614994,
+          "1": 0.8402589766446108
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 31.88785006850958,
+        "mean_unweighted_bce": 0.6394466439089085,
+        "soft_positive_loss_sum": 14.289963454106019,
+        "soft_negative_loss_sum": 17.59788737428186,
+        "probability_quantiles": {
+          "0": 0.3580163052562437,
+          "0.1": 0.48828339529583464,
+          "0.5": 0.6020615889267098,
+          "0.9": 0.7975568078599278,
+          "1": 0.9492946352021694
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 17.451466176894883,
+        "mean_unweighted_bce": 0.01895969392791588,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 17.45147593062686,
+        "probability_quantiles": {
+          "0": 5.331812847952437e-14,
+          "0.1": 1.0750411079995648e-11,
+          "0.5": 3.138529832317808e-06,
+          "0.9": 0.004218857060598335,
+          "1": 0.8774767874818407
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 83.23635170980086,
+        "mean_unweighted_bce": 0.28818345544018514,
+        "soft_positive_loss_sum": 83.2363546267396,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0007321812616608614,
+          "0.1": 0.6247973072092536,
+          "0.5": 0.9999974186818584,
+          "0.9": 0.9999999996797033,
+          "1": 0.9999999999996061
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 1.4128743154006706e-08,
+        "in_sample_online_bce": 2.432670837258302e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.024946467376662163,
+        "in_sample_online_bce": 0.06735898386320037,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.09976928737743188,
+        "in_sample_online_bce": 0.3511089265854772,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.01434486061889925,
+        "in_sample_online_bce": 0.08655143573092211,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.039473226719951536,
+        "in_sample_online_bce": 0.19160609134152637,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.03724183887243271,
+    "mean_gradient_norm": 0.09709528600657664,
+    "gradient_clip_fraction": 0.007149128308039634,
+    "gates": null
+  },
+  {
+    "epoch": 10,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 777.0738527756184,
+        "mean_unweighted_bce": 0.49466770259527665,
+        "soft_positive_loss_sum": 496.79055820494875,
+        "soft_negative_loss_sum": 280.2833092762305,
+        "probability_quantiles": {
+          "0": 0.0162774609127135,
+          "0.1": 0.10521053670308636,
+          "0.5": 0.1883239789098031,
+          "0.9": 0.3809892304842437,
+          "1": 0.7070002730499041
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.91963903605938,
+        "mean_unweighted_bce": 0.6400432398155729,
+        "soft_positive_loss_sum": 14.3338296483477,
+        "soft_negative_loss_sum": 17.585810119407185,
+        "probability_quantiles": {
+          "0": 0.3652302460812574,
+          "0.1": 0.4916999812639052,
+          "0.5": 0.6062653664073742,
+          "0.9": 0.7975568078599278,
+          "1": 0.9390248191350352
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 27.417203301364225,
+        "mean_unweighted_bce": 0.029786711195735293,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 27.41721889516225,
+        "probability_quantiles": {
+          "0": 6.846183213793078e-14,
+          "0.1": 1.2256067443949272e-11,
+          "0.5": 7.003023720301673e-07,
+          "0.9": 0.004920898338346456,
+          "1": 0.9964063974185798
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 53.69833955261829,
+        "mean_unweighted_bce": 0.18591604179897964,
+        "soft_positive_loss_sum": 53.69834096162095,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.003765413784673874,
+          "0.1": 0.766398413508091,
+          "0.5": 0.9999994103581922,
+          "0.9": 0.9999999999620052,
+          "1": 0.9999999999999907
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 6.555516336748911e-08,
+        "in_sample_online_bce": 2.319405293878666e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.02245167056074667,
+        "in_sample_online_bce": 0.10039202509169826,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.07244025700858871,
+        "in_sample_online_bce": 0.2519976838169281,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.012220463252280926,
+        "in_sample_online_bce": 0.054268708217095424,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.04072806087928784,
+        "in_sample_online_bce": 0.16999548976880777,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.0409427136182785,
+    "mean_gradient_norm": 0.09076901254850211,
+    "gradient_clip_fraction": 0.006772858397090179,
+    "gates": null
+  },
+  {
+    "epoch": 11,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 776.7285171560943,
+        "mean_unweighted_bce": 0.49449372367889727,
+        "soft_positive_loss_sum": 496.3196805806533,
+        "soft_negative_loss_sum": 280.4088530824372,
+        "probability_quantiles": {
+          "0": 0.005301894869402149,
+          "0.1": 0.10594828713637978,
+          "0.5": 0.1889218077855725,
+          "0.9": 0.3793783841197297,
+          "1": 0.7592254042296177
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.790851874276996,
+        "mean_unweighted_bce": 0.6381774187822394,
+        "soft_positive_loss_sum": 14.257267639875177,
+        "soft_negative_loss_sum": 17.533585036087985,
+        "probability_quantiles": {
+          "0": 0.29869589535590685,
+          "0.1": 0.48828339529583464,
+          "0.5": 0.60299708755587,
+          "0.9": 0.8025555428951934,
+          "1": 0.9629528313309248
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 17.619019731424032,
+        "mean_unweighted_bce": 0.019141728152330388,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 17.61904486110732,
+        "probability_quantiles": {
+          "0": 1.1287447887690308e-13,
+          "0.1": 2.5641220329475458e-11,
+          "0.5": 6.787563477823356e-07,
+          "0.9": 0.001434789229092356,
+          "1": 0.9130583432721083
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 51.46756056545073,
+        "mean_unweighted_bce": 0.17819257021907847,
+        "soft_positive_loss_sum": 51.467562344719724,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.00016865275398914432,
+          "0.1": 0.9422604437343501,
+          "0.5": 0.9999985630738901,
+          "0.9": 0.9999999998285575,
+          "1": 0.9999999999999984
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 9.076200438779948e-09,
+        "in_sample_online_bce": 1.3030877092268318e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.015344057206737028,
+        "in_sample_online_bce": 0.11625326666355973,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.06373167037102898,
+        "in_sample_online_bce": 0.189272333254431,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.016152501815147803,
+        "in_sample_online_bce": 0.047972601298084054,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.030635457043874718,
+        "in_sample_online_bce": 0.13591929730191488,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.017799966037273407,
+    "mean_gradient_norm": 0.07560597395079907,
+    "gradient_clip_fraction": 0.004640662235043271,
+    "gates": null
+  },
+  {
+    "epoch": 12,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 776.452941368334,
+        "mean_unweighted_bce": 0.49433768939543365,
+        "soft_positive_loss_sum": 496.02610683686,
+        "soft_negative_loss_sum": 280.4268503828045,
+        "probability_quantiles": {
+          "0": 0.019419348182448604,
+          "0.1": 0.10706346207954627,
+          "0.5": 0.1883239789098031,
+          "0.9": 0.3800454169248076,
+          "1": 0.9339146213324513
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.910966454073787,
+        "mean_unweighted_bce": 0.6398165309403828,
+        "soft_positive_loss_sum": 14.41986890066898,
+        "soft_negative_loss_sum": 17.49109838358448,
+        "probability_quantiles": {
+          "0": 0.31069438321455395,
+          "0.1": 0.4868194606043191,
+          "0.5": 0.60299708755587,
+          "0.9": 0.7908535572843339,
+          "1": 0.9719924793940118
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 37.62419652451763,
+        "mean_unweighted_bce": 0.040875834910252505,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 37.62422161884786,
+        "probability_quantiles": {
+          "0": 2.2447770550204703e-13,
+          "0.1": 1.4783639289797926e-11,
+          "0.5": 8.851569304133282e-07,
+          "0.9": 0.002519415098871803,
+          "1": 0.9998365352975459
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 56.55010301687433,
+        "mean_unweighted_bce": 0.19578950492351263,
+        "soft_positive_loss_sum": 56.55010549124552,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0021827164453451808,
+          "0.1": 0.87750478078033,
+          "0.5": 0.9999996128784681,
+          "0.9": 0.9999999999611764,
+          "1": 0.9999999999999731
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 1.205527373720123e-07,
+        "in_sample_online_bce": 6.152534893784192e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.02524707737828683,
+        "in_sample_online_bce": 0.14516815120693405,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.08811494543270744,
+        "in_sample_online_bce": 0.35358803787665677,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.012462190081242611,
+        "in_sample_online_bce": 0.05461260413095414,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.029630614554477568,
+        "in_sample_online_bce": 0.12436069641320395,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.016429701820015907,
+    "mean_gradient_norm": 0.07896431548169501,
+    "gradient_clip_fraction": 0.005518625360591998,
+    "gates": null
+  },
+  {
+    "epoch": 13,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 776.3153707226738,
+        "mean_unweighted_bce": 0.49423431944862106,
+        "soft_positive_loss_sum": 496.42406465820335,
+        "soft_negative_loss_sum": 279.8913213052343,
+        "probability_quantiles": {
+          "0": 0.01322282175230515,
+          "0.1": 0.10669059394565118,
+          "0.5": 0.1883239789098031,
+          "0.9": 0.38029854473500835,
+          "1": 0.8688267762381844
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 31.842648497782648,
+        "mean_unweighted_bce": 0.6390454870634015,
+        "soft_positive_loss_sum": 14.30227110912258,
+        "soft_negative_loss_sum": 17.540378132530602,
+        "probability_quantiles": {
+          "0": 0.35936414516010196,
+          "0.1": 0.4858436282069355,
+          "0.5": 0.6067314954360127,
+          "0.9": 0.79881528176072,
+          "1": 0.9597620573763841
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 33.13958095386306,
+        "mean_unweighted_bce": 0.03600364034836812,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 33.13960484787337,
+        "probability_quantiles": {
+          "0": 3.939706424250633e-13,
+          "0.1": 1.4694069747295254e-11,
+          "0.5": 1.8268488332926746e-07,
+          "0.9": 0.002550912421286719,
+          "1": 0.9913558220632764
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 31.15786245047161,
+        "mean_unweighted_bce": 0.10787570911820285,
+        "soft_positive_loss_sum": 31.157864277725803,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.002287227605869875,
+          "0.1": 0.9370405181583338,
+          "0.5": 0.999997437467071,
+          "0.9": 0.9999999997602617,
+          "1": 0.9999999999998253
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 2.1575539604232713e-08,
+        "in_sample_online_bce": 1.2640859604335928e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.0048671359001468024,
+        "in_sample_online_bce": 0.015277802725039605,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.06686092312487216,
+        "in_sample_online_bce": 0.22556434181026694,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.011018640593837134,
+        "in_sample_online_bce": 0.04423690311434067,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.04536142282801588,
+        "in_sample_online_bce": 0.17081957608400825,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.008410878479480743,
+    "mean_gradient_norm": 0.07395118026548816,
+    "gradient_clip_fraction": 0.005142355449642543,
+    "gates": null
+  },
+  {
+    "epoch": 14,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 776.2613330977038,
+        "mean_unweighted_bce": 0.49427828916862954,
+        "soft_positive_loss_sum": 496.7791968701304,
+        "soft_negative_loss_sum": 279.48215290015963,
+        "probability_quantiles": {
+          "0": 0.011869121046339474,
+          "0.1": 0.10669059394565118,
+          "0.5": 0.1883239789098031,
+          "0.9": 0.3793783841197297,
+          "1": 0.9844563520692292
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.86946291849017,
+        "mean_unweighted_bce": 0.6386833064372087,
+        "soft_positive_loss_sum": 14.2392073014414,
+        "soft_negative_loss_sum": 17.630256252979713,
+        "probability_quantiles": {
+          "0": 0.34687308577969156,
+          "0.1": 0.49023561657398396,
+          "0.5": 0.6025294319093685,
+          "0.9": 0.8006920020959544,
+          "1": 0.9553191297273498
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 29.399651908142914,
+        "mean_unweighted_bce": 0.03194049119515508,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 29.399678300591713,
+        "probability_quantiles": {
+          "0": 2.6810038677817314e-14,
+          "0.1": 3.978962535821408e-12,
+          "0.5": 3.059022269256247e-07,
+          "0.9": 0.001414828940809506,
+          "1": 0.993461175022765
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 58.02240463737314,
+        "mean_unweighted_bce": 0.20088695285016864,
+        "soft_positive_loss_sum": 58.0224073394229,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0023967308701289603,
+          "0.1": 0.9592749717709486,
+          "0.5": 0.9999995321306807,
+          "0.9": 0.9999999999035987,
+          "1": 0.9999999999999272
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 3.1490616723667583e-10,
+        "in_sample_online_bce": 2.9518489549831115e-06,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.01356671620722743,
+        "in_sample_online_bce": 0.08247617660849281,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.0992310418797589,
+        "in_sample_online_bce": 0.3503765102634657,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.010177673788460342,
+        "in_sample_online_bce": 0.03582124869596902,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.04151107790179701,
+        "in_sample_online_bce": 0.17557711822800115,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.016871968284249306,
+    "mean_gradient_norm": 0.07645224156227574,
+    "gradient_clip_fraction": 0.0052677787532923615,
+    "gates": null
+  },
+  {
+    "epoch": 15,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 775.9795821113512,
+        "mean_unweighted_bce": 0.49409075243541767,
+        "soft_positive_loss_sum": 496.4781289814089,
+        "soft_negative_loss_sum": 279.5014697504024,
+        "probability_quantiles": {
+          "0": 0.018124720744468643,
+          "0.1": 0.10669059394565118,
+          "0.5": 0.1883239789098031,
+          "0.9": 0.38029854473500835,
+          "1": 0.8766343756272444
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.852925662882626,
+        "mean_unweighted_bce": 0.6389799076587153,
+        "soft_positive_loss_sum": 14.258853775566465,
+        "soft_negative_loss_sum": 17.594072592331248,
+        "probability_quantiles": {
+          "0": 0.33502442411845135,
+          "0.1": 0.49316448839301436,
+          "0.5": 0.6048658212215559,
+          "0.9": 0.7959754680393245,
+          "1": 0.941654159388319
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 16.297011329272664,
+        "mean_unweighted_bce": 0.017705466326484023,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 16.29702254166973,
+        "probability_quantiles": {
+          "0": 3.664497806917731e-14,
+          "0.1": 2.000748010578293e-12,
+          "0.5": 3.256312191085833e-07,
+          "0.9": 0.001630742596465487,
+          "1": 0.927363293639213
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 43.087322269036406,
+        "mean_unweighted_bce": 0.14917825159429318,
+        "soft_positive_loss_sum": 43.08732397990593,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.003824483644637211,
+          "0.1": 0.9386980713623255,
+          "0.5": 0.9999995947454324,
+          "0.9": 0.9999999999477129,
+          "1": 0.9999999999999993
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 2.564507820449656e-07,
+        "in_sample_online_bce": 4.032679820810863e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.011954973407502975,
+        "in_sample_online_bce": 0.05046598315825892,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.0659807453491166,
+        "in_sample_online_bce": 0.20525058954222922,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.012709045460932798,
+        "in_sample_online_bce": 0.03862108612306051,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.0298112794564559,
+        "in_sample_online_bce": 0.12883404014674646,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.0051375324837863445,
+    "mean_gradient_norm": 0.06454416712322592,
+    "gradient_clip_fraction": 0.004891508842342907,
+    "gates": null
+  },
+  {
+    "epoch": 16,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 776.0496402028948,
+        "mean_unweighted_bce": 0.4941866487045824,
+        "soft_positive_loss_sum": 496.522910669925,
+        "soft_negative_loss_sum": 279.52674538107436,
+        "probability_quantiles": {
+          "0": 0.014728613849722676,
+          "0.1": 0.10743747660842012,
+          "0.5": 0.18713268216242657,
+          "0.9": 0.3816803980361366,
+          "1": 0.982423116732664
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092197,
+        "weighted_loss_sum": 31.889565808698535,
+        "mean_unweighted_bce": 0.639807916172866,
+        "soft_positive_loss_sum": 14.290873809675965,
+        "soft_negative_loss_sum": 17.598692727196514,
+        "probability_quantiles": {
+          "0": 0.3233801013420336,
+          "0.1": 0.48706343469537056,
+          "0.5": 0.6025294319093685,
+          "0.9": 0.7953403653424583,
+          "1": 0.9549844683997677
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 31.99582922266518,
+        "mean_unweighted_bce": 0.03476104087086714,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 31.995845818423497,
+        "probability_quantiles": {
+          "0": 1.4493369977332248e-13,
+          "0.1": 2.1379745327972647e-11,
+          "0.5": 1.8866800413810498e-07,
+          "0.9": 0.0013997891737947106,
+          "1": 0.9956684979794361
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 30.339598160073088,
+        "mean_unweighted_bce": 0.10504268933986732,
+        "soft_positive_loss_sum": 30.339599406178767,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.008847355082930384,
+          "0.1": 0.9612345309598987,
+          "0.5": 0.999999710383457,
+          "0.9": 0.9999999998944665,
+          "1": 0.9999999999999865
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 1.3616858874717178e-08,
+        "in_sample_online_bce": 1.4343848924190276e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.02250396278263214,
+        "in_sample_online_bce": 0.08771881921544497,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.04398730134628721,
+        "in_sample_online_bce": 0.16985894843998062,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.010617561180033725,
+        "in_sample_online_bce": 0.04898372915664927,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.0267292589324923,
+        "in_sample_online_bce": 0.1293196186102,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.02786784991621971,
+    "mean_gradient_norm": 0.059722319737119965,
+    "gradient_clip_fraction": 0.004389815627743635,
+    "gates": null
+  },
+  {
+    "epoch": 17,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 775.7802540659904,
+        "mean_unweighted_bce": 0.4939435690911623,
+        "soft_positive_loss_sum": 495.9705922800665,
+        "soft_negative_loss_sum": 279.8096765122121,
+        "probability_quantiles": {
+          "0": 0.02280263596800613,
+          "0.1": 0.10706346207954627,
+          "0.5": 0.1883239789098031,
+          "0.9": 0.3807589482460284,
+          "1": 0.6667138193189135
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.813681254163384,
+        "mean_unweighted_bce": 0.63858094806584,
+        "soft_positive_loss_sum": 14.172921849537744,
+        "soft_negative_loss_sum": 17.640760232186018,
+        "probability_quantiles": {
+          "0": 0.3396085661398046,
+          "0.1": 0.4914559099123137,
+          "0.5": 0.6053325285300185,
+          "0.9": 0.7997552900393888,
+          "1": 0.9546474194456936
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 20.250813550849216,
+        "mean_unweighted_bce": 0.022000972458332903,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 20.250836618794374,
+        "probability_quantiles": {
+          "0": 9.961137798971863e-14,
+          "0.1": 1.0815941557168708e-11,
+          "0.5": 1.8268488332926746e-07,
+          "0.9": 0.0015247863912257493,
+          "1": 0.9891815513471369
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 82.92179152922235,
+        "mean_unweighted_bce": 0.28709437551391626,
+        "soft_positive_loss_sum": 82.92179463819791,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 2.0580491096133833e-06,
+          "0.1": 0.9790701535155528,
+          "0.5": 0.9999996073395575,
+          "0.9": 0.999999999990541,
+          "1": 0.9999999999999889
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 1.54418408556983e-08,
+        "in_sample_online_bce": 1.1804724766786945e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.01631736020849106,
+        "in_sample_online_bce": 0.1671642170490913,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.07162475469042204,
+        "in_sample_online_bce": 0.3764443644206738,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.008581152505153176,
+        "in_sample_online_bce": 0.02870544985996201,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.036795856651373894,
+        "in_sample_online_bce": 0.2015425692130775,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.026031022891402245,
+    "mean_gradient_norm": 0.06324879158319482,
+    "gradient_clip_fraction": 0.003637275805844726,
+    "gates": null
+  },
+  {
+    "epoch": 18,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 775.8398983767256,
+        "mean_unweighted_bce": 0.49401851398027424,
+        "soft_positive_loss_sum": 496.44135301334467,
+        "soft_negative_loss_sum": 279.3985615076589,
+        "probability_quantiles": {
+          "0": 0.020488554684743848,
+          "0.1": 0.10743747660842012,
+          "0.5": 0.1877276039567854,
+          "0.9": 0.3798383564508293,
+          "1": 0.79881528176072
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.863117173314095,
+        "mean_unweighted_bce": 0.6392387213271095,
+        "soft_positive_loss_sum": 14.284544930616041,
+        "soft_negative_loss_sum": 17.578572976205354,
+        "probability_quantiles": {
+          "0": 0.39187128633084994,
+          "0.1": 0.48779539349110307,
+          "0.5": 0.6062653664073742,
+          "0.9": 0.8003801309118019,
+          "1": 0.9453993942183476
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 25.12197300032676,
+        "mean_unweighted_bce": 0.027293117616797875,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 25.121993433200036,
+        "probability_quantiles": {
+          "0": 2.3659776091347057e-14,
+          "0.1": 5.345612788643132e-12,
+          "0.5": 2.42018134721543e-07,
+          "0.9": 0.0009562337367507623,
+          "1": 0.9967269350293284
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 50.60238043883725,
+        "mean_unweighted_bce": 0.1751971169904828,
+        "soft_positive_loss_sum": 50.602382072650016,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0033244368916556374,
+          "0.1": 0.9758324358791834,
+          "0.5": 0.9999988612157231,
+          "0.9": 0.9999999999294462,
+          "1": 0.9999999999999634
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 5.726463965806768e-09,
+        "in_sample_online_bce": 1.3235236013176956e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.015175057548398688,
+        "in_sample_online_bce": 0.06307806420110651,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.07034508615379781,
+        "in_sample_online_bce": 0.2793525175576634,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.00872793817058483,
+        "in_sample_online_bce": 0.022800838094366574,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.04059579871218156,
+        "in_sample_online_bce": 0.2009943905803233,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.004128253553062677,
+    "mean_gradient_norm": 0.0646990946520231,
+    "gradient_clip_fraction": 0.004389815627743635,
+    "gates": null
+  },
+  {
+    "epoch": 19,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 775.7431712308899,
+        "mean_unweighted_bce": 0.49397006058455534,
+        "soft_positive_loss_sum": 496.6225696844605,
+        "soft_negative_loss_sum": 279.1206175116891,
+        "probability_quantiles": {
+          "0": 0.02655657099549924,
+          "0.1": 0.10669059394565118,
+          "0.5": 0.1877276039567854,
+          "0.9": 0.38121956625614994,
+          "1": 0.8278281530486042
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.849086024798453,
+        "mean_unweighted_bce": 0.638889236908475,
+        "soft_positive_loss_sum": 14.251697734185578,
+        "soft_negative_loss_sum": 17.59738908113517,
+        "probability_quantiles": {
+          "0": 0.3580163052562437,
+          "0.1": 0.48779539349110307,
+          "0.5": 0.6071974301667464,
+          "0.9": 0.7978719760520335,
+          "1": 0.9525741268224334
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 17.844352882711064,
+        "mean_unweighted_bce": 0.019386535524783206,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 17.84436915675886,
+        "probability_quantiles": {
+          "0": 1.9614643309355248e-14,
+          "0.1": 3.715242655673687e-12,
+          "0.5": 4.5490521847324105e-08,
+          "0.9": 0.0011935992749135464,
+          "1": 0.9136765234137297
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 44.88422949509567,
+        "mean_unweighted_bce": 0.15539955902637065,
+        "soft_positive_loss_sum": 44.88423049439236,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0017821963223663923,
+          "0.1": 0.9826966079093092,
+          "0.5": 0.9999991552742171,
+          "0.9": 0.999999999818737,
+          "1": 0.9999999999998939
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 1.9910087014571517e-08,
+        "in_sample_online_bce": 1.736114615035192e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.018208994782414507,
+        "in_sample_online_bce": 0.09590838115203401,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.056710498303706204,
+        "in_sample_online_bce": 0.1781922212495978,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.011316220166019297,
+        "in_sample_online_bce": 0.047709296797716794,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.03430623534578372,
+        "in_sample_online_bce": 0.1183908338547623,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.0011447006836533546,
+    "mean_gradient_norm": 0.06069307206428719,
+    "gradient_clip_fraction": 0.0038881224131443624,
+    "gates": null
+  },
+  {
+    "epoch": 20,
+    "measurement": "single online pre-update training forward, dropout active; not endpoint or held-out performance",
+    "strata": [
+      {
+        "human": false,
+        "binary_reference": 0,
+        "n": 14382,
+        "weight_sum": 1667.3632502790338,
+        "weighted_loss_sum": 775.7013814561069,
+        "mean_unweighted_bce": 0.49393237411937724,
+        "soft_positive_loss_sum": 496.58821136765016,
+        "soft_negative_loss_sum": 279.1131854792061,
+        "probability_quantiles": {
+          "0": 0.024609928625961945,
+          "0.1": 0.10743747660842012,
+          "0.5": 0.18743014305960598,
+          "0.9": 0.3798153551303276,
+          "1": 0.5568815945592309
+        }
+      },
+      {
+        "human": false,
+        "binary_reference": 1,
+        "n": 801,
+        "weight_sum": 51.28630173092198,
+        "weighted_loss_sum": 31.842366743832827,
+        "mean_unweighted_bce": 0.6391228951258039,
+        "soft_positive_loss_sum": 14.217431827431609,
+        "soft_negative_loss_sum": 17.62493559049439,
+        "probability_quantiles": {
+          "0": 0.3429015162751263,
+          "0.1": 0.49072372076032905,
+          "0.5": 0.6095241625665028,
+          "0.9": 0.7943849604299823,
+          "1": 0.9623913644941934
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 0,
+        "n": 580,
+        "weight_sum": 920.4508386709601,
+        "weighted_loss_sum": 20.469521539942434,
+        "mean_unweighted_bce": 0.022238582094724797,
+        "soft_positive_loss_sum": 0.0,
+        "soft_negative_loss_sum": 20.469527476204192,
+        "probability_quantiles": {
+          "0": 6.04173548069909e-14,
+          "0.1": 3.0988191387122225e-12,
+          "0.5": 3.542805439386443e-08,
+          "0.9": 0.0008703610131617063,
+          "1": 0.9920620058985926
+        }
+      },
+      {
+        "human": true,
+        "binary_reference": 1,
+        "n": 182,
+        "weight_sum": 288.8311252381289,
+        "weighted_loss_sum": 30.388860680474604,
+        "mean_unweighted_bce": 0.10521324755225148,
+        "soft_positive_loss_sum": 30.388861418239266,
+        "soft_negative_loss_sum": 0.0,
+        "probability_quantiles": {
+          "0": 0.0013458604012970923,
+          "0.1": 0.9882849758063639,
+          "0.5": 0.9999994177272913,
+          "0.9": 0.9999999999143774,
+          "1": 0.9999999999997118
+        }
+      }
+    ],
+    "human_groups": [
+      {
+        "group": "alloc4-38b4c667e97a5bc7",
+        "n": 357,
+        "in_sample_online_brier": 8.961005457137051e-08,
+        "in_sample_online_bce": 2.0912714387003372e-05,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-599f848fbce3f243",
+        "n": 81,
+        "in_sample_online_brier": 0.006039600309355264,
+        "in_sample_online_bce": 0.01789155127782213,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-d637bc6fd78d2e3d",
+        "n": 81,
+        "in_sample_online_brier": 0.043762584385026206,
+        "in_sample_online_bce": 0.16211897640120573,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e01bc37d837d826a",
+        "n": 162,
+        "in_sample_online_brier": 0.008099625050984867,
+        "in_sample_online_bce": 0.021598036140152845,
+        "not_out_of_fold_calibration": true
+      },
+      {
+        "group": "alloc4-e4d2f2c3047a2153",
+        "n": 81,
+        "in_sample_online_brier": 0.03759805526973111,
+        "in_sample_online_bce": 0.17234553374948114,
+        "not_out_of_fold_calibration": true
+      }
+    ],
+    "last_clipped_input_gradient_norm": 0.02163788117468357,
+    "mean_gradient_norm": 0.04797798525672355,
+    "gradient_clip_fraction": 0.003637275805844726,
+    "gates": null
+  }
+]

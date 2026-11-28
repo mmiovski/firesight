@@ -1,0 +1,1654 @@
+{
+  "manifest": {
+    "alias_pairs": [
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081774_%%2B02400.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081774_-02400.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754081774,
+        "shared_sha256": "b3ef549c0006358795499efdaef166cadc9d6e5e70446aac6aee8ccbf84c705a",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081834_%%2B02340.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081834_-02340.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754081834,
+        "shared_sha256": "345a356985d83aa90a83a7806e1f30c64d980acea2538c4a8355d773a2dcbd27",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081894_%%2B02280.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081894_-02280.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754081894,
+        "shared_sha256": "a0c6c78fdebf1aea4230689bb010f7286531f86b06c37b33bb53e6253f3235c6",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081954_%%2B02220.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081954_-02220.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754081954,
+        "shared_sha256": "20ca29ff9027ef5e2025fd75ddea9998f3df3e072b4cd7ccc01741bd20e09b4b",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082014_%%2B02160.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082014_-02160.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082014,
+        "shared_sha256": "987c74590962ded903d23420f073fe84c682786091d40ebaa172a3ec4a0deceb",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082074_%%2B02100.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082074_-02100.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082074,
+        "shared_sha256": "7913554191c27d5ab88d0787312df5f0e1fdbd22c542a4a7c10137f183b6a62c",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082133_%%2B02041.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082133_-02041.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082133,
+        "shared_sha256": "73348e89a01236cf1f2791bf328665156252d2802df6b79aa5c18d0ebb7e02fd",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082194_%%2B01980.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082194_-01980.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082194,
+        "shared_sha256": "905ca2a18b32747cc447d83d2f2473ee2b7817f0fc8dd2682554239bf958d36d",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082254_%%2B01920.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082254_-01920.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082254,
+        "shared_sha256": "996e52ee5e95ff086cbc6703c65e32ffb3edfd1442565175a2681e00ef6db191",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082314_%%2B01860.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082314_-01860.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082314,
+        "shared_sha256": "e81bcc47482e66788646ef93a916b3957ce2968621098396418571a80128d820",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082374_%%2B01800.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082374_-01800.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082374,
+        "shared_sha256": "bf3ef469375e730d93a2519e1d33ce3634ccf61864a42bde3bf1ada540aa8f7d",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082434_%%2B01740.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082434_-01740.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082434,
+        "shared_sha256": "89d29d80b310e31743297caab2bea28f571a12e6792f713b7233a70447f1ee1c",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082494_%%2B01680.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082494_-01680.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082494,
+        "shared_sha256": "b90f3ded1644818552a1f59c0d6b9d58febac590db6dfcf53d06bccc785238c9",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082554_%%2B01620.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082554_-01620.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082554,
+        "shared_sha256": "b04b857a2f7878fc93095c319a073212ca39bcb124b2f05ed33a5381c4a7042f",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082614_%%2B01560.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082614_-01560.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082614,
+        "shared_sha256": "355c71ce2ddb08643309de84a4d4636564ac9eb644a4a63b9619544d6abe795d",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082674_%%2B01500.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082674_-01500.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082674,
+        "shared_sha256": "b602c0aaddc0864514ebede20971c4e2bff43eb2831e949a9c1d3764de45dd4d",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082733_%%2B01441.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082733_-01441.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082733,
+        "shared_sha256": "c49e9774478025089541789e117abc0493df40da8c15c35df2eb20ff20c95f6d",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082793_%%2B01381.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082793_-01381.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082793,
+        "shared_sha256": "12cab258ad679e5c4605dadcfaa74b61526c7d1dfdc659b5a289579c3fc2a7c2",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082853_%%2B01321.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082853_-01321.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082853,
+        "shared_sha256": "5906180528aacfb0d78b64a2b01d7dce1ebdba22d03a432eb38d4c90f703b34d",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082913_%%2B01261.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082913_-01261.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082913,
+        "shared_sha256": "5b454be9bd76f0caf3ab3c9dc05ab9d8baf503e3b2d335aec8c0bca3b01c7660",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082973_%%2B01201.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082973_-01201.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754082973,
+        "shared_sha256": "12f3251b375fc11ee2661e2fcdeaa9c11fc9d2dacc4865cea4943028c3885adb",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083033_%%2B01141.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083033_-01141.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083033,
+        "shared_sha256": "e73b9fa4a855667a79e72e23d68295825e15947de9b129e935fe089f8e500e35",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083093_%%2B01081.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083093_-01081.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083093,
+        "shared_sha256": "e0ba88146ef715a226613e3c92e27c008af29cdaf6ffb0293b56d2f404d42911",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083154_%%2B01020.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083154_-01020.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083154,
+        "shared_sha256": "b829581c89aa004e23535a1fdf6248ddfd99d6efdf8f0088643dd24459267bbc",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083214_%%2B00960.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083214_-00960.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083214,
+        "shared_sha256": "fad3f2a2b3820e1597eaebe1bbade7944d5d9da0e83c5875170f0dcba52ef115",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083274_%%2B00900.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083274_-00900.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083274,
+        "shared_sha256": "d72b9ab7ad2a9e4940f097005a33af92fda539696f6a560e6eea5aed9ae44927",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083334_%%2B00840.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083334_-00840.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083334,
+        "shared_sha256": "4937511403c38864cba7d8bcc39d58629de1ed8ee6122ea85777f964c0e25a23",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083394_%%2B00780.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083394_-00780.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083394,
+        "shared_sha256": "502c31bf551e44124dd29474ed46a6ec7739115a65887fb398fb4e3dad2c5c72",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083454_%%2B00720.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083454_-00720.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083454,
+        "shared_sha256": "013218f6dd3d5cef969317e250e6007b9d9b49ec4495d3c7ebb0b5462c6a5e23",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083513_%%2B00661.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083513_-00661.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083513,
+        "shared_sha256": "04d8778dc4db1ed2e7ae9c4f7d85ca19034bb103bfac5ecf0dc2b7b01bb21dad",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083574_%%2B00600.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083574_-00600.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083574,
+        "shared_sha256": "d254a4e67c08731f2b5851e2f7d8c03bb9af8f22f792d1df30de6ca7301624c0",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083634_%%2B00540.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083634_-00540.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083634,
+        "shared_sha256": "6cd567dc4dc424db8bd209e3ace3c0cb17bc90598a556087e69bbd54fb00af28",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083693_%%2B00481.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083693_-00481.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083693,
+        "shared_sha256": "fceb850f20f599b2fd183b859bf7d071c2e1d6584ec0afcefc8e78f130c5f6b6",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083754_%%2B00420.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083754_-00420.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083754,
+        "shared_sha256": "28e677dbd0c157146be9d2331fdcd4414e91612f25f51529e4cf482e8f57f19a",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083813_%%2B00361.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083813_-00361.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083813,
+        "shared_sha256": "0b8abd9383f78d73dc96f4128e7d81ff3e63d90aa37bcd2504e453f6da69f76f",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083874_%%2B00300.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083874_-00300.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083874,
+        "shared_sha256": "63c1d5a7a24b59b63a8d5ea83509590b8a84f2c32bfa6041b9936ccd3d26bbc8",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083934_%%2B00240.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083934_-00240.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083934,
+        "shared_sha256": "4219371ddca6f16914a3db98b5a2d256dd569642cd5dc0e51567124761b4f5bd",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083994_%%2B00180.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083994_-00180.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754083994,
+        "shared_sha256": "137c4b6bc7314b079104bf0048a531d7692ecbeb91a80b270ca9b81c8e414758",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084054_%%2B00120.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084054_-00120.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754084054,
+        "shared_sha256": "7c7e07c31cba6e9064caf14d65a22d28199bb700f8a6074894f4707fb88b0092",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084114_%%2B00060.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084114_-00060.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754084114,
+        "shared_sha256": "9bfa4f8c4380b5b318f8f26459ab0cbdef6e796d6d2f07781fb480e2c1a896c5",
+        "smoke_label": null
+      },
+      {
+        "alias_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084173_%%2B00001.jpg",
+        "counterpart_path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084173_-00001.jpg",
+        "offset_from_visible_plume_s": null,
+        "reference_epoch_s": null,
+        "scientific_annotation_status": "unresolved_literal_filename",
+        "shared_epoch_prefix": 1754084173,
+        "shared_sha256": "827cebaa2b85c175f23be7f94aead69bce6cd23d4b8b3c0f3c0b7ecab0ebd502",
+        "smoke_label": null
+      }
+    ],
+    "annotated_capture_members": 81,
+    "archive_sha256": "ed5981043fee41cd03b1fa6f51d0b2762886c3c9606524770332a505b2e8d5b0",
+    "distinct_jpeg_content_sha256_count": 81,
+    "embedded_listing_sha256": "11b17a71fb0a36a5c0260c8f148c383ad5886344ca78be76de3fcbb5b10a045b",
+    "filename": "20250801_BernardoFire_bl-n-mobo-c.tgz",
+    "frozen_inventory_sha256": "fb1eba1c294adac6f133c706b22acf3a8090dd5edd540c844f08e7efc34f9511",
+    "identity": {
+      "bytes": 76174646,
+      "etag": "\"bdf972e65ccefd19386503d52706ac53-10\"",
+      "url": "https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/Tar/20250801_BernardoFire_bl-n-mobo-c.tgz"
+    },
+    "jpeg_member_count": 122,
+    "labels_assigned": false,
+    "listing_archive_differences": [
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081774_%%2B02400.jpg",
+        "publisher_display_name_literal": "1754081774_%2B02400.jpg",
+        "publisher_href_raw": "1754081774_%2B02400.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081834_%%2B02340.jpg",
+        "publisher_display_name_literal": "1754081834_%2B02340.jpg",
+        "publisher_href_raw": "1754081834_%2B02340.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081894_%%2B02280.jpg",
+        "publisher_display_name_literal": "1754081894_%2B02280.jpg",
+        "publisher_href_raw": "1754081894_%2B02280.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081954_%%2B02220.jpg",
+        "publisher_display_name_literal": "1754081954_%2B02220.jpg",
+        "publisher_href_raw": "1754081954_%2B02220.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082014_%%2B02160.jpg",
+        "publisher_display_name_literal": "1754082014_%2B02160.jpg",
+        "publisher_href_raw": "1754082014_%2B02160.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082074_%%2B02100.jpg",
+        "publisher_display_name_literal": "1754082074_%2B02100.jpg",
+        "publisher_href_raw": "1754082074_%2B02100.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082133_%%2B02041.jpg",
+        "publisher_display_name_literal": "1754082133_%2B02041.jpg",
+        "publisher_href_raw": "1754082133_%2B02041.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082194_%%2B01980.jpg",
+        "publisher_display_name_literal": "1754082194_%2B01980.jpg",
+        "publisher_href_raw": "1754082194_%2B01980.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082254_%%2B01920.jpg",
+        "publisher_display_name_literal": "1754082254_%2B01920.jpg",
+        "publisher_href_raw": "1754082254_%2B01920.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082314_%%2B01860.jpg",
+        "publisher_display_name_literal": "1754082314_%2B01860.jpg",
+        "publisher_href_raw": "1754082314_%2B01860.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082374_%%2B01800.jpg",
+        "publisher_display_name_literal": "1754082374_%2B01800.jpg",
+        "publisher_href_raw": "1754082374_%2B01800.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082434_%%2B01740.jpg",
+        "publisher_display_name_literal": "1754082434_%2B01740.jpg",
+        "publisher_href_raw": "1754082434_%2B01740.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082494_%%2B01680.jpg",
+        "publisher_display_name_literal": "1754082494_%2B01680.jpg",
+        "publisher_href_raw": "1754082494_%2B01680.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082554_%%2B01620.jpg",
+        "publisher_display_name_literal": "1754082554_%2B01620.jpg",
+        "publisher_href_raw": "1754082554_%2B01620.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082614_%%2B01560.jpg",
+        "publisher_display_name_literal": "1754082614_%2B01560.jpg",
+        "publisher_href_raw": "1754082614_%2B01560.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082674_%%2B01500.jpg",
+        "publisher_display_name_literal": "1754082674_%2B01500.jpg",
+        "publisher_href_raw": "1754082674_%2B01500.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082733_%%2B01441.jpg",
+        "publisher_display_name_literal": "1754082733_%2B01441.jpg",
+        "publisher_href_raw": "1754082733_%2B01441.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082793_%%2B01381.jpg",
+        "publisher_display_name_literal": "1754082793_%2B01381.jpg",
+        "publisher_href_raw": "1754082793_%2B01381.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082853_%%2B01321.jpg",
+        "publisher_display_name_literal": "1754082853_%2B01321.jpg",
+        "publisher_href_raw": "1754082853_%2B01321.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082913_%%2B01261.jpg",
+        "publisher_display_name_literal": "1754082913_%2B01261.jpg",
+        "publisher_href_raw": "1754082913_%2B01261.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082973_%%2B01201.jpg",
+        "publisher_display_name_literal": "1754082973_%2B01201.jpg",
+        "publisher_href_raw": "1754082973_%2B01201.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083033_%%2B01141.jpg",
+        "publisher_display_name_literal": "1754083033_%2B01141.jpg",
+        "publisher_href_raw": "1754083033_%2B01141.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083093_%%2B01081.jpg",
+        "publisher_display_name_literal": "1754083093_%2B01081.jpg",
+        "publisher_href_raw": "1754083093_%2B01081.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083154_%%2B01020.jpg",
+        "publisher_display_name_literal": "1754083154_%2B01020.jpg",
+        "publisher_href_raw": "1754083154_%2B01020.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083214_%%2B00960.jpg",
+        "publisher_display_name_literal": "1754083214_%2B00960.jpg",
+        "publisher_href_raw": "1754083214_%2B00960.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083274_%%2B00900.jpg",
+        "publisher_display_name_literal": "1754083274_%2B00900.jpg",
+        "publisher_href_raw": "1754083274_%2B00900.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083334_%%2B00840.jpg",
+        "publisher_display_name_literal": "1754083334_%2B00840.jpg",
+        "publisher_href_raw": "1754083334_%2B00840.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083394_%%2B00780.jpg",
+        "publisher_display_name_literal": "1754083394_%2B00780.jpg",
+        "publisher_href_raw": "1754083394_%2B00780.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083454_%%2B00720.jpg",
+        "publisher_display_name_literal": "1754083454_%2B00720.jpg",
+        "publisher_href_raw": "1754083454_%2B00720.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083513_%%2B00661.jpg",
+        "publisher_display_name_literal": "1754083513_%2B00661.jpg",
+        "publisher_href_raw": "1754083513_%2B00661.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083574_%%2B00600.jpg",
+        "publisher_display_name_literal": "1754083574_%2B00600.jpg",
+        "publisher_href_raw": "1754083574_%2B00600.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083634_%%2B00540.jpg",
+        "publisher_display_name_literal": "1754083634_%2B00540.jpg",
+        "publisher_href_raw": "1754083634_%2B00540.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083693_%%2B00481.jpg",
+        "publisher_display_name_literal": "1754083693_%2B00481.jpg",
+        "publisher_href_raw": "1754083693_%2B00481.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083754_%%2B00420.jpg",
+        "publisher_display_name_literal": "1754083754_%2B00420.jpg",
+        "publisher_href_raw": "1754083754_%2B00420.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083813_%%2B00361.jpg",
+        "publisher_display_name_literal": "1754083813_%2B00361.jpg",
+        "publisher_href_raw": "1754083813_%2B00361.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083874_%%2B00300.jpg",
+        "publisher_display_name_literal": "1754083874_%2B00300.jpg",
+        "publisher_href_raw": "1754083874_%2B00300.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083934_%%2B00240.jpg",
+        "publisher_display_name_literal": "1754083934_%2B00240.jpg",
+        "publisher_href_raw": "1754083934_%2B00240.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083994_%%2B00180.jpg",
+        "publisher_display_name_literal": "1754083994_%2B00180.jpg",
+        "publisher_href_raw": "1754083994_%2B00180.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084054_%%2B00120.jpg",
+        "publisher_display_name_literal": "1754084054_%2B00120.jpg",
+        "publisher_href_raw": "1754084054_%2B00120.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084114_%%2B00060.jpg",
+        "publisher_display_name_literal": "1754084114_%2B00060.jpg",
+        "publisher_href_raw": "1754084114_%2B00060.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      },
+      {
+        "archive_path_literal": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084173_%%2B00001.jpg",
+        "publisher_display_name_literal": "1754084173_%2B00001.jpg",
+        "publisher_href_raw": "1754084173_%2B00001.jpg%2B",
+        "relationship": "byte-identical alias only; no scientific offset reinterpretation"
+      }
+    ],
+    "malformed_alias_members": 41,
+    "member_count": 125,
+    "members": [
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 431149,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081774_%%2B02400.jpg",
+        "sha256": "b3ef549c0006358795499efdaef166cadc9d6e5e70446aac6aee8ccbf84c705a"
+      },
+      {
+        "bytes": 431149,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081774_-02400.jpg",
+        "sha256": "b3ef549c0006358795499efdaef166cadc9d6e5e70446aac6aee8ccbf84c705a"
+      },
+      {
+        "bytes": 431693,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081834_%%2B02340.jpg",
+        "sha256": "345a356985d83aa90a83a7806e1f30c64d980acea2538c4a8355d773a2dcbd27"
+      },
+      {
+        "bytes": 431693,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081834_-02340.jpg",
+        "sha256": "345a356985d83aa90a83a7806e1f30c64d980acea2538c4a8355d773a2dcbd27"
+      },
+      {
+        "bytes": 432295,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081894_%%2B02280.jpg",
+        "sha256": "a0c6c78fdebf1aea4230689bb010f7286531f86b06c37b33bb53e6253f3235c6"
+      },
+      {
+        "bytes": 432295,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081894_-02280.jpg",
+        "sha256": "a0c6c78fdebf1aea4230689bb010f7286531f86b06c37b33bb53e6253f3235c6"
+      },
+      {
+        "bytes": 432716,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081954_%%2B02220.jpg",
+        "sha256": "20ca29ff9027ef5e2025fd75ddea9998f3df3e072b4cd7ccc01741bd20e09b4b"
+      },
+      {
+        "bytes": 432716,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754081954_-02220.jpg",
+        "sha256": "20ca29ff9027ef5e2025fd75ddea9998f3df3e072b4cd7ccc01741bd20e09b4b"
+      },
+      {
+        "bytes": 432557,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082014_%%2B02160.jpg",
+        "sha256": "987c74590962ded903d23420f073fe84c682786091d40ebaa172a3ec4a0deceb"
+      },
+      {
+        "bytes": 432557,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082014_-02160.jpg",
+        "sha256": "987c74590962ded903d23420f073fe84c682786091d40ebaa172a3ec4a0deceb"
+      },
+      {
+        "bytes": 433464,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082074_%%2B02100.jpg",
+        "sha256": "7913554191c27d5ab88d0787312df5f0e1fdbd22c542a4a7c10137f183b6a62c"
+      },
+      {
+        "bytes": 433464,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082074_-02100.jpg",
+        "sha256": "7913554191c27d5ab88d0787312df5f0e1fdbd22c542a4a7c10137f183b6a62c"
+      },
+      {
+        "bytes": 433582,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082133_%%2B02041.jpg",
+        "sha256": "73348e89a01236cf1f2791bf328665156252d2802df6b79aa5c18d0ebb7e02fd"
+      },
+      {
+        "bytes": 433582,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082133_-02041.jpg",
+        "sha256": "73348e89a01236cf1f2791bf328665156252d2802df6b79aa5c18d0ebb7e02fd"
+      },
+      {
+        "bytes": 434060,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082194_%%2B01980.jpg",
+        "sha256": "905ca2a18b32747cc447d83d2f2473ee2b7817f0fc8dd2682554239bf958d36d"
+      },
+      {
+        "bytes": 434060,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082194_-01980.jpg",
+        "sha256": "905ca2a18b32747cc447d83d2f2473ee2b7817f0fc8dd2682554239bf958d36d"
+      },
+      {
+        "bytes": 434346,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082254_%%2B01920.jpg",
+        "sha256": "996e52ee5e95ff086cbc6703c65e32ffb3edfd1442565175a2681e00ef6db191"
+      },
+      {
+        "bytes": 434346,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082254_-01920.jpg",
+        "sha256": "996e52ee5e95ff086cbc6703c65e32ffb3edfd1442565175a2681e00ef6db191"
+      },
+      {
+        "bytes": 435003,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082314_%%2B01860.jpg",
+        "sha256": "e81bcc47482e66788646ef93a916b3957ce2968621098396418571a80128d820"
+      },
+      {
+        "bytes": 435003,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082314_-01860.jpg",
+        "sha256": "e81bcc47482e66788646ef93a916b3957ce2968621098396418571a80128d820"
+      },
+      {
+        "bytes": 435287,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082374_%%2B01800.jpg",
+        "sha256": "bf3ef469375e730d93a2519e1d33ce3634ccf61864a42bde3bf1ada540aa8f7d"
+      },
+      {
+        "bytes": 435287,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082374_-01800.jpg",
+        "sha256": "bf3ef469375e730d93a2519e1d33ce3634ccf61864a42bde3bf1ada540aa8f7d"
+      },
+      {
+        "bytes": 435393,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082434_%%2B01740.jpg",
+        "sha256": "89d29d80b310e31743297caab2bea28f571a12e6792f713b7233a70447f1ee1c"
+      },
+      {
+        "bytes": 435393,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082434_-01740.jpg",
+        "sha256": "89d29d80b310e31743297caab2bea28f571a12e6792f713b7233a70447f1ee1c"
+      },
+      {
+        "bytes": 435480,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082494_%%2B01680.jpg",
+        "sha256": "b90f3ded1644818552a1f59c0d6b9d58febac590db6dfcf53d06bccc785238c9"
+      },
+      {
+        "bytes": 435480,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082494_-01680.jpg",
+        "sha256": "b90f3ded1644818552a1f59c0d6b9d58febac590db6dfcf53d06bccc785238c9"
+      },
+      {
+        "bytes": 436653,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082554_%%2B01620.jpg",
+        "sha256": "b04b857a2f7878fc93095c319a073212ca39bcb124b2f05ed33a5381c4a7042f"
+      },
+      {
+        "bytes": 436653,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082554_-01620.jpg",
+        "sha256": "b04b857a2f7878fc93095c319a073212ca39bcb124b2f05ed33a5381c4a7042f"
+      },
+      {
+        "bytes": 436977,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082614_%%2B01560.jpg",
+        "sha256": "355c71ce2ddb08643309de84a4d4636564ac9eb644a4a63b9619544d6abe795d"
+      },
+      {
+        "bytes": 436977,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082614_-01560.jpg",
+        "sha256": "355c71ce2ddb08643309de84a4d4636564ac9eb644a4a63b9619544d6abe795d"
+      },
+      {
+        "bytes": 435146,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082674_%%2B01500.jpg",
+        "sha256": "b602c0aaddc0864514ebede20971c4e2bff43eb2831e949a9c1d3764de45dd4d"
+      },
+      {
+        "bytes": 435146,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082674_-01500.jpg",
+        "sha256": "b602c0aaddc0864514ebede20971c4e2bff43eb2831e949a9c1d3764de45dd4d"
+      },
+      {
+        "bytes": 437883,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082733_%%2B01441.jpg",
+        "sha256": "c49e9774478025089541789e117abc0493df40da8c15c35df2eb20ff20c95f6d"
+      },
+      {
+        "bytes": 437883,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082733_-01441.jpg",
+        "sha256": "c49e9774478025089541789e117abc0493df40da8c15c35df2eb20ff20c95f6d"
+      },
+      {
+        "bytes": 437594,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082793_%%2B01381.jpg",
+        "sha256": "12cab258ad679e5c4605dadcfaa74b61526c7d1dfdc659b5a289579c3fc2a7c2"
+      },
+      {
+        "bytes": 437594,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082793_-01381.jpg",
+        "sha256": "12cab258ad679e5c4605dadcfaa74b61526c7d1dfdc659b5a289579c3fc2a7c2"
+      },
+      {
+        "bytes": 438478,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082853_%%2B01321.jpg",
+        "sha256": "5906180528aacfb0d78b64a2b01d7dce1ebdba22d03a432eb38d4c90f703b34d"
+      },
+      {
+        "bytes": 438478,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082853_-01321.jpg",
+        "sha256": "5906180528aacfb0d78b64a2b01d7dce1ebdba22d03a432eb38d4c90f703b34d"
+      },
+      {
+        "bytes": 438474,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082913_%%2B01261.jpg",
+        "sha256": "5b454be9bd76f0caf3ab3c9dc05ab9d8baf503e3b2d335aec8c0bca3b01c7660"
+      },
+      {
+        "bytes": 438474,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082913_-01261.jpg",
+        "sha256": "5b454be9bd76f0caf3ab3c9dc05ab9d8baf503e3b2d335aec8c0bca3b01c7660"
+      },
+      {
+        "bytes": 437920,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082973_%%2B01201.jpg",
+        "sha256": "12f3251b375fc11ee2661e2fcdeaa9c11fc9d2dacc4865cea4943028c3885adb"
+      },
+      {
+        "bytes": 437920,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754082973_-01201.jpg",
+        "sha256": "12f3251b375fc11ee2661e2fcdeaa9c11fc9d2dacc4865cea4943028c3885adb"
+      },
+      {
+        "bytes": 437977,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083033_%%2B01141.jpg",
+        "sha256": "e73b9fa4a855667a79e72e23d68295825e15947de9b129e935fe089f8e500e35"
+      },
+      {
+        "bytes": 437977,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083033_-01141.jpg",
+        "sha256": "e73b9fa4a855667a79e72e23d68295825e15947de9b129e935fe089f8e500e35"
+      },
+      {
+        "bytes": 439190,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083093_%%2B01081.jpg",
+        "sha256": "e0ba88146ef715a226613e3c92e27c008af29cdaf6ffb0293b56d2f404d42911"
+      },
+      {
+        "bytes": 439190,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083093_-01081.jpg",
+        "sha256": "e0ba88146ef715a226613e3c92e27c008af29cdaf6ffb0293b56d2f404d42911"
+      },
+      {
+        "bytes": 439423,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083154_%%2B01020.jpg",
+        "sha256": "b829581c89aa004e23535a1fdf6248ddfd99d6efdf8f0088643dd24459267bbc"
+      },
+      {
+        "bytes": 439423,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083154_-01020.jpg",
+        "sha256": "b829581c89aa004e23535a1fdf6248ddfd99d6efdf8f0088643dd24459267bbc"
+      },
+      {
+        "bytes": 439633,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083214_%%2B00960.jpg",
+        "sha256": "fad3f2a2b3820e1597eaebe1bbade7944d5d9da0e83c5875170f0dcba52ef115"
+      },
+      {
+        "bytes": 439633,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083214_-00960.jpg",
+        "sha256": "fad3f2a2b3820e1597eaebe1bbade7944d5d9da0e83c5875170f0dcba52ef115"
+      },
+      {
+        "bytes": 439961,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083274_%%2B00900.jpg",
+        "sha256": "d72b9ab7ad2a9e4940f097005a33af92fda539696f6a560e6eea5aed9ae44927"
+      },
+      {
+        "bytes": 439961,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083274_-00900.jpg",
+        "sha256": "d72b9ab7ad2a9e4940f097005a33af92fda539696f6a560e6eea5aed9ae44927"
+      },
+      {
+        "bytes": 441274,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083334_%%2B00840.jpg",
+        "sha256": "4937511403c38864cba7d8bcc39d58629de1ed8ee6122ea85777f964c0e25a23"
+      },
+      {
+        "bytes": 441274,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083334_-00840.jpg",
+        "sha256": "4937511403c38864cba7d8bcc39d58629de1ed8ee6122ea85777f964c0e25a23"
+      },
+      {
+        "bytes": 441096,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083394_%%2B00780.jpg",
+        "sha256": "502c31bf551e44124dd29474ed46a6ec7739115a65887fb398fb4e3dad2c5c72"
+      },
+      {
+        "bytes": 441096,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083394_-00780.jpg",
+        "sha256": "502c31bf551e44124dd29474ed46a6ec7739115a65887fb398fb4e3dad2c5c72"
+      },
+      {
+        "bytes": 441495,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083454_%%2B00720.jpg",
+        "sha256": "013218f6dd3d5cef969317e250e6007b9d9b49ec4495d3c7ebb0b5462c6a5e23"
+      },
+      {
+        "bytes": 441495,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083454_-00720.jpg",
+        "sha256": "013218f6dd3d5cef969317e250e6007b9d9b49ec4495d3c7ebb0b5462c6a5e23"
+      },
+      {
+        "bytes": 442789,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083513_%%2B00661.jpg",
+        "sha256": "04d8778dc4db1ed2e7ae9c4f7d85ca19034bb103bfac5ecf0dc2b7b01bb21dad"
+      },
+      {
+        "bytes": 442789,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083513_-00661.jpg",
+        "sha256": "04d8778dc4db1ed2e7ae9c4f7d85ca19034bb103bfac5ecf0dc2b7b01bb21dad"
+      },
+      {
+        "bytes": 442244,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083574_%%2B00600.jpg",
+        "sha256": "d254a4e67c08731f2b5851e2f7d8c03bb9af8f22f792d1df30de6ca7301624c0"
+      },
+      {
+        "bytes": 442244,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083574_-00600.jpg",
+        "sha256": "d254a4e67c08731f2b5851e2f7d8c03bb9af8f22f792d1df30de6ca7301624c0"
+      },
+      {
+        "bytes": 442689,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083634_%%2B00540.jpg",
+        "sha256": "6cd567dc4dc424db8bd209e3ace3c0cb17bc90598a556087e69bbd54fb00af28"
+      },
+      {
+        "bytes": 442689,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083634_-00540.jpg",
+        "sha256": "6cd567dc4dc424db8bd209e3ace3c0cb17bc90598a556087e69bbd54fb00af28"
+      },
+      {
+        "bytes": 443860,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083693_%%2B00481.jpg",
+        "sha256": "fceb850f20f599b2fd183b859bf7d071c2e1d6584ec0afcefc8e78f130c5f6b6"
+      },
+      {
+        "bytes": 443860,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083693_-00481.jpg",
+        "sha256": "fceb850f20f599b2fd183b859bf7d071c2e1d6584ec0afcefc8e78f130c5f6b6"
+      },
+      {
+        "bytes": 441965,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083754_%%2B00420.jpg",
+        "sha256": "28e677dbd0c157146be9d2331fdcd4414e91612f25f51529e4cf482e8f57f19a"
+      },
+      {
+        "bytes": 441965,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083754_-00420.jpg",
+        "sha256": "28e677dbd0c157146be9d2331fdcd4414e91612f25f51529e4cf482e8f57f19a"
+      },
+      {
+        "bytes": 444432,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083813_%%2B00361.jpg",
+        "sha256": "0b8abd9383f78d73dc96f4128e7d81ff3e63d90aa37bcd2504e453f6da69f76f"
+      },
+      {
+        "bytes": 444432,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083813_-00361.jpg",
+        "sha256": "0b8abd9383f78d73dc96f4128e7d81ff3e63d90aa37bcd2504e453f6da69f76f"
+      },
+      {
+        "bytes": 443629,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083874_%%2B00300.jpg",
+        "sha256": "63c1d5a7a24b59b63a8d5ea83509590b8a84f2c32bfa6041b9936ccd3d26bbc8"
+      },
+      {
+        "bytes": 443629,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083874_-00300.jpg",
+        "sha256": "63c1d5a7a24b59b63a8d5ea83509590b8a84f2c32bfa6041b9936ccd3d26bbc8"
+      },
+      {
+        "bytes": 443547,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083934_%%2B00240.jpg",
+        "sha256": "4219371ddca6f16914a3db98b5a2d256dd569642cd5dc0e51567124761b4f5bd"
+      },
+      {
+        "bytes": 443547,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083934_-00240.jpg",
+        "sha256": "4219371ddca6f16914a3db98b5a2d256dd569642cd5dc0e51567124761b4f5bd"
+      },
+      {
+        "bytes": 443952,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083994_%%2B00180.jpg",
+        "sha256": "137c4b6bc7314b079104bf0048a531d7692ecbeb91a80b270ca9b81c8e414758"
+      },
+      {
+        "bytes": 443952,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754083994_-00180.jpg",
+        "sha256": "137c4b6bc7314b079104bf0048a531d7692ecbeb91a80b270ca9b81c8e414758"
+      },
+      {
+        "bytes": 444923,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084054_%%2B00120.jpg",
+        "sha256": "7c7e07c31cba6e9064caf14d65a22d28199bb700f8a6074894f4707fb88b0092"
+      },
+      {
+        "bytes": 444923,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084054_-00120.jpg",
+        "sha256": "7c7e07c31cba6e9064caf14d65a22d28199bb700f8a6074894f4707fb88b0092"
+      },
+      {
+        "bytes": 445284,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084114_%%2B00060.jpg",
+        "sha256": "9bfa4f8c4380b5b318f8f26459ab0cbdef6e796d6d2f07781fb480e2c1a896c5"
+      },
+      {
+        "bytes": 445284,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084114_-00060.jpg",
+        "sha256": "9bfa4f8c4380b5b318f8f26459ab0cbdef6e796d6d2f07781fb480e2c1a896c5"
+      },
+      {
+        "bytes": 445716,
+        "jpeg_role": "malformed_literal_alias",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084173_%%2B00001.jpg",
+        "sha256": "827cebaa2b85c175f23be7f94aead69bce6cd23d4b8b3c0f3c0b7ecab0ebd502"
+      },
+      {
+        "bytes": 445716,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084173_-00001.jpg",
+        "sha256": "827cebaa2b85c175f23be7f94aead69bce6cd23d4b8b3c0f3c0b7ecab0ebd502"
+      },
+      {
+        "bytes": 22200274,
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084174-BernardoFire-bl-n-mobo-c.mp4",
+        "sha256": "9865dfa64047c43e0e6f6792c58cd92372e73a2bad92100a0295eb48e41c12ce"
+      },
+      {
+        "bytes": 446126,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084234_+00060.jpg",
+        "sha256": "392cef19fce9fbe52789da119bf69c576a440722987ffeda583f1a0f7f5f9198"
+      },
+      {
+        "bytes": 446963,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084294_+00120.jpg",
+        "sha256": "d72f3e9e31d1418c96ffdf148cf02ac2028b43889dcc75c47b1f1ade911bcbe4"
+      },
+      {
+        "bytes": 446133,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084354_+00180.jpg",
+        "sha256": "20990db3ea2dd94bda998195f7c8e4307889d5c69e88d5f0cc57500b6795d113"
+      },
+      {
+        "bytes": 445833,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084414_+00240.jpg",
+        "sha256": "36b9d40e1af3454036ab59c0dae790d003effe61ecd185165c00dd84857245d7"
+      },
+      {
+        "bytes": 446296,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084473_+00299.jpg",
+        "sha256": "0e1708528af240ab1802fdaf7ad2b8cac0728c21d0569e0cf95d62b3718ae695"
+      },
+      {
+        "bytes": 447162,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084534_+00360.jpg",
+        "sha256": "82b3337ac48e83c77bbe89b5c14d8d2ac5736da32871c4b899dd8dc0831c9d1d"
+      },
+      {
+        "bytes": 448251,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084593_+00419.jpg",
+        "sha256": "487dff28f61078a78ff594913a1c8bf4284c1b6db3ec33b78f0e55362446d6d0"
+      },
+      {
+        "bytes": 448233,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084654_+00480.jpg",
+        "sha256": "dafcbb29d9a64ffba62f48ae7e2a4d234d3b5d9aa050fb79eec20bc06da21a64"
+      },
+      {
+        "bytes": 448811,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084714_+00540.jpg",
+        "sha256": "a66097cd651d08964508c2b632afa3a8986b20fcce214fbeeb1544ee729d254d"
+      },
+      {
+        "bytes": 447452,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084773_+00599.jpg",
+        "sha256": "6b57696d70417598d1b2d4abc9d8c84dbf961aa1e63d5e97c2f66ab22a498cd7"
+      },
+      {
+        "bytes": 448096,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084834_+00660.jpg",
+        "sha256": "05d50ef4fbd9fabc838ec8bddb2abab0de8eac707682e17f4ab22c30cfcb2b1b"
+      },
+      {
+        "bytes": 449078,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084893_+00719.jpg",
+        "sha256": "b38a9e2deaad8be8c8fa4af00022202c2cd6457c1cb7d0a492b9d085cacc1aad"
+      },
+      {
+        "bytes": 449478,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754084954_+00780.jpg",
+        "sha256": "0c9487a7460f57a5b0506c252848d4cea2d8872bca8adb06d5e3d157feb2bebc"
+      },
+      {
+        "bytes": 449314,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085013_+00839.jpg",
+        "sha256": "c63bac6849467a33c8280d285034db97bd38c9f82c18cd135815885ca879fca1"
+      },
+      {
+        "bytes": 450787,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085074_+00900.jpg",
+        "sha256": "f6e7b7eb8853b64398da2f17ddefc5585cbca3b21cdc98f8df78ac99cf127e8b"
+      },
+      {
+        "bytes": 450164,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085134_+00960.jpg",
+        "sha256": "434c1a2b2b3e1bcf797b883c5b6ef1347410ea1629b6b15c771a09d4075fabca"
+      },
+      {
+        "bytes": 449983,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085193_+01019.jpg",
+        "sha256": "394933f85da83730e48e531cdd7344c8fbafe0d32654c6a8e55f807813c3758e"
+      },
+      {
+        "bytes": 450620,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085253_+01079.jpg",
+        "sha256": "ea4f939924095cf96ec4ab2093076a04cb1442642d2ffa93a1c14982a156e165"
+      },
+      {
+        "bytes": 451402,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085313_+01139.jpg",
+        "sha256": "7df7f5b73a2516f9a0c09e9bcdad4a52575a24d42e284f1402d992457eab3f4f"
+      },
+      {
+        "bytes": 450311,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085373_+01199.jpg",
+        "sha256": "22a1e4249c7ca0e6f7c9d156420e86cc5a0184e5473ae4ba84262e531d4841f8"
+      },
+      {
+        "bytes": 452691,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085433_+01259.jpg",
+        "sha256": "f44b571cab4d1cee1d330f35fbc3ae1891b4caaec6399f95258f53a7b65e82c1"
+      },
+      {
+        "bytes": 452933,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085493_+01319.jpg",
+        "sha256": "12a90202a4902ec7c9bdb506cd2fd171baae218d59cb0e612a403a1ac92b846d"
+      },
+      {
+        "bytes": 451938,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085554_+01380.jpg",
+        "sha256": "61190a56c5574ed3a39b11fa7ac69169409f0667ddec44ec1bcbc6512d287e31"
+      },
+      {
+        "bytes": 452559,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085614_+01440.jpg",
+        "sha256": "5072fd57962fe095b67b0e6da8fcf39a398edba8687c9c453d45bc5914e2f66f"
+      },
+      {
+        "bytes": 453583,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085673_+01499.jpg",
+        "sha256": "4d49438772e18934ec2cc1bb52a21be4a306e4b82a179171d0fd8edbe02427a5"
+      },
+      {
+        "bytes": 454456,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085734_+01560.jpg",
+        "sha256": "1acc679e68d688faff4c6940d1303f2a85045dbbab0786dbb1b32fef903b41d1"
+      },
+      {
+        "bytes": 455653,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085793_+01619.jpg",
+        "sha256": "2e4200c9eaac26d5c693a1de3dc41b2fafd265ddb23018cc1ab098f2989588a5"
+      },
+      {
+        "bytes": 456704,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085853_+01679.jpg",
+        "sha256": "0d07928f337b9b79106823a89600457f097451916b05e6e3d62638f871cb1f12"
+      },
+      {
+        "bytes": 456060,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085913_+01739.jpg",
+        "sha256": "5dea6f83309ef51628c27a85fd0a4a0b919ba605cd5f1c2da0177e0efbc8fe5f"
+      },
+      {
+        "bytes": 454687,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754085973_+01799.jpg",
+        "sha256": "7d5a0422a146aef2eb234082958aa4a05ee231d6a8882ac9d3eae521edb765bf"
+      },
+      {
+        "bytes": 455025,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086034_+01860.jpg",
+        "sha256": "db0886d2d1abae0ef0197d86ba44afc20ad7859401d8da947c70c0bfd58f9aa7"
+      },
+      {
+        "bytes": 455773,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086093_+01919.jpg",
+        "sha256": "2444df09e250fc7afaa270b9acfbde7abeb98f576bef8356b4d8faae17dab9ce"
+      },
+      {
+        "bytes": 456222,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086153_+01979.jpg",
+        "sha256": "d8ffea8b9f4ad7874e0f805fcb0687b859e15dc92b858613cba06970fde9aa90"
+      },
+      {
+        "bytes": 456935,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086213_+02039.jpg",
+        "sha256": "1dd772f918e52bb745e7a9c0161893cf765baf179b90777192235c456ee2ce61"
+      },
+      {
+        "bytes": 457802,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086273_+02099.jpg",
+        "sha256": "9b75a61497fac74009e854b2c431d3c6164d1ebc4a09343326a96736fa3de099"
+      },
+      {
+        "bytes": 455633,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086334_+02160.jpg",
+        "sha256": "90d1868577e99c7c08f70c0150fbe5b92d4adfa208990c80f88c4f9f7b3d3ba3"
+      },
+      {
+        "bytes": 456689,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086394_+02220.jpg",
+        "sha256": "cb2b58cfe19634316478c830ed0cf2aaf8df9b47079733f36b714b359250b01f"
+      },
+      {
+        "bytes": 456891,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086454_+02280.jpg",
+        "sha256": "b0552c092581b0e1e400340ddfa78a45245ae24be8c56f3cd000600a02f1dc4b"
+      },
+      {
+        "bytes": 457849,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086514_+02340.jpg",
+        "sha256": "a9b33a407134a4cfbc5ad4198f570a6e3436b95671365c5eae1f72b2cd139565"
+      },
+      {
+        "bytes": 457831,
+        "jpeg_role": "annotated_capture",
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/1754086573_+02399.jpg",
+        "sha256": "7e3a0e034af0e133dfd2ef766b9fb949c324fbeb69127ee8a5bdaa3519b10244"
+      },
+      {
+        "bytes": 5211,
+        "kind": "file",
+        "path": "Data/HPWREN-FIgLib/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/index.html",
+        "sha256": "11b17a71fb0a36a5c0260c8f148c383ad5886344ca78be76de3fcbb5b10a045b"
+      }
+    ],
+    "object_id": "2ddc006983e4420c2101f77d",
+    "original_eligibility_sha256": "f549917819a0c9be9909f24843b19472a5ece83ab13dd5da3cdd5bd97cbd550e",
+    "policy_id": "figlib-bernardo-literal-aliases-v1",
+    "policy_scope": "Raw preservation only; literal names and bytes unchanged. Malformed alias offsets/references unresolved. No eligibility elevation, deduplication, image decoding or training authorization.",
+    "publisher_listing_sha256": "c42df5fbf05a5bb7a2ed5ff9cccb598f8f1219eeb9273b64942ffcf4ab766457",
+    "schema_version": 1,
+    "scientific_quarantine": "bernardo_literal_alias_offsets_unresolved",
+    "sequence_id": "20250801_BernardoFire_bl-n-mobo-c",
+    "source_last_modified": "Sat, 02 Aug 2025 00:21:08 GMT",
+    "supported_annotated_filename_sha256": "ce53a5ed042657580a95a8a98a52f4c404bddedce928e9f353eac7852a59eff8",
+    "supported_capture_epochs_sha256": "a1b15c7d0b5da32baee555f0a1ecaf982886fc3e72ccb13ad59afc48b614821d"
+  },
+  "original_record": {
+    "checkpoint_bytes": 76174646,
+    "checkpoint_sha256": "ed5981043fee41cd03b1fa6f51d0b2762886c3c9606524770332a505b2e8d5b0",
+    "eligibility": {
+      "20250801_BernardoFire_bl-n-mobo-c": {
+        "benchmark_usable": false,
+        "candidate_review_pool": true,
+        "current_recommendation": "preserved_provisional_include",
+        "frame_labels_automatically_assigned": false,
+        "incident_identity_verified": false,
+        "listed_jpeg_count": 40,
+        "original_group_id": "fg1-5e5e96f1210e6701",
+        "original_member_metadata": {
+          "camera_id": "bl-n-mobo-c",
+          "date_token": "20250801",
+          "fire_name_token": "BernardoFire",
+          "in_main_index": true,
+          "listed_jpeg_count": 40,
+          "prior_sequence_quality_notes": [],
+          "recording_year": 2025,
+          "reference_epochs_s": [
+            1754084174
+          ],
+          "reference_evidence": "full_sequence_filename_offsets",
+          "sequence_id": "20250801_BernardoFire_bl-n-mobo-c",
+          "sequence_url": "https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/20250801_BernardoFire_bl-n-mobo-c/index.html",
+          "unresolved_name_hint": null
+        },
+        "prior_effective_candidate_inclusion": true,
+        "prior_eligibility": "provisional_include",
+        "provisional_event_key": "fg1-5e5e96f1210e6701",
+        "sequence_id": "20250801_BernardoFire_bl-n-mobo-c",
+        "split_guard_id": "ir1-5e5e96f1210e6701",
+        "timing_hold": false
+      }
+    },
+    "errors": [
+      {
+        "message": "JPEG count differs from frozen listing",
+        "type": "IntegrityFailure",
+        "utc": "2026-11-11T00:32:30.904766+00:00"
+      }
+    ],
+    "expected_epochs_sha256": "93f8fb07d8ef6fa365c0ef557b77dde2dd8420f8d8f82e0a31f400a811530025",
+    "expected_filename_sha256": "2e921d3b4ba8683ea5fadee13303be293f208e7fad586ef003747848c6444738",
+    "expected_jpegs": 40,
+    "filename": "20250801_BernardoFire_bl-n-mobo-c.tgz",
+    "identity": {
+      "bytes": 76174646,
+      "etag": "\"bdf972e65ccefd19386503d52706ac53-10\"",
+      "url": "https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/Tar/20250801_BernardoFire_bl-n-mobo-c.tgz"
+    },
+    "listing_html_sha256": "c42df5fbf05a5bb7a2ed5ff9cccb598f8f1219eeb9273b64942ffcf4ab766457",
+    "object_id": "2ddc006983e4420c2101f77d",
+    "phase": "staging_failure",
+    "requests": [
+      {
+        "bytes_observed": 33554432,
+        "complete": true,
+        "elapsed_s": 1.9333706719335169,
+        "end": 33554431,
+        "http_status": 206,
+        "start": 0,
+        "started_utc": "2026-11-11T00:32:24.915837+00:00"
+      },
+      {
+        "bytes_observed": 33554432,
+        "complete": true,
+        "elapsed_s": 1.1142652528360486,
+        "end": 67108863,
+        "http_status": 206,
+        "start": 33554432,
+        "started_utc": "2026-11-11T00:32:27.427891+00:00"
+      },
+      {
+        "bytes_observed": 9065782,
+        "complete": true,
+        "elapsed_s": 0.5199389369226992,
+        "end": 76174645,
+        "http_status": 206,
+        "start": 67108864,
+        "started_utc": "2026-11-11T00:32:29.284775+00:00"
+      }
+    ],
+    "sequence_ids": [
+      "20250801_BernardoFire_bl-n-mobo-c"
+    ],
+    "source_last_modified": "Sat, 02 Aug 2025 00:21:08 GMT",
+    "status": "quarantined"
+  }
+}

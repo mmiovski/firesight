@@ -1,0 +1,42 @@
+version: automatic-binary-labeling-v1
+parent_dataset: multimodal/v1
+scope:
+  decoded_figlib: 41669
+  undecodable_zero_byte_members: 1
+  human_observations: 1668
+  followup_reviews_are_revisions_not_additional_observations: true
+labeler:
+  backbone: frozen_dinov2_vitl14
+  binary_head: regularized_logistic_one_logit
+  classes:
+  - no_visible_smoke
+  - smoke_present
+  uncertain_human_loss: excluded
+  calibration: leave_one_training_component_out_platt
+  l2_grid:
+  - 0.0001
+  - 0.001
+  - 0.01
+  - 0.1
+  feature_support: fifth_percentile_leave_training_component_out_cosine_similarity
+selective_labels:
+  threshold_source: held_out_validation_precision_recall
+  target_precision: 0.95
+  minimum_selected_validation_frames: 20
+  minimum_validation_components: 2
+  minimum_wilson95_precision_lower: 0.8
+  temporal_consistency: flag_isolated_flips_without_relabeling
+  pseudo_label_weight: 0.25
+  test_labels_used_for_selection: false
+  minimum_class_confidence_floors:
+    no_visible_smoke: 0.9
+    smoke_present: 0.8
+  policy_version: validation-selective-class-floors-v2
+training:
+  ablation_order:
+  - image
+  - image_lora
+  - temporal_lora
+  - full_lora_gate
+  config_root: configs/ablations/approved_four
+  full_runs_authorized: false

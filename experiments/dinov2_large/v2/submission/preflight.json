@@ -1,0 +1,125 @@
+{
+  "status": "PASSED",
+  "dataset": {
+    "files": 17,
+    "samples": 42416,
+    "native_images_verified": 0,
+    "passed": true
+  },
+  "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+  "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+  "model_files": [
+    {
+      "name": "dinov2-source.zip",
+      "sha256": "04276715cddb29d45d05bff3a6fc132224dc27749b279ac98ad2ce4620e20d48",
+      "bytes": 3001681
+    },
+    {
+      "name": "dinov2_vitl14_pretrain.pth",
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428",
+      "bytes": 1217586395
+    }
+  ],
+  "native_checks": [
+    {
+      "image_key": "bl-n-mobo-c_20260815_Q4_630:1786815190.jpg",
+      "sha256": "857746248bbd2b7e837123f0f7dd3e6c2e55cb3abb27225a7069e938347c580a"
+    },
+    {
+      "image_key": "45e2c8b0e71dd7c4004288a2:20160718_FIRE_mg-s-iqeye/1468870098_-02400.jpg",
+      "sha256": "e2161d5021ad2f855b4efa3fdd364131ac7d43e5681c6779ddfd2a219ef2bb91"
+    },
+    {
+      "image_key": "9c5ac8813cdd8d0df07132f3:20160604_FIRE_rm-n-mobo-c/1465063380_-02220.jpg",
+      "sha256": "190656e10f6a010f8f285d57a9cda904f01a8515eb43b9fb0933f41122fad70d"
+    },
+    {
+      "image_key": "hpwren-task8b:candidate_negative/bl-n-mobo-c/20260915/1789488190.jpg",
+      "sha256": "0cc7dbdfe600159d93b945f9b322aa868b06f4935744aabcf7c12eb0272c6c19"
+    },
+    {
+      "image_key": "afe8679ec5d1cc091def6b33:20160711_FIRE_ml-n-mobo-c/1468263671_-02400.jpg",
+      "sha256": "71232f5e0a34f093197f3a32b480b5d5e53acab5c998d0c2519f1f89978614a3"
+    },
+    {
+      "image_key": "2ddce694840d3ab9a03b41ef:20180611_fallbrook_rm-w-mobo-c/1528755006_-02400.jpg",
+      "sha256": "90bf29dd331668b44d3794818fe3992069ae6b6b1cbc7a74ddeb6f62160f5396"
+    }
+  ],
+  "arms": [
+    {
+      "arm": "A",
+      "training_samples": 15945,
+      "human_samples": 762,
+      "pseudo_samples": 15183,
+      "v1_weight_sum": 2927.9315159190446,
+      "attenuated_weight_sum": 2927.9315159190446,
+      "objective_normalizer": 1.0,
+      "effective_weight_sum": 2927.9315159190446,
+      "human_raw_weights_unchanged": true,
+      "targets_unchanged": true,
+      "all_pseudo_rows_retained": true,
+      "human_effective_mass_fraction": 0.2602519887699002,
+      "soft_positive_fraction": 0.21469948898277147
+    },
+    {
+      "arm": "B",
+      "training_samples": 15945,
+      "human_samples": 762,
+      "pseudo_samples": 15183,
+      "v1_weight_sum": 2927.9315159190446,
+      "attenuated_weight_sum": 1844.9657579595223,
+      "objective_normalizer": 1.5869842046051037,
+      "effective_weight_sum": 2927.9315159190446,
+      "human_raw_weights_unchanged": true,
+      "targets_unchanged": true,
+      "all_pseudo_rows_retained": true,
+      "human_effective_mass_fraction": 0.4130157953948964,
+      "soft_positive_fraction": 0.21968575751262134
+    }
+  ],
+  "cache_copies": [
+    {
+      "arm": "A",
+      "partition": "train",
+      "source": "/work/hdd/bidb/mmiovski/firesight/experiments/two_split_frozen_v1/representation_cache/40d3f213c9e2daf8f9d8b1b45ea617aaf57fc346399986349da8afc3050ab6ba",
+      "destination": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache/40d3f213c9e2daf8f9d8b1b45ea617aaf57fc346399986349da8afc3050ab6ba",
+      "bytes": 65439316,
+      "source_unmodified": true,
+      "official_unsupervised_features_only": true
+    },
+    {
+      "arm": "B",
+      "partition": "train",
+      "source": "/work/hdd/bidb/mmiovski/firesight/experiments/two_split_frozen_v1/representation_cache/40d3f213c9e2daf8f9d8b1b45ea617aaf57fc346399986349da8afc3050ab6ba",
+      "destination": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache/40d3f213c9e2daf8f9d8b1b45ea617aaf57fc346399986349da8afc3050ab6ba",
+      "bytes": 65439316,
+      "source_unmodified": true,
+      "official_unsupervised_features_only": true
+    },
+    {
+      "arm": "A",
+      "partition": "test",
+      "source": "/work/hdd/bidb/mmiovski/firesight/experiments/two_split_frozen_v1/representation_cache/a111bb8cfbdc4cab345aba3ec9762275c661afd21bdd4e6c272866d34d07ab59",
+      "destination": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache/a111bb8cfbdc4cab345aba3ec9762275c661afd21bdd4e6c272866d34d07ab59",
+      "bytes": 32537546,
+      "source_unmodified": true,
+      "official_unsupervised_features_only": true
+    },
+    {
+      "arm": "B",
+      "partition": "test",
+      "source": "/work/hdd/bidb/mmiovski/firesight/experiments/two_split_frozen_v1/representation_cache/a111bb8cfbdc4cab345aba3ec9762275c661afd21bdd4e6c272866d34d07ab59",
+      "destination": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache/a111bb8cfbdc4cab345aba3ec9762275c661afd21bdd4e6c272866d34d07ab59",
+      "bytes": 32537546,
+      "source_unmodified": true,
+      "official_unsupervised_features_only": true
+    }
+  ],
+  "storage": {
+    "free_bytes": 1355565793280,
+    "required_headroom_bytes": 8589934592
+  },
+  "seconds": 30.688756942749023,
+  "jobs_submitted": false
+}

@@ -1,0 +1,15 @@
+{
+  "arm": "B",
+  "training_samples": 15945,
+  "human_samples": 762,
+  "pseudo_samples": 15183,
+  "v1_weight_sum": 2927.9315159190446,
+  "attenuated_weight_sum": 1844.9657579595223,
+  "objective_normalizer": 1.5869842046051037,
+  "effective_weight_sum": 2927.9315159190446,
+  "human_raw_weights_unchanged": true,
+  "targets_unchanged": true,
+  "all_pseudo_rows_retained": true,
+  "human_effective_mass_fraction": 0.4130157953948964,
+  "soft_positive_fraction": 0.21968575751262134
+}

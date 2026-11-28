@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "arm": "B",
+  "test_n": 7928,
+  "human_n": 667,
+  "pseudo_n": 7261,
+  "models": [
+    "image",
+    "image_lora",
+    "temporal_lora",
+    "full_lora_gate"
+  ],
+  "calibration": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE",
+  "threshold": 0.5,
+  "test_selection": false,
+  "training": false
+}

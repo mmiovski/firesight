@@ -1,0 +1,10 @@
+{
+  "status": "PASSED",
+  "training_commit": "ee1504d0cc38569fa437773e320482efb649af47",
+  "release_manifest_matches_original_mac_submission": true,
+  "archived_release_source_files_verified": 187,
+  "v1_original_payloads_unchanged": 143,
+  "local_official_backbone_and_source_zip_sha256_verified": true,
+  "ten_submission_scripts_and_dependency_receipts_verified": true,
+  "source_dataset_or_models_modified": false
+}

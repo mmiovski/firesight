@@ -93,3 +93,6 @@ coverage.xml
 
 # Publish all explicitly selected Large-study provenance logs
 !/experiments/dinov2_large/v1/**/*.log
+
+# Published Large v2 experiment provenance logs
+!/experiments/dinov2_large/v2/**/*.log

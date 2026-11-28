@@ -1,0 +1,27 @@
+{
+  "mac_full_archive": {
+    "path": "/Users/mmiovski/Downloads/firesight/artifacts/experiments/dinov2_large/v2_ee1504d_20261128",
+    "files": 533,
+    "logical_bytes": 3197124677,
+    "unique_inode_bytes": 3086708605,
+    "allocated_bytes": 3098099712
+  },
+  "new_publication_before_this_storage_receipt": {
+    "files": 340,
+    "logical_bytes": 38364184,
+    "unique_inode_bytes": 38364184,
+    "allocated_bytes": 39596032
+  },
+  "delta": [
+    {
+      "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118",
+      "allocated_bytes_from_du_kib": 1537658880
+    },
+    {
+      "path": "/projects/bidb/mmiovski/firesight/manifests/exports/dinov2_large/v2_ee1504d_20261128",
+      "allocated_bytes_from_du_kib": 1479249920
+    }
+  ],
+  "storage_scope": "Measured after export; public count excludes this receipt and final regenerated checksums; nothing deleted",
+  "free_mac_bytes": 32078143488
+}

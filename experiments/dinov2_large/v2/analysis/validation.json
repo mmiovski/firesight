@@ -1,0 +1,1311 @@
+{
+  "status": "PASSED",
+  "training_commit": "ee1504d0cc38569fa437773e320482efb649af47",
+  "transfer": {
+    "status": "PASSED",
+    "files": 528,
+    "bytes": 1746847816,
+    "all_sha256_verified": true
+  },
+  "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+  "all_original_scores_reproduced": true,
+  "arm_design_identical_except_declared_weighting_and_owned_paths": true,
+  "human_n": 667,
+  "pseudo_n": 7261,
+  "combined_n": 7928,
+  "training_n": 15945,
+  "jobs_completed_zero_exit": 10,
+  "gpu_hours_elapsed_one_gpu_per_job": 6.914166666666667,
+  "calibration": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE",
+  "new_training_or_threshold_fitting": false,
+  "arms": {
+    "A": {
+      "status": "PASSED",
+      "validation_scope": "original/epoch checkpoints",
+      "metrics_reproduced": true,
+      "checkpoint_and_prediction_bindings_verified": true,
+      "histories": {
+        "image": {
+          "epochs": 20,
+          "epoch_seconds": 747.7559726589825,
+          "first_loss": 0.07496748978145444,
+          "final_loss": 0.0658670663635769
+        },
+        "image_lora": {
+          "epochs": 20,
+          "epoch_seconds": 8577.238851221278,
+          "first_loss": 0.07037910686993559,
+          "final_loss": 0.06589469220605254
+        },
+        "temporal_lora": {
+          "epochs": 20,
+          "epoch_seconds": 882.3974566801917,
+          "first_loss": 0.06647078801225878,
+          "final_loss": 0.06523236712804194
+        },
+        "full_lora_gate": {
+          "epochs": 20,
+          "epoch_seconds": 985.2394037907943,
+          "first_loss": 0.06551741142786666,
+          "final_loss": 0.06473748694122948
+        }
+      },
+      "configs": {
+        "image": {
+          "mode": "image",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "classification_head_only",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": null,
+          "fusion": null,
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [
+            "vision"
+          ],
+          "trainable_parts": [
+            "head"
+          ],
+          "use_frozen_cache": true,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "A",
+            "pseudo_multiplier": 1.0,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        },
+        "image_lora": {
+          "mode": "image_lora",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "LoRA_qkv_and_classification_head",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": null,
+          "fusion": null,
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [],
+          "trainable_parts": [
+            "backbone_lora",
+            "head"
+          ],
+          "use_frozen_cache": false,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "A",
+            "pseudo_multiplier": 1.0,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        },
+        "temporal_lora": {
+          "mode": "temporal_lora",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "temporal_encoder_and_new_head_only",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": {
+            "mode": "image_lora",
+            "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/image_lora/final.pt",
+            "epochs": 20,
+            "representations": [
+              "backbone_lora"
+            ],
+            "jointly_finetune_transferred": false
+          },
+          "fusion": null,
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [
+            "vision"
+          ],
+          "trainable_parts": [
+            "time_gru",
+            "head"
+          ],
+          "use_frozen_cache": true,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "A",
+            "pseudo_multiplier": 1.0,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        },
+        "full_lora_gate": {
+          "mode": "full_lora_gate",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "weather_geographic_fusion_and_new_head_only",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": {
+            "mode": "temporal_lora",
+            "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/temporal_lora/final.pt",
+            "epochs": 20,
+            "representations": [
+              "backbone_lora",
+              "time_gru"
+            ],
+            "jointly_finetune_transferred": false
+          },
+          "fusion": "concatenate_then_gate",
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [
+            "vision",
+            "temporal"
+          ],
+          "trainable_parts": [
+            "weather_gru",
+            "geo_encoder",
+            "fusion_gate",
+            "head"
+          ],
+          "use_frozen_cache": true,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "A",
+            "pseudo_multiplier": 1.0,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        }
+      },
+      "results": {
+        "image": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "image",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "image",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "classification_head_only",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": null,
+              "fusion": null,
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [
+                "vision"
+              ],
+              "trainable_parts": [
+                "head"
+              ],
+              "use_frozen_cache": true,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "A",
+                "pseudo_multiplier": 1.0,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": null
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/image/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": {
+            "vision": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache/40d3f213c9e2daf8f9d8b1b45ea617aaf57fc346399986349da8afc3050ab6ba",
+            "partition": "train",
+            "cached_vision_rows": 15945
+          },
+          "supervision": {
+            "arm": "A",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 2927.9315159190446,
+            "objective_normalizer": 1.0,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.2602519887699002,
+            "soft_positive_fraction": 0.21469948898277147
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/image/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 747.911169558065,
+            "peak_cuda_allocated_bytes": 1237467648,
+            "device": "NVIDIA A40",
+            "SLURM_JOB_ID": "24139747"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        },
+        "image_lora": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "image_lora",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "image_lora",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "LoRA_qkv_and_classification_head",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": null,
+              "fusion": null,
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [],
+              "trainable_parts": [
+                "backbone_lora",
+                "head"
+              ],
+              "use_frozen_cache": false,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "A",
+                "pseudo_multiplier": 1.0,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": null
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/image_lora/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": null,
+          "supervision": {
+            "arm": "A",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 2927.9315159190446,
+            "objective_normalizer": 1.0,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.2602519887699002,
+            "soft_positive_fraction": 0.21469948898277147
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/image_lora/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 8578.351961328182,
+            "peak_cuda_allocated_bytes": 2210864640,
+            "device": "NVIDIA A100-SXM4-40GB",
+            "SLURM_JOB_ID": "24139748"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        },
+        "temporal_lora": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "temporal_lora",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "temporal_lora",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "temporal_encoder_and_new_head_only",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": {
+                "mode": "image_lora",
+                "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/image_lora/final.pt",
+                "epochs": 20,
+                "representations": [
+                  "backbone_lora"
+                ],
+                "jointly_finetune_transferred": false
+              },
+              "fusion": null,
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [
+                "vision"
+              ],
+              "trainable_parts": [
+                "time_gru",
+                "head"
+              ],
+              "use_frozen_cache": true,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "A",
+                "pseudo_multiplier": 1.0,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": "a55f7c9f83abf601890ca8dbeb9ed1f2aaf9eaa8578c8024bf5fa72744215631"
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/temporal_lora/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": {
+            "vision": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache/79b04be50667265e92d9175960f07ea7d28cc6b0aea4571cbe87cbf7d4a9682b",
+            "partition": "train",
+            "cached_vision_rows": 16636
+          },
+          "supervision": {
+            "arm": "A",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 2927.9315159190446,
+            "objective_normalizer": 1.0,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.2602519887699002,
+            "soft_positive_fraction": 0.21469948898277147
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/temporal_lora/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 883.1028227580246,
+            "peak_cuda_allocated_bytes": 1256406528,
+            "device": "NVIDIA A100-SXM4-40GB",
+            "SLURM_JOB_ID": "24139749"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        },
+        "full_lora_gate": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "full_lora_gate",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "full_lora_gate",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "weather_geographic_fusion_and_new_head_only",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": {
+                "mode": "temporal_lora",
+                "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/temporal_lora/final.pt",
+                "epochs": 20,
+                "representations": [
+                  "backbone_lora",
+                  "time_gru"
+                ],
+                "jointly_finetune_transferred": false
+              },
+              "fusion": "concatenate_then_gate",
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [
+                "vision",
+                "temporal"
+              ],
+              "trainable_parts": [
+                "weather_gru",
+                "geo_encoder",
+                "fusion_gate",
+                "head"
+              ],
+              "use_frozen_cache": true,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "A",
+                "pseudo_multiplier": 1.0,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": "7f6de132ecd750aad7b43626638a2485ca19798b0eba99a5845095b181150b1f"
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/full_lora_gate/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": {
+            "vision": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache/79b04be50667265e92d9175960f07ea7d28cc6b0aea4571cbe87cbf7d4a9682b",
+            "partition": "train",
+            "cached_vision_rows": 16636,
+            "temporal": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/representation_cache/36d7576f2aa8fd7d95d028ff9d98550b5dbd2b28ec001bfecaa5c266600ab1d1",
+            "cached_temporal_rows": 15945
+          },
+          "supervision": {
+            "arm": "A",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 2927.9315159190446,
+            "objective_normalizer": 1.0,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.2602519887699002,
+            "soft_positive_fraction": 0.21469948898277147
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_a_control/full_lora_gate/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 985.3600265248679,
+            "peak_cuda_allocated_bytes": 1249801728,
+            "device": "NVIDIA A100-SXM4-40GB",
+            "SLURM_JOB_ID": "24139750"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        }
+      }
+    },
+    "B": {
+      "status": "PASSED",
+      "validation_scope": "original/epoch checkpoints",
+      "metrics_reproduced": true,
+      "checkpoint_and_prediction_bindings_verified": true,
+      "histories": {
+        "image": {
+          "epochs": 20,
+          "epoch_seconds": 748.0800597413909,
+          "first_loss": 0.06833898178371947,
+          "final_loss": 0.053835178292464744
+        },
+        "image_lora": {
+          "epochs": 20,
+          "epoch_seconds": 8013.228726068279,
+          "first_loss": 0.06159329903081146,
+          "final_loss": 0.05256493114005672
+        },
+        "temporal_lora": {
+          "epochs": 20,
+          "epoch_seconds": 882.2977581867017,
+          "first_loss": 0.05103065001395115,
+          "final_loss": 0.050591333837662934
+        },
+        "full_lora_gate": {
+          "epochs": 20,
+          "epoch_seconds": 964.346667440841,
+          "first_loss": 0.0509611446731441,
+          "final_loss": 0.05056660547355923
+        }
+      },
+      "configs": {
+        "image": {
+          "mode": "image",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "classification_head_only",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": null,
+          "fusion": null,
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [
+            "vision"
+          ],
+          "trainable_parts": [
+            "head"
+          ],
+          "use_frozen_cache": true,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "B",
+            "pseudo_multiplier": 0.5,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        },
+        "image_lora": {
+          "mode": "image_lora",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "LoRA_qkv_and_classification_head",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": null,
+          "fusion": null,
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [],
+          "trainable_parts": [
+            "backbone_lora",
+            "head"
+          ],
+          "use_frozen_cache": false,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "B",
+            "pseudo_multiplier": 0.5,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        },
+        "temporal_lora": {
+          "mode": "temporal_lora",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "temporal_encoder_and_new_head_only",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": {
+            "mode": "image_lora",
+            "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/image_lora/final.pt",
+            "epochs": 20,
+            "representations": [
+              "backbone_lora"
+            ],
+            "jointly_finetune_transferred": false
+          },
+          "fusion": null,
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [
+            "vision"
+          ],
+          "trainable_parts": [
+            "time_gru",
+            "head"
+          ],
+          "use_frozen_cache": true,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "B",
+            "pseudo_multiplier": 0.5,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        },
+        "full_lora_gate": {
+          "mode": "full_lora_gate",
+          "schedule_type": "fixed_no_validation",
+          "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+          "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+          "cohort": "two_split",
+          "backbone": "dinov2_vitl14",
+          "backbone_trainable": false,
+          "trainable_adaptation": "weather_geographic_fusion_and_new_head_only",
+          "lora_rank": 8,
+          "lora_alpha": 16,
+          "epochs": 20,
+          "batch_size": 2,
+          "workers": 4,
+          "learning_rate": 0.0003,
+          "lora_learning_rate": 0.0001,
+          "weight_decay": 0.01,
+          "gradient_clip": 1.0,
+          "seed": 20261113,
+          "validation_phase": false,
+          "early_stopping": false,
+          "checkpoint_selection": "final_fixed_epoch",
+          "decision_threshold": 0.5,
+          "loss": "binary_soft_target_confidence_weighted_batch_mean",
+          "pos_weight": 1.0,
+          "full_runs_authorized": false,
+          "initialize_from": {
+            "mode": "temporal_lora",
+            "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/temporal_lora/final.pt",
+            "epochs": 20,
+            "representations": [
+              "backbone_lora",
+              "time_gru"
+            ],
+            "jointly_finetune_transferred": false
+          },
+          "fusion": "concatenate_then_gate",
+          "stage_policy": "frozen_staged_v1",
+          "frozen_representations": [
+            "vision",
+            "temporal"
+          ],
+          "trainable_parts": [
+            "weather_gru",
+            "geo_encoder",
+            "fusion_gate",
+            "head"
+          ],
+          "use_frozen_cache": true,
+          "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+          "cache_batch_size": 16,
+          "controlled_supervision": {
+            "version": "large-v2-controlled-supervision-v1",
+            "arm": "B",
+            "pseudo_multiplier": 0.5,
+            "normalization": "preserve_v1_weight_sum",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+            "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+            "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+          }
+        }
+      },
+      "results": {
+        "image": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "image",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "image",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "classification_head_only",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": null,
+              "fusion": null,
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [
+                "vision"
+              ],
+              "trainable_parts": [
+                "head"
+              ],
+              "use_frozen_cache": true,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "B",
+                "pseudo_multiplier": 0.5,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": null
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/image/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": {
+            "vision": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache/40d3f213c9e2daf8f9d8b1b45ea617aaf57fc346399986349da8afc3050ab6ba",
+            "partition": "train",
+            "cached_vision_rows": 15945
+          },
+          "supervision": {
+            "arm": "B",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 1844.9657579595223,
+            "objective_normalizer": 1.5869842046051037,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.4130157953948964,
+            "soft_positive_fraction": 0.21968575751262134
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/image/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 748.3442476978526,
+            "peak_cuda_allocated_bytes": 1237467648,
+            "device": "NVIDIA A40",
+            "SLURM_JOB_ID": "24139752"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        },
+        "image_lora": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "image_lora",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "image_lora",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "LoRA_qkv_and_classification_head",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": null,
+              "fusion": null,
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [],
+              "trainable_parts": [
+                "backbone_lora",
+                "head"
+              ],
+              "use_frozen_cache": false,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "B",
+                "pseudo_multiplier": 0.5,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": null
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/image_lora/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": null,
+          "supervision": {
+            "arm": "B",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 1844.9657579595223,
+            "objective_normalizer": 1.5869842046051037,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.4130157953948964,
+            "soft_positive_fraction": 0.21968575751262134
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/image_lora/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 8013.936335532926,
+            "peak_cuda_allocated_bytes": 2210864640,
+            "device": "NVIDIA A100-SXM4-40GB",
+            "SLURM_JOB_ID": "24139753"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        },
+        "temporal_lora": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "temporal_lora",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "temporal_lora",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "temporal_encoder_and_new_head_only",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": {
+                "mode": "image_lora",
+                "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/image_lora/final.pt",
+                "epochs": 20,
+                "representations": [
+                  "backbone_lora"
+                ],
+                "jointly_finetune_transferred": false
+              },
+              "fusion": null,
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [
+                "vision"
+              ],
+              "trainable_parts": [
+                "time_gru",
+                "head"
+              ],
+              "use_frozen_cache": true,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "B",
+                "pseudo_multiplier": 0.5,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": "b60dbf96f7f9ee66930eb25d5e1bca0c6f0b555287eec12bfd3cd41238889550"
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/temporal_lora/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": {
+            "vision": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache/38f50a2a38f99bbd791205ca241abc27a3592e2ab1dcab97ddb1c9475e6d2d0f",
+            "partition": "train",
+            "cached_vision_rows": 16636
+          },
+          "supervision": {
+            "arm": "B",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 1844.9657579595223,
+            "objective_normalizer": 1.5869842046051037,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.4130157953948964,
+            "soft_positive_fraction": 0.21968575751262134
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/temporal_lora/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 882.5201376229525,
+            "peak_cuda_allocated_bytes": 1256406528,
+            "device": "NVIDIA A100-SXM4-40GB",
+            "SLURM_JOB_ID": "24139754"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        },
+        "full_lora_gate": {
+          "status": "COMPLETE",
+          "fixed_epochs": 20,
+          "training_samples": 15945,
+          "optimizer_steps": 159460,
+          "binding": {
+            "mode": "full_lora_gate",
+            "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+            "model_spec_sha256": "11e07900840bf2b4e0ae4647ec51b0e9690665b11dd0cab63c2a07151ef22b4f",
+            "config": {
+              "mode": "full_lora_gate",
+              "schedule_type": "fixed_no_validation",
+              "dataset_root": "/work/hdd/bidb/mmiovski/firesight/processed/multimodal/v4_two_split",
+              "model_root": "/work/hdd/bidb/mmiovski/firesight/models/dinov2-task9",
+              "cohort": "two_split",
+              "backbone": "dinov2_vitl14",
+              "backbone_trainable": false,
+              "trainable_adaptation": "weather_geographic_fusion_and_new_head_only",
+              "lora_rank": 8,
+              "lora_alpha": 16,
+              "epochs": 20,
+              "batch_size": 2,
+              "workers": 4,
+              "learning_rate": 0.0003,
+              "lora_learning_rate": 0.0001,
+              "weight_decay": 0.01,
+              "gradient_clip": 1.0,
+              "seed": 20261113,
+              "validation_phase": false,
+              "early_stopping": false,
+              "checkpoint_selection": "final_fixed_epoch",
+              "decision_threshold": 0.5,
+              "loss": "binary_soft_target_confidence_weighted_batch_mean",
+              "pos_weight": 1.0,
+              "full_runs_authorized": false,
+              "initialize_from": {
+                "mode": "temporal_lora",
+                "path": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/temporal_lora/final.pt",
+                "epochs": 20,
+                "representations": [
+                  "backbone_lora",
+                  "time_gru"
+                ],
+                "jointly_finetune_transferred": false
+              },
+              "fusion": "concatenate_then_gate",
+              "stage_policy": "frozen_staged_v1",
+              "frozen_representations": [
+                "vision",
+                "temporal"
+              ],
+              "trainable_parts": [
+                "weather_gru",
+                "geo_encoder",
+                "fusion_gate",
+                "head"
+              ],
+              "use_frozen_cache": true,
+              "feature_cache_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache",
+              "cache_batch_size": 16,
+              "controlled_supervision": {
+                "version": "large-v2-controlled-supervision-v1",
+                "arm": "B",
+                "pseudo_multiplier": 0.5,
+                "normalization": "preserve_v1_weight_sum",
+                "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+                "arm_root": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half",
+                "calibration_policy_path": "/projects/bidb/mmiovski/firesight/manifests/training/dinov2_large_v2_supervision_20261118/calibration_policy.json",
+                "calibration_policy_sha256": "b8f770c20eb4cb38ed8cce81a4c28f851d746652a957040aca13cb6855b054fa"
+              }
+            },
+            "parent_checkpoint_sha256": "6be805149919aae963e318417636cea159abc3a0275911bfbb72991b89e621d2"
+          },
+          "final_checkpoint": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/full_lora_gate/final.pt",
+          "no_validation_or_test_selection": true,
+          "actual_training_executed": true,
+          "frozen_representations_unchanged": true,
+          "feature_cache": {
+            "vision": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache/38f50a2a38f99bbd791205ca241abc27a3592e2ab1dcab97ddb1c9475e6d2d0f",
+            "partition": "train",
+            "cached_vision_rows": 16636,
+            "temporal": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/representation_cache/e128acadb78c9f01fd0812d34510bfd36aa0f69a505b8c2bf757c7dc4af377c0",
+            "cached_temporal_rows": 15945
+          },
+          "supervision": {
+            "arm": "B",
+            "training_samples": 15945,
+            "human_samples": 762,
+            "pseudo_samples": 15183,
+            "v1_weight_sum": 2927.9315159190446,
+            "attenuated_weight_sum": 1844.9657579595223,
+            "objective_normalizer": 1.5869842046051037,
+            "effective_weight_sum": 2927.9315159190446,
+            "human_raw_weights_unchanged": true,
+            "targets_unchanged": true,
+            "all_pseudo_rows_retained": true,
+            "human_effective_mass_fraction": 0.4130157953948964,
+            "soft_positive_fraction": 0.21968575751262134
+          },
+          "training_diagnostics": "/work/hdd/bidb/mmiovski/firesight/experiments/dinov2_large_v2_supervision_20261118/arm_b_weak_half/full_lora_gate/training_diagnostics.json",
+          "resource_measurements": {
+            "seconds_training_loop_this_attempt": 965.4167247479782,
+            "peak_cuda_allocated_bytes": 1249801728,
+            "device": "NVIDIA A100-SXM4-40GB",
+            "SLURM_JOB_ID": "24139755"
+          },
+          "calibration_status": "UNAVAILABLE_UPSTREAM_TEACHER_EXPOSURE"
+        }
+      }
+    }
+  }
+}

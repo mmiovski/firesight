@@ -1,0 +1,44 @@
+{
+  "current_human_test_n": 667,
+  "partitions": {
+    "teacher_train_image_keys": {
+      "n": 965,
+      "current_human_test_exact_image_overlap": 0,
+      "current_human_test_component_overlap": [],
+      "current_all_test_component_member_overlap_n": 203,
+      "student_partitions": {
+        "excluded": 203,
+        "train": 762
+      }
+    },
+    "validation_image_keys": {
+      "n": 421,
+      "current_human_test_exact_image_overlap": 397,
+      "current_human_test_component_overlap": [
+        "alloc4-40c8a89350e54540",
+        "alloc4-6b4d7313542724ef",
+        "alloc4-e977f28216c3b18c"
+      ],
+      "current_all_test_component_member_overlap_n": 421,
+      "student_partitions": {
+        "test": 397,
+        "unused": 24
+      }
+    },
+    "test_image_keys": {
+      "n": 282,
+      "current_human_test_exact_image_overlap": 270,
+      "current_human_test_component_overlap": [
+        "alloc4-27dd71d73a8c469a",
+        "alloc4-7e883a5a21b7255d",
+        "alloc4-c565ce28f6b01af0"
+      ],
+      "current_all_test_component_member_overlap_n": 282,
+      "student_partitions": {
+        "test": 270,
+        "unused": 12
+      }
+    }
+  },
+  "test_used_for_selection": false
+}

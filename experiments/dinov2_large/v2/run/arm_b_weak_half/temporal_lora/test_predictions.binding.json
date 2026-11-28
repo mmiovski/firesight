@@ -1,0 +1,10 @@
+{
+  "checkpoint_sha256": "6be805149919aae963e318417636cea159abc3a0275911bfbb72991b89e621d2",
+  "checkpoint_kind": "fixed_schedule_final",
+  "epochs_completed": 20,
+  "mode": "temporal_lora",
+  "dataset_sha256": "80bb0df38a52850885ef0d379f4b04a963757d41a407db857e35786da7d9d202",
+  "prediction_sha256": "43ea36bb8be2d1edeca21a21c6115550bdc866772346d368b8ba5fd66eac2cee",
+  "decision_threshold": 0.5,
+  "no_test_selection": true
+}

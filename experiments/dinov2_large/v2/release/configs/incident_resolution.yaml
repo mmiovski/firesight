@@ -1,0 +1,682 @@
+schema_version: 1
+scope: All 237 Task 2.5 hold_uncertain sequences; frozen inputs retained.
+policy:
+  temporal_search_lookback_days: 7
+  temporal_search_after_days: 1
+  time_only_match_can_confirm_identity: false
+  missing_record_or_thermal_detection_is_negative: false
+  source_onsets_overwritten: false
+  splits_created: false
+  max_additional_download_bytes: 100000000
+image_selection:
+  20160604_FIRE_rm-n-mobo-c:
+  - -120
+  - 0
+  - 300
+  20160604_FIRE_smer-tcs3-mobo-c:
+  - -120
+  - 0
+  - 300
+  20160619_FIRE_lp-e-iqeye:
+  - -120
+  - 0
+  - 300
+  20160619_FIRE_om-e-mobo-c:
+  - -120
+  - 0
+  - 300
+  20160619_FIRE_pi-s-mobo-c:
+  - -120
+  - 0
+  - 300
+  20160711_FIRE_ml-n-mobo-c:
+  - -120
+  - 0
+  - 300
+  20160718_FIRE_lp-n-iqeye:
+  - -120
+  - 0
+  - 300
+  20160718_FIRE_mg-s-iqeye:
+  - -120
+  - 0
+  - 300
+  20160718_FIRE_mw-e-mobo-c:
+  - -120
+  - 0
+  - 300
+  20171207_FIRE_bh-n-mobo-c:
+  - 0
+  - 300
+  20171207_FIRE_bh-w-mobo-c:
+  - 0
+  - 300
+  20171207_FIRE_smer-tcs8-mobo-c:
+  - 0
+  - 300
+  20180706_FIRE_sm-n-mobo-c:
+  - 0
+  - 300
+  20180706_FIRE_wc-e-mobo-c:
+  - 0
+  - 300
+  20180706_West_lp-n-mobo-c:
+  - 0
+  20190610_FIRE_bh-w-mobo-c:
+  - 0
+  - 300
+  20190610_Pauma_bh-w-mobo-c:
+  - 0
+  - 300
+  20190610_Pauma_bh-w-mobo-m:
+  - 0
+  20190716_FIRE_bl-s-mobo-c:
+  - 0
+  - 300
+  20190716_Meadowfire_hp-n-mobo-c:
+  - 0
+  20190728_Dehesa_lp-n-mobo:
+  - 0
+  20190728_FIRE_om-n-mobo-c:
+  - 0
+  - 300
+  20190813_FIRE_69bravo-e-mobo-c:
+  - 0
+  - 300
+  20190813_Topanga_69bravo-n-mobo:
+  - 0
+  20190814_Border_lp-s-mobo:
+  - 0
+  20190814_FIRE_om-e-mobo-c:
+  - 0
+  - 300
+  20190829_FIRE_bl-n-mobo-c:
+  - 0
+  - 300
+  20190924_FIRE_hp-s-mobo-c:
+  - 0
+  - 300
+  20190924_FIRE_lp-n-mobo-c:
+  - 0
+  - 300
+  20191005_FIRE_hp-s-mobo-c:
+  - 0
+  - 300
+  20191006_FIRE_om-n-mobo-c:
+  - 0
+  - 300
+  20200521_FIRE_om-s-mobo-c:
+  - 0
+  - 300
+  20200727_Border11Fire_lp-s-mobo-c:
+  - 0
+  20200727_Border11Fire_lp-s-mobo-m:
+  - 0
+  20200727_Border11Fire_om-e-mobo-c:
+  - 0
+  20200727_Border11Fire_om-e-mobo-m:
+  - 0
+  20200930_DeLuzFire_rm-w-mobo-c:
+  - 0
+  20200930_inMexico_lp-s-mobo-c:
+  - 0
+  - 300
+  20200930_inMexico_om-e-mobo-c:
+  - 0
+  - 300
+  20201013_FIRE_cp-s-mobo-c:
+  - 0
+  - 300
+  20201205_typical-range-fire_sclm-e-mobo-c:
+  - 0
+  - 300
+  20220302-Jimfire-0921-stgo-e-mobo-c:
+  - -120
+  - 0
+  - 300
+  20220302-Jimfire-0921-stgo-s-mobo-c:
+  - -120
+  - 0
+  - 300
+  20220302-Jimfire-1101-stgo-e-mobo-c:
+  - -120
+  - 0
+  - 300
+  20220302-Jimfire-1101-stgo-s-mobo-c:
+  - -120
+  - 0
+  - 300
+  20231027.145511-FIRE-bh-s-mobo-c:
+  - 0
+  - 300
+  20240201.062350-FIRE-ml-w-mobo-c:
+  - 0
+  - 300
+  20241108_GardenFire_rm-s-mobo-c:
+  - -600
+  - 0
+  - 600
+  20241108_ResortFire_bm-n-mobo-c:
+  - 0
+  - 300
+  20241108_ResortFire_hp-e-mobo-c:
+  - 0
+  - 300
+  20241108_ResortFire_mg-n-mobo-c:
+  - 0
+  - 300
+  20241108_ResortFire_rm-s-mobo-c:
+  - -600
+  - 0
+  - 600
+  20250101_Fire_69bravo-e-mobo-c:
+  - 0
+  - 300
+  20250823_Clubfire_starr-n-mobo-c:
+  - -120
+  - 0
+  - 360
+  - 600
+  20250823_Clubfire_starr-n-mobo-m:
+  - -120
+  - 0
+  - 360
+  - 600
+  20250823_Clubfire_stgo-s-mobo-c:
+  - 0
+  20250823_Clubfire_stgo-s-mobo-m:
+  - 0
+  20250101_Fire_dwpgm-s-mobo-c:
+  - 0
+  - 300
+  20190716_FIRE_mg-n-mobo-c:
+  - 0
+  - 300
+  20190716_FIRE_so-w-mobo-c:
+  - 0
+  - 300
+sequence_decisions:
+  20160604_FIRE_rm-n-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160604-temecula
+    record_ids:
+    - nifc:26243
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Temecula is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160604_FIRE_smer-tcs3-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20160604_FIRE_smer-tcs3-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160604-temecula
+    record_ids:
+    - nifc:26243
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Temecula is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160604_FIRE_rm-n-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20160619_FIRE_lp-e-iqeye:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160619-border3
+    record_ids:
+    - nifc:181153
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Border3 is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160619_FIRE_om-e-mobo-c
+    - 20160619_FIRE_pi-s-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20160619_FIRE_om-e-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160619-border3
+    record_ids:
+    - nifc:181153
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Border3 is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160619_FIRE_lp-e-iqeye
+    - 20160619_FIRE_pi-s-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20160619_FIRE_pi-s-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160619-border3
+    record_ids:
+    - nifc:181153
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Border3 is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160619_FIRE_lp-e-iqeye
+    - 20160619_FIRE_om-e-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20160711_FIRE_ml-n-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids:
+    - nifc:33820
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Publisher boxes and plume-like evolution; SHELTER (nifc:33820) is only a temporal hypothesis, 949 s after
+      reference.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20160718_FIRE_lp-n-iqeye:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160718-feather
+    record_ids:
+    - nifc:124984
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Feather is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160718_FIRE_mg-s-iqeye
+    - 20160718_FIRE_mw-e-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20160718_FIRE_mg-s-iqeye:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160718-feather
+    record_ids:
+    - nifc:124984
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Feather is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160718_FIRE_lp-n-iqeye
+    - 20160718_FIRE_mw-e-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20160718_FIRE_mw-e-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: candidate-20160718-feather
+    record_ids:
+    - nifc:124984
+    evidence_basis:
+    - publisher_bbox_annotations
+    - coherent_multiview_reference_times
+    - official_WF_record
+    notes: Feather is an inferred incident candidate. Publisher boxes support smoke review, not a certified incident
+      assignment. Other statewide candidates remain available.
+    related_sequence_ids:
+    - 20160718_FIRE_mg-s-iqeye
+    - 20160718_FIRE_lp-n-iqeye
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20171207_FIRE_bh-w-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids:
+    - nifc:46151
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Distant smoke-like column. Lilac 5 is a temporal hypothesis; other December 7 sequences occur much later,
+      so do not merge the whole date.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20180706_FIRE_sm-n-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-a533a48154f4d7b9
+    record_ids:
+    - nifc:234011
+    evidence_basis:
+    - named_FIgLib_view_candidate_relationship
+    - representative_image_review
+    notes: Named West view plus near-contemporaneous smoke-like imagery. PENDLETON COMPLEX is another nearby operational
+      record; association is provisional, not closest-record assignment.
+    related_sequence_ids:
+    - 20180706_West_lp-n-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20180706_FIRE_wc-e-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-a533a48154f4d7b9
+    record_ids:
+    - nifc:234011
+    evidence_basis:
+    - named_FIgLib_view_candidate_relationship
+    - representative_image_review
+    notes: Named West view and close reference times support a candidate link; view attribution still requires independent
+      review.
+    related_sequence_ids:
+    - 20180706_West_lp-n-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20190610_FIRE_bh-w-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-8161b953e78e50bb
+    record_ids:
+    - nifc:29580
+    evidence_basis:
+    - named_FIgLib_view_candidate_relationship
+    - representative_image_review
+    notes: 80 shared capture epochs; two inspected pairs show the same view/scene with JPEG reencoding. References
+      differ 16 s. CAL FIRE webpage start 14:25 versus NIFC 13:23 Pacific remains a source conflict; no clock correction.
+    related_sequence_ids:
+    - 20190610_Pauma_bh-w-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20190716_FIRE_bl-s-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-3545e0e705fed4d8
+    record_ids:
+    - nifc:5906
+    evidence_basis:
+    - named_FIgLib_view_candidate_relationship
+    - representative_image_review
+    notes: Named Meadow view is 212 s away. Visible distant smoke-like column and public MEADOW record support a
+      candidate. OR supporting MEADOW has a different operational identifier; do not count it as another physical
+      fire.
+    related_sequence_ids:
+    - 20190716_Meadowfire_hp-n-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20190716_FIRE_mg-n-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids:
+    - nifc:5906
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Smoke-like plume develops; MEADOW is a possible ongoing incident, but imagery does not establish origin/identity.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20190716_FIRE_so-w-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids:
+    - nifc:43713
+    - nifc:5906
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Growing plume-like feature near ridgeline; HALL and ongoing MEADOW compete. Do not assign by nearest
+      time.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20190728_FIRE_om-n-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-31446aa7541d7365
+    record_ids:
+    - nifc:66750
+    evidence_basis:
+    - named_FIgLib_view_candidate_relationship
+    - representative_image_review
+    notes: Named Dehesa view, nearby references and a smoke-like column support a candidate; identity remains inferred.
+    related_sequence_ids:
+    - 20190728_Dehesa_lp-n-mobo
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20190813_FIRE_69bravo-e-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-044938ed9616a4b8
+    record_ids: []
+    evidence_basis:
+    - named_FIgLib_view_candidate_relationship
+    - representative_image_review
+    notes: Two views at the same publisher camera site, 58 s apart, one named Topanga. Public temporal candidates
+      do not independently verify this view. Treat as candidate wildfire footage only.
+    related_sequence_ids:
+    - 20190813_Topanga_69bravo-n-mobo
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20190814_FIRE_om-e-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-df1fd86b0dca57e5
+    record_ids: []
+    evidence_basis:
+    - named_FIgLib_view_candidate_relationship
+    - representative_image_review
+    notes: Named Border view is 208 s away; distant smoke-like change is plausible. Border is an ambiguous reused
+      name; public records do not uniquely identify this view.
+    related_sequence_ids:
+    - 20190814_Border_lp-s-mobo
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20190829_FIRE_bl-n-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids: []
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Dark smoke-like column near a developed area; wildfire versus structure/other fuel cannot be determined
+      from this sample.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20190924_FIRE_lp-n-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids:
+    - nifc:226462
+    - nifc:23907
+    - nifc:47064
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Small smoke-like feature in later frame; DEHESA/DEHESA 11 are competing operational records, RECHE 2
+      active nearby in time.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20191006_FIRE_om-n-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids:
+    - nifc:25594
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Plume-like change between samples; GREEN 3 is a temporal candidate, not a verified camera assignment.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20200521_FIRE_om-s-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids: []
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Visible developing column; southern/cross-border origin not established from viewing direction.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20200930_inMexico_lp-s-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids: []
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Distant plume/haze; origin and incident identity remain unresolved. Do not reassign to De Luz by time.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20200930_inMexico_om-e-mobo-c:
+    status: visually_plausible_smoke_unresolved_identity
+    candidate_event_key: null
+    record_ids: []
+    evidence_basis:
+    - representative_image_review_not_frame_adjudication
+    notes: Distant plume-like feature; Mexico directory name and coincident De Luz do not establish a shared incident.
+    related_sequence_ids: []
+    incident_identity_verified: false
+    association_confidence: low
+    automatic_frame_labels_permitted: false
+  20250101_Fire_69bravo-e-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-70db2e9d2f5ffd52
+    record_ids:
+    - nifc:430154
+    - nifc:438340
+    evidence_basis:
+    - DOJ_documented_investigative_Lachman_Palisades_holdover_account
+    - two_view_references_near_0012_Pacific
+    notes: Probable Lachman candidate; individual camera assignment unverified. Night lighting/clouds preclude an
+      adjudicated smoke label. DOJ describes investigative findings/allegations, not an independently verified sequence
+      link. Guard with January 7 Palisades.
+    related_sequence_ids:
+    - 20250107_PalisadesFire_69bravo-e-mobo-c
+    - 20250107_PalisadesFire_dwpgm-s-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+  20250101_Fire_dwpgm-s-mobo-c:
+    status: probable_wildfire_candidate
+    candidate_event_key: fg1-70db2e9d2f5ffd52
+    record_ids:
+    - nifc:430154
+    - nifc:438340
+    evidence_basis:
+    - DOJ_documented_investigative_Lachman_Palisades_holdover_account
+    - two_view_references_near_0012_Pacific
+    notes: Probable Lachman candidate; individual camera assignment unverified. Night lighting/clouds preclude an
+      adjudicated smoke label. DOJ describes investigative findings/allegations, not an independently verified sequence
+      link. Guard with January 7 Palisades.
+    related_sequence_ids:
+    - 20250107_PalisadesFire_69bravo-e-mobo-c
+    - 20250107_PalisadesFire_dwpgm-s-mobo-c
+    incident_identity_verified: false
+    association_confidence: provisional
+    automatic_frame_labels_permitted: false
+anomaly_decisions:
+  garden_resort:
+    sequence_hold:
+    - 20241108_ResortFire_rm-s-mobo-c
+    record_ids:
+    - nifc:423268
+    - nifc:423312
+    notes: Garden and Resort 2 are separate records. Orphan Resort RM-s has 81 identical listed filenames to Garden;
+      three inspected image pairs are byte identical. Hold only orphan alias, retain other Resort views.
+  border11:
+    restore_candidate_prefix: 20200727_Border11Fire
+    record_ids:
+    - nifc:268649
+    notes: NIFC discovery July 27 20:26:26 Pacific matches July 28 UTC references within 48-81 s. FRAP shares IRWIN.
+      CAL FIRE webpage July 28 07:49 AM remains conflicting; preserve both.
+  jim:
+    sequence_hold_prefix: 20220302-Jimfire-0921
+    record_ids:
+    - nifc:126810
+    notes: Headers, filenames and EXIF support actual 09:21 and 11:01 clips, about 100 min apart. Hold two early
+      clips; retain later candidate event. No two-hour clock correction.
+  club:
+    prefix: 20250823_Clubfire
+    record_ids:
+    - nifc:492341
+    - nifc:494911
+    notes: STARR onsets differ 360 s. Same captures have byte-identical annotation variants; keep original offsets,
+      deduplicate verified capture pairs, hold onset-dependent evaluation. Two operating records have different
+      IRWIN IDs; FRAP matches the second, not proof of two physical fires.
+  overlay2016:
+    sequence_id: 20160619_FIRE_lp-e-iqeye
+    quarantine_filename: 1466359453_+00000.jpg
+    notes: Zero frame header 10:41:43 Pacific conflicts with filename 11:04:13 by -1350 s. Neighbors -120/+240 match
+      11:02:13/11:08:13. Hypothetical corrected epoch 1466358103 is not applied. Hold this frame for timing/label
+      use; retain rest of event and publisher box provenance.
+camera_mapping_evidence:
+- legacy_site_token: sp
+  historical_site_name: Santiago Peak
+  current_site_token_candidate: stgo
+  source_url: https://www.hpwren.ucsd.edu/news/20180812/
+  source_file: sources/hpwren_santiago_2018.html
+  verified_fact: 2018 HPWREN article explicitly identifies Santiago Peak and /cameras/SP.html.
+  scope: historical site-name correspondence only
+  historical_camera_coordinates_verified: false
+  hardware_and_viewpoint_continuity_verified: false
+status_definitions:
+  confirmed_wildfire_association: Independent evidence specifically connects the imagery to a wildfire; no new uncertain
+    sequence reaches this threshold.
+  probable_wildfire_candidate: Corroborated candidate eligibility; incident assignment and per-frame smoke labels
+    remain provisional.
+  visually_plausible_smoke_unresolved_identity: Smoke-like imagery; wildfire eligibility and identity both await
+    review.
+  confirmed_non_target_incident: Positive evidence of non-target incident type; never implies smoke-negative frames.
+  unresolved_or_conflicting_evidence: Insufficient evidence, competing matches, or timing/type conflicts; retain
+    for review.
+external_sources:
+  doj_lachman: https://www.justice.gov/usao-cdca/pr/florida-man-arrested-federal-criminal-complaint-alleging-he-maliciously-started-what
+  pauma_calfire: https://www.fire.ca.gov/incidents/2019/6/10/pauma-fire
+  border_calfire: https://www.fire.ca.gov/incidents/2016/6/19/border-fire
+  border11_calfire: https://www.fire.ca.gov/incidents/2020/7/28/border-11-fire
+  hpwren_labels: https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/Miscellaneous/Labels/HPWREN-BB/CSV/index.html
+  firms_archive: https://firms.modaps.eosdis.nasa.gov/download/
+  nifc_metadata: https://www.arcgis.com/home/item.html?id=b4402f7887ca4ea9a6189443f220ef28
+  frap_metadata: https://gis.data.ca.gov/maps/5e45da46469243adb490da1cf665aeb6/about
+  conafor: https://www.conafor.gob.mx/transparencia/t-fincendios.html
+negative_review:
+  verified_negative_camera_hours: 0
+  prior_pilot_modified: false
+  additional_recent_samples_needed_now: false
+  recommendation: First independently adjudicate the 72-frame pilot and Henderson view relevance. Obtain historical
+    camera-day inventory/availability and matched non-event intervals for retrospective testing; recent samples
+    alone cannot establish 2016-2025 false-alarm exposure. No request sent.
+  non_target_smoke_is_negative: false
+weather_status: Synoptic application and extended-history request submitted; approval and credentials pending. No
+  reapplication or API request.
+external_source_review:
+  review_date: '2026-11-04'
+  method: Official public pages read via browser search; URLs and observations preserved. Bulk incident attributes
+    pinned separately.
+  pauma: CAL FIRE page shows June 10 2019 14:25; NIFC shows 13:23 Pacific. Publisher same-scene alias evidence is
+    distinct from this unresolved reporting-time disagreement.
+  lachman: DOJ October 8 2025 release describes affidavit investigative determination of January 1 00:12 Lachman
+    fire continuing as January 7 Palisades. Camera assignment remains inferred. No claim about criminal guilt.
+  FIRMS: Historical archive access may require Earthdata account/email, and no thermal data were acquired. Missing
+    detection cannot reject an incident; clouds, canopy, small/cool fires and sampling times can hide detections.
+  regional_coverage: CONAFOR public national summaries considered but not individual-camera linkage. CA-only public
+    record collection cannot resolve Mexican origins.

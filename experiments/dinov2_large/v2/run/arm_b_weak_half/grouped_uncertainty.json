@@ -1,0 +1,133 @@
+{
+  "method": "Exact 1024 ordered stratified component resamples, 4 positive-containing + 2 absence-only groups; percentile 95% descriptive intervals",
+  "resamples": 1024,
+  "groups": [
+    "alloc4-27dd71d73a8c469a",
+    "alloc4-40c8a89350e54540",
+    "alloc4-6b4d7313542724ef",
+    "alloc4-7e883a5a21b7255d",
+    "alloc4-c565ce28f6b01af0",
+    "alloc4-e977f28216c3b18c"
+  ],
+  "human_positive_groups": 4,
+  "human_absence_only_groups": 2,
+  "not_confirmatory_population_intervals": true,
+  "models": {
+    "image": {
+      "f1": {
+        "lower": 0.29411764705882354,
+        "upper": 0.9172413793103448
+      },
+      "recall": {
+        "lower": 0.1724137931034483,
+        "upper": 0.8471337579617835
+      },
+      "accuracy": {
+        "lower": 0.8230088495575221,
+        "upper": 0.9657291411248076
+      },
+      "auroc": {
+        "lower": 0.7778352849841496,
+        "upper": 0.9875433928534308
+      }
+    },
+    "image_lora": {
+      "f1": {
+        "lower": 0.1891891891891892,
+        "upper": 0.8540145985401459
+      },
+      "recall": {
+        "lower": 0.1044776119402985,
+        "upper": 0.7452229299363057
+      },
+      "accuracy": {
+        "lower": 0.7939508506616257,
+        "upper": 0.94981884057971
+      },
+      "auroc": {
+        "lower": 0.8170480928689884,
+        "upper": 0.9933116348939519
+      }
+    },
+    "temporal_lora": {
+      "f1": {
+        "lower": 0.17687074829931973,
+        "upper": 0.8581818181818182
+      },
+      "recall": {
+        "lower": 0.09701492537313433,
+        "upper": 0.7515923566878981
+      },
+      "accuracy": {
+        "lower": 0.7939508506616257,
+        "upper": 0.9492527173913041
+      },
+      "auroc": {
+        "lower": 0.7716509548470626,
+        "upper": 0.9924013549391193
+      }
+    },
+    "full_lora_gate": {
+      "f1": {
+        "lower": 0.16455696202531644,
+        "upper": 0.8581818181818182
+      },
+      "recall": {
+        "lower": 0.0896551724137931,
+        "upper": 0.7515923566878981
+      },
+      "accuracy": {
+        "lower": 0.7920604914933838,
+        "upper": 0.9481382104917312
+      },
+      "auroc": {
+        "lower": 0.778711158763554,
+        "upper": 0.991668955415179
+      }
+    }
+  },
+  "paired_differences": {
+    "image__to__image_lora": {
+      "f1": {
+        "lower": -0.27043544690603516,
+        "upper": -0.012226512226512276
+      },
+      "recall": {
+        "lower": -0.2698412698412699,
+        "upper": -0.01315789473684209
+      },
+      "auroc": {
+        "lower": -0.013396564535163247,
+        "upper": 0.09321300996427906
+      }
+    },
+    "image_lora__to__temporal_lora": {
+      "f1": {
+        "lower": -0.02175438596491225,
+        "upper": 0.019972640218878235
+      },
+      "recall": {
+        "lower": -0.025423728813559365,
+        "upper": 0.019867549668874163
+      },
+      "auroc": {
+        "lower": -0.03699005609382977,
+        "upper": 0.0012945280940138693
+      }
+    },
+    "temporal_lora__to__full_lora_gate": {
+      "f1": {
+        "lower": -0.025193515408208023,
+        "upper": 0.0
+      },
+      "recall": {
+        "lower": -0.026086956521739146,
+        "upper": 0.0
+      },
+      "auroc": {
+        "lower": -0.0007547169811321641,
+        "upper": 0.006951980466630481
+      }
+    }
+  }
+}
