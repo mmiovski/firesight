@@ -110,6 +110,6 @@ A proposed student calibrator was not fitted. All current human training anchors
 
 ## Methodological Limitations
 
-The 667 human test observations come from one human reviewer and only six leakage components, four containing smoke. The cohort was previously examined, and 397 observations had served teacher development while 270 had served its historical test. None of these 667 images or their components directly entered teacher fitting, but the set is not a fresh confirmatory benchmark.
+The 667 human test observations come from the human reviewers and only six leakage components, four containing smoke. The cohort was previously examined, and 397 observations had served teacher development while 270 had served its historical test. None of these 667 images or their components directly entered teacher fitting, but the set is not a fresh confirmatory benchmark.
 
 Pseudo-reference scores measure teacher agreement. Current-site proxies, partially missing environmental data, low-resolution inputs, scientific holds, and single-seed training constrain interpretation. Image-level smoke absence does not support false alarms per independently certified camera-hour, and sparse onset evidence does not support a reliable corpus-wide detection-delay claim.
