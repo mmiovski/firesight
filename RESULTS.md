@@ -155,4 +155,4 @@ The study demonstrates that supervision quality and event-specific failure matte
 
 ## Limitations
 
-The human cohort has one human annotation source and only six correlated components. It is previously examined, with shared cameras across partitions. Pseudo references are not ground truth. Historical camera locations, missing modalities, image resolution, and source anomalies constrain the multimodal comparison. No independent fire-free camera-hours or reliable corpus-wide onset references support operational false-alarm or detection-delay claims.
+The human cohort has a two human annotation source and only six correlated components. It is previously examined, with shared cameras across partitions. Pseudo references are not ground truth. Historical camera locations, missing modalities, image resolution, and source anomalies constrain the multimodal comparison. No independent fire-free camera-hours or reliable corpus-wide onset references support operational false-alarm or detection-delay claims.
