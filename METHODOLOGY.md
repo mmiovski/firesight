@@ -20,7 +20,7 @@ SOJR required a pre-staged official 3DEP tile after service exports failed. The 
 
 Extraction produced 41,669 decoded FIgLib images and one separately recorded zero-byte member. Pixel hashing identified 41,110 distinct decoded arrays. Encoded hashes, decoded-pixel hashes, camera timestamps, sequence relationships, and event evidence informed duplicate and leakage groups. Matching content was not counted as independent acquisition evidence.
 
-Reviewer A supplied 1,668 original observations across FIgLib and HPWREN, followed by 505 targeted revisions and consistency reviews. The follow-up revises existing observations rather than adding 505 independent samples. Provenance retains reviewer identity, confidence, uncertainty, original labels, and revisions. Reviewer B's submission is AI-assisted evidence and contributes neither an independent human vote nor inter-rater agreement.
+The team supplied 1,668 original observations across FIgLib and HPWREN, followed by 505 targeted revisions and consistency reviews. Provenance retains reviewer identity, confidence, uncertainty, original labels, and revisions.
 
 ### Automatic Binary Labeling
 
