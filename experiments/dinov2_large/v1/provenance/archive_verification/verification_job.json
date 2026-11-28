@@ -1,6 +1,0 @@
-{
-  "job_id": "24132011",
-  "purpose": "bounded original/compact Large checkpoint export and inference-only round-trip; zero optimizer steps",
-  "training": false,
-  "source_bundle_sha256": "417939dddfbe6e4546c3da81c9875f50ad753ea4d85f59df9dc09ceaf7d24f7d"
-}

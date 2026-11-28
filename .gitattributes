@@ -1,19 +1,7 @@
-# Preserve scientific payload bytes across platforms.
-/experiments/dinov2_large/v1/** -text
-# Raw logs/notices are copied verbatim, including original whitespace.
-/experiments/dinov2_large/v1/provenance/** -whitespace
+# Preserve scientific payload bytes across platforms
+/experiments/dinov2_large/** -text
+# Original outputs and third-party notices retain their source whitespace
+/experiments/dinov2_large/v1/results/** -whitespace
 /experiments/dinov2_large/v1/dependencies/** -whitespace
-/experiments/dinov2_large/v1/**/*.log -whitespace
-# Matplotlib SVG path serialization deliberately contains trailing spaces.
-/reports/experiments/figures/dinov2_large_v1/*.svg -text -whitespace
-
-# Large v2 exported scientific payloads are byte-preserved.
-/experiments/dinov2_large/v2/** -text
-# Original snapshots and logs retain their publisher/training whitespace.
 /experiments/dinov2_large/v2/run/** -whitespace
-/experiments/dinov2_large/v2/release/** -whitespace
-/experiments/dinov2_large/v2/submission/** -whitespace
-/experiments/dinov2_large/v2/provenance/** -whitespace
-/experiments/dinov2_large/v2/dependencies/** -whitespace
-/experiments/dinov2_large/v2/analysis/figures/*.svg -whitespace
-/reports/experiments/figures/dinov2_large_v2/*.svg -text -whitespace
+/experiments/dinov2_large/**/figures/*.svg -whitespace

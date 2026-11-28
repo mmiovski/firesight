@@ -72,7 +72,7 @@ def submit_module():
 
 
 def test_exact_ten_submissions_dependencies_and_no_monitoring(tmp_path):
- m=submit_module();plan=json.loads((ROOT/'experiments/dinov2_large/v2_supervision/plan.json').read_text());jobs=m.render(plan,'/release',tmp_path)
+ m=submit_module();plan=json.loads((ROOT/'experiments/dinov2_large/v2/provenance/experimental_plan.json').read_text());jobs=m.render(plan,'/release',tmp_path)
  for j in jobs:(tmp_path/j['script_name']).write_text(j['body'])
  calls=[]
  def runner(cmd,**kw):calls.append(cmd);return subprocess.CompletedProcess(cmd,0,str(100+len(calls))+'\n','')
@@ -84,7 +84,7 @@ def test_exact_ten_submissions_dependencies_and_no_monitoring(tmp_path):
 
 
 def test_submission_failure_preserves_receipt_without_retry(tmp_path):
- m=submit_module();plan=json.loads((ROOT/'experiments/dinov2_large/v2_supervision/plan.json').read_text());jobs=m.render(plan,'/release',tmp_path)
+ m=submit_module();plan=json.loads((ROOT/'experiments/dinov2_large/v2/provenance/experimental_plan.json').read_text());jobs=m.render(plan,'/release',tmp_path)
  for j in jobs:(tmp_path/j['script_name']).write_text(j['body'])
  def fail(cmd,**kw):raise subprocess.CalledProcessError(1,cmd)
  with pytest.raises(subprocess.CalledProcessError):m.submit_once(jobs,tmp_path,runner=fail)

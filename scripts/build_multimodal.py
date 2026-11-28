@@ -1,4 +1,4 @@
-"""Execute Task 9 alignment. Reuses acquired sources; never launches training."""
+"""Construct provenance-bound multimodal alignment. Reuses acquired sources; never launches training."""
 import argparse,json
 from pathlib import Path
 import yaml

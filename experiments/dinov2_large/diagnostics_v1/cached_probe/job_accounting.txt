@@ -1,5 +1,0 @@
-24137112|firesight-diagnostic-inference|bidb-delta-gpu|gpuA100x4-interactive|COMPLETED|00:01:20|0:0|billing=2000,cpu=4,gres/gpu=1,mem=16G,node=1
-24137112.batch|batch|bidb-delta-gpu||COMPLETED|00:01:20|0:0|cpu=4,gres/gpu=1,mem=16G,node=1
-24137112.extern|extern|bidb-delta-gpu||COMPLETED|00:01:20|0:0|billing=2000,cpu=4,gres/gpu=1,mem=16G,node=1
-7c060b309427257c45677d4a49a9f431613243451f00debb96218b039b608176  /projects/bidb/mmiovski/firesight/manifests/diagnostics/large_v1_20261118/cached_probe/probe_predictions.parquet
-976148c686d2abb81195b25baccadd48e0ca59bbf35d212975c68b2c19b98f9e  /projects/bidb/mmiovski/firesight/manifests/diagnostics/large_v1_20261118/cached_probe/binding.json

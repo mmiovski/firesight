@@ -1,4 +1,5 @@
 """Lightweight destination guards/verification, called through an existing SSH master."""
+import argparse
 import json
 import shutil
 import subprocess
@@ -7,8 +8,10 @@ from firesight.data.figlib_globus import delta_preflight, delta_verify, now, quo
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__, epilog='Read one operation payload as JSON from standard input')
+    parser.add_argument('operation', choices=['preflight', 'verify', 'revision-evidence', 'ledger', 'capacity'])
+    mode = parser.parse_args().operation
     payload = json.load(sys.stdin)
-    mode = sys.argv[1]
     if mode == 'preflight':
         result = delta_preflight(payload)
     elif mode == 'verify':

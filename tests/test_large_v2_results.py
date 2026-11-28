@@ -45,19 +45,6 @@ def test_entropy_floor_accounts_for_soft_labels_and_ignores_test():
     assert next(r for r in b if r['human'])['soft_target_entropy_sum']==0
 
 
-def test_public_copy_conflicts_do_not_overwrite(tmp_path):
-    import importlib.util
-    from pathlib import Path
-    p=Path(__file__).resolve().parents[1]/'scripts/package_large_v2_results.py'
-    spec=importlib.util.spec_from_file_location('package_v2',p);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
-    source=tmp_path/'source';dest=tmp_path/'out/file';source.write_bytes(b'original')
-    module.copy_exact(source,dest);module.copy_exact(source,dest)
-    source.write_bytes(b'changed')
-    with pytest.raises(FileExistsError):module.copy_exact(source,dest)
-    assert dest.read_bytes()==b'original'
-    result=module.checksums(dest.parent)
-    assert result['all_sha256_verified'] and result['files']==1
-
 
 def test_teacher_fit_and_development_exposure_are_distinct():
     from firesight.evaluation.large_v2_results import teacher_exposure

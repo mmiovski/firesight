@@ -68,7 +68,7 @@ def submit_once(jobs,folder,*,runner=subprocess.run):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--release',required=True);p.add_argument('--metadata',required=True);p.add_argument('--execute',action='store_true');a=p.parse_args()
-    plan=json.loads((Path(a.release)/'experiments/dinov2_large/v2_supervision/plan.json').read_text());folder=Path(a.metadata);folder.mkdir(parents=True,exist_ok=True);jobs=render(plan,a.release,a.metadata)
+    plan=json.loads((Path(a.release)/'experiments/dinov2_large/v2/provenance/experimental_plan.json').read_text());folder=Path(a.metadata);folder.mkdir(parents=True,exist_ok=True);jobs=render(plan,a.release,a.metadata)
     for job in jobs:
         path=folder/job['script_name']
         if path.exists() and path.read_text()!=job['body']:raise FileExistsError(path)

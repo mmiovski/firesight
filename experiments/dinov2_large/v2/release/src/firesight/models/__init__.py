@@ -1,1 +1,0 @@
-"""Future wildfire detection models."""

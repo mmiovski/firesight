@@ -38,7 +38,7 @@ def test_test_priority_event_weather_duplicates_and_all_low_confidence_retained_
 
 def test_minimum_weight_nonzero_at_maximum_uncertainty_and_all_flags():
  w=soft_weights([.5,.1],[False,True],[True,True],[True,True],[True,True])
- assert w[0]>=.01 and w[1]==1
+ assert w[0]>=np.float32(.01) and w[1]==1
 
 
 def test_duplicate_human_reference_wins_test_canonicalization():

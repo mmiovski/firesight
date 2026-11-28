@@ -1,5 +1,5 @@
-# Local Python runtimes and environments
-.venv
+# Local runtimes and environments
+.venv/
 venv/
 env/
 .python/
@@ -16,6 +16,7 @@ secrets.*
 *.pem
 *.key
 *.p12
+.cdsapirc
 
 # Python caches and build products
 __pycache__/
@@ -33,7 +34,7 @@ dist/
 htmlcov/
 coverage.xml
 
-# Datasets: preserve directory placeholders only
+# Generated data, preserving empty stage directories
 /data/raw/*
 !/data/raw/.gitkeep
 /data/interim/*
@@ -41,58 +42,23 @@ coverage.xml
 /data/processed/*
 !/data/processed/.gitkeep
 
-# Generated reports and other outputs
-/reports/*
-!/reports/data_audit/
-/reports/data_audit/*
-!/reports/data_audit/.gitkeep
-!/reports/data_audit/figlib_initial.md
-!/reports/data_audit/acquisition_feasibility.md
-!/reports/data_audit/data_feasibility_resolution.md
-!/reports/data_audit/incident_resolution.md
-!/reports/data_audit/delta_preparation.md
-!/reports/data_audit/figlib_full_acquisition.md
-!/reports/data_audit/remaining_data_sources.md
-!/reports/data_audit/auxiliary_full_acquisition.md
-!/reports/data_audit/dataset_preparation.md
+# Generated reports, archives, weights and execution outputs
+/reports/
 /outputs/
 /artifacts/
 /checkpoints/
 /runs/
 /logs/
 *.log
+*.out
+*.err
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+# Only the curated, compact final weights belong in Git
+!/experiments/dinov2_large/v1/models/*.pt
+!/experiments/dinov2_large/v2/compact/arm_a_control/models/*.pt
+!/experiments/dinov2_large/v2/compact/arm_b_weak_half/models/*.pt
 .DS_Store
-
-# Copernicus account configuration must remain private
-.cdsapirc
-
-# Reviewed human-readable Task 8 audit
-!/reports/data_audit/label_adjudication.md
-
-# Task 8B reviewed audit
-!/reports/data_audit/scaled_label_adjudication.md
-
-# Human-primary annotation review audit
-!/reports/data_audit/human_review_results.md
-
-# Task 9 alignment and bounded training verification
-!/reports/data_audit/multimodal_alignment.md
-
-# Binary automatic-labeling and expanded dataset audit
-!/reports/data_audit/automatic_labeling.md
-
-# Revised Task 9 dataset allocation audit
-!/reports/data_audit/dataset_allocation.md
-
-# Published Large-experiment results and static figures
-!/reports/experiments/
-!/reports/experiments/**
-
-# Preserve the published archival verification log
-!/experiments/dinov2_large/v1/provenance/**/*.log
-
-# Publish all explicitly selected Large-study provenance logs
-!/experiments/dinov2_large/v1/**/*.log
-
-# Published Large v2 experiment provenance logs
-!/experiments/dinov2_large/v2/**/*.log

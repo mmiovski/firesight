@@ -38,5 +38,5 @@ training:
   - image_lora
   - temporal_lora
   - full_lora_gate
-  config_root: configs/ablations/approved_four
+  config_root: configs/ablations/two_split
   full_runs_authorized: false

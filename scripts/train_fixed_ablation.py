@@ -1,4 +1,4 @@
-"""Plan a fixed-schedule experiment by default. Training needs future dual authorization."""
+"""Plan a fixed-schedule experiment by default. Execution requires explicit training authorization."""
 import argparse,json
 from pathlib import Path
 import yaml

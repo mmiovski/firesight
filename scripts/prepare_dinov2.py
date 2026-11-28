@@ -9,7 +9,7 @@ import requests
 from firesight.data.offline_review import sha256,safe_relative
 
 if __name__=='__main__':
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--spec',default='configs/dinov2_task9.json');p.add_argument('--output',required=True);p.add_argument('--extract-source',action='store_true');a=p.parse_args()
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--spec',default='experiments/dinov2_large/v1/dependencies/model_sources.json');p.add_argument('--output',required=True);p.add_argument('--extract-source',action='store_true');a=p.parse_args()
  spec=json.loads(Path(a.spec).read_text());out=Path(a.output);out.mkdir(parents=True,exist_ok=True)
  for f in spec['files']:
   target=out/f['name'];partial=target.with_suffix(target.suffix+'.part')
