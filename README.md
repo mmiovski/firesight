@@ -17,7 +17,17 @@ The completed study uses DINOv2-Large in four controlled stages.
 
 FIgLib supplies wildfire imagery. HPWREN supplies candidate negative imagery. ERA5-Land provides hourly weather, while USGS 3DEP and Annual NLCD provide terrain and land cover. Human annotations supervise an automatic binary labeler and remain distinguishable from its predictions.
 
-The initial experiment, v1, tested all four stages. Diagnostics motivated v2, a controlled comparison of original pseudo-label weights against weights multiplied by 0.5. The frozen baseline remained strongest on human-reference F1. Reduced pseudo-label influence improved adapted models, while temporal and geographic fusion added no clear gain. See [Results](RESULTS.md) for the measured comparisons and their scope.
+The initial experiment, v1, tested all four stages. Diagnostics motivated v2, a controlled comparison of original pseudo-label weights against weights multiplied by 0.5.
+
+## Key Results
+
+These findings use the 667 human-labeled test images and a fixed decision threshold of 0.5.
+
+- The frozen DINOv2-Large baseline achieved the strongest human-reference F1, reaching 0.748 in v1 and 0.767 in v2 Arm A. Its pretrained image features outperformed the more complex configurations in the completed comparison.
+- Halving pseudo-label supervision in v2 raised LoRA F1 from 0.560 to 0.610, while frozen-baseline F1 fell from 0.767 to 0.721. Reducing the automatic labeler's influence helped the adapted models, but did not improve every configuration.
+- Temporal encoding and gated multimodal fusion provided no consistent improvement over LoRA. In v2 Arm B, temporal F1 matched LoRA at 0.610 and fusion reached 0.603, so the added context did not justify its extra complexity under this design.
+
+See [Results](RESULTS.md) for the complete experimental comparisons.
 
 ## Repository Guide
 
